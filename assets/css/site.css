@@ -9,6 +9,8 @@ h1{margin:0 0 22px;font:clamp(48px,8vw,72px)/1.05 "Playfair Display",Georgia,ser
 .chapter-text{margin:0;color:#f0f2f8;font-size:clamp(15px,1.8vw,17px);line-height:1.85}
 .reflection{margin:24px 0 0;padding:20px 22px;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;background:#ffffff0d;color:#e2e7f1;font-size:15px;line-height:1.8}
 .reflection strong{color:var(--gold)}
+.chapter-cta{display:flex;justify-content:center;margin:24px 0 0}
+.chapter-cta .button{min-width:220px;box-shadow:0 8px 24px #19a85b40}
 .checkout-section{margin-top:520px;padding-top:0}
 .checkout-card{max-width:620px;margin:0 auto;padding:clamp(22px,4vw,34px);border:1px solid #ffffff35;border-radius:20px;background:#0e121a;box-shadow:0 22px 75px #0008}
 .checkout-heading h2{margin:0 0 8px;font:clamp(30px,5vw,40px)/1.15 "Playfair Display",Georgia,serif}
@@ -37,5 +39,5 @@ h1{margin:0 0 22px;font:clamp(48px,8vw,72px)/1.05 "Playfair Display",Georgia,ser
 .payment-status{margin:16px 0 8px;padding:12px;border-radius:9px;background:#ffffff0d;color:#e6c879;font-size:13px}
 .payment-status[data-state=success]{color:#8ce2ad}
 .payment-status[data-state=error]{color:#ffaaaa}
-@media(max-width:600px){.page-shell{width:min(100% - 24px,900px);padding:22px 0 36px}.chapter{padding:26px 21px;border-radius:16px}.chapter-text{font-size:15px;line-height:1.75}.reflection{padding:16px;font-size:14px}.checkout-section{margin-top:55vh;padding-top:0}.checkout-card{padding:22px 18px}}
+@media(max-width:600px){.page-shell{width:min(100% - 24px,900px);padding:22px 0 36px}.chapter{padding:26px 21px;border-radius:16px}.chapter-text{font-size:15px;line-height:1.75}.reflection{padding:16px;font-size:14px}.chapter-cta{margin-top:20px}.chapter-cta .button{width:100%;max-width:320px}.checkout-section{margin-top:55vh;padding-top:0}.checkout-card{padding:22px 18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}

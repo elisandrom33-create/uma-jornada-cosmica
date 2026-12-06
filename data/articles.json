@@ -4,14 +4,25 @@
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
-    "required_fields": ["title", "slug", "category", "summary", "published_at", "reading_minutes", "body", "sources"],
+    "required_fields": [
+      "title",
+      "slug",
+      "path",
+      "category",
+      "summary",
+      "published_at",
+      "reading_minutes",
+      "status",
+      "sources"
+    ],
     "rules": [
       "Distinguir fatos observados, hipóteses e questões em aberto.",
       "Toda afirmação factual relevante deve ter fonte identificável.",
       "Registrar a data de publicação e revisar informações que possam mudar.",
       "Não inventar manchetes, números, citações ou links.",
       "Não publicar conteúdo patrocinado sem identificação explícita."
-    ]
+    ],
+    "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
     {
@@ -23,7 +34,12 @@
       "published_at": "2026-01-28",
       "reading_minutes": 3,
       "status": "published",
-      "sources": [{"name":"NASA","url":"https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"}]
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"
+        }
+      ]
     },
     {
       "title": "Como sabemos que a Terra tem 4,54 bilhões de anos?",
@@ -34,7 +50,12 @@
       "published_at": "2026-01-28",
       "reading_minutes": 4,
       "status": "published",
-      "sources": [{"name":"Fontes científicas indicadas na matéria","url":"https://www.usgs.gov/"}]
+      "sources": [
+        {
+          "name": "Fontes científicas indicadas na matéria",
+          "url": "https://www.usgs.gov/"
+        }
+      ]
     },
     {
       "title": "O fundo do oceano ainda é um território desconhecido",
@@ -45,7 +66,12 @@
       "published_at": "2026-01-28",
       "reading_minutes": 4,
       "status": "published",
-      "sources": [{"name":"NOAA Ocean Exploration","url":"https://oceanexplorer.noaa.gov/"}]
+      "sources": [
+        {
+          "name": "NOAA Ocean Exploration",
+          "url": "https://oceanexplorer.noaa.gov/"
+        }
+      ]
     }
   ]
 }

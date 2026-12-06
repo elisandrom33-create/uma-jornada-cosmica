@@ -71,14 +71,27 @@
       "slug": "oceano-profundo",
       "path": "/descobertas/oceano-profundo.html",
       "category": "Oceanos",
-      "summary": "Por que observar diretamente as profundezas marinhas continua sendo um desafio científico.",
+      "summary": "Mapear o relevo submarino não é o mesmo que observar seus ecossistemas. Conheça os avanços recentes no mapeamento global e o quanto do fundo profundo já foi visto diretamente.",
       "published_at": "2026-01-28",
-      "reading_minutes": 4,
+      "updated_at": "2026-12-06",
+      "reading_minutes": 5,
       "status": "published",
       "sources": [
         {
-          "name": "NOAA Ocean Exploration",
-          "url": "https://oceanexplorer.noaa.gov/"
+          "name": "NOAA Ocean Exploration — How much of the ocean has been explored?",
+          "url": "https://oceanexplorer.noaa.gov/ocean-fact/explored/"
+        },
+        {
+          "name": "GEBCO — Release of the GEBCO_2026 Grid",
+          "url": "https://www.gebco.net/news/release-gebco2026-grid"
+        },
+        {
+          "name": "Bell et al. — How little we’ve seen (Science Advances, 2025)",
+          "url": "https://doi.org/10.1126/sciadv.adp8602"
+        },
+        {
+          "name": "Seabed 2030 — Our Mission",
+          "url": "https://seabed2030.org/our-mission/"
         }
       ]
     },

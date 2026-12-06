@@ -72,6 +72,30 @@
           "url": "https://oceanexplorer.noaa.gov/"
         }
       ]
+    },
+    {
+      "title": "Ano-luz: por que uma medida de distância tem nome de tempo?",
+      "slug": "o-que-e-ano-luz",
+      "path": "/descobertas/o-que-e-ano-luz.html",
+      "category": "Astronomia",
+      "summary": "Um ano-luz não mede a duração de uma viagem: é a distância que a luz percorre em um ano. Entenda a escala e por que olhar longe também é olhar para o passado.",
+      "published_at": "2026-12-06",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA Science — What is a light-year?",
+          "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+        },
+        {
+          "name": "NASA Space Place — What Is a Light-Year?",
+          "url": "https://spaceplace.nasa.gov/light-year/en/"
+        },
+        {
+          "name": "NASA Science — Cosmic Distances",
+          "url": "https://science.nasa.gov/solar-system/cosmic-distances/"
+        }
+      ]
     }
   ]
 }

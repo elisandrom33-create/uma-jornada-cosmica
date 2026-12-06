@@ -4,13 +4,28 @@
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
-    "required_fields": ["title", "slug", "path", "category", "summary", "published_at", "reading_minutes", "status", "sources"],
+    "required_fields": [
+      "title",
+      "slug",
+      "path",
+      "category",
+      "summary",
+      "published_at",
+      "reading_minutes",
+      "status",
+      "sources",
+      "image",
+      "alt",
+      "caption",
+      "kicker"
+    ],
     "rules": [
       "Distinguir fatos observados, hipóteses e questões em aberto.",
       "Toda afirmação factual relevante deve ter fonte identificável.",
       "Registrar a data de publicação e revisar informações que possam mudar.",
       "Não inventar manchetes, números, citações ou links.",
-      "Não publicar conteúdo patrocinado sem identificação explícita."
+      "Não publicar conteúdo patrocinado sem identificação explícita.",
+      "Toda matéria publicada deve ter imagem de capa editorialmente pertinente, texto alternativo descritivo, legenda e crédito da imagem."
     ],
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
@@ -26,10 +41,23 @@
       "reading_minutes": 5,
       "status": "published",
       "sources": [
-        {"name": "NASA — Webb Pushes Boundaries of Observable Universe Closer to Big Bang", "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"},
-        {"name": "Naidu et al. — A Cosmic Miracle: A Remarkably Luminous Galaxy at zspec = 14.44 Confirmed with JWST", "url": "https://doi.org/10.33232/001c.156033"},
-        {"name": "ESA/Webb — Webb pushes boundaries of observable Universe closer to Big Bang", "url": "https://esawebb.org/news/weic2603/"}
-      ]
+        {
+          "name": "NASA — Webb Pushes Boundaries of Observable Universe Closer to Big Bang",
+          "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"
+        },
+        {
+          "name": "Naidu et al. — A Cosmic Miracle: A Remarkably Luminous Galaxy at zspec = 14.44 Confirmed with JWST",
+          "url": "https://doi.org/10.33232/001c.156033"
+        },
+        {
+          "name": "ESA/Webb — Webb pushes boundaries of observable Universe closer to Big Bang",
+          "url": "https://esawebb.org/news/weic2603/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/01/STScI-01K3HEQQQ86HVER8ZEE8QQMCGX.jpg?fit=clip&h=533&w=1280",
+      "alt": "Campo profundo observado pelo telescópio James Webb com a galáxia MoM-z14 destacada",
+      "caption": "A galáxia MoM-z14 aparece como um pequeno ponto no campo profundo observado pelo James Webb. Crédito: NASA, ESA, CSA, STScI.",
+      "kicker": "Uma janela para os primeiros capítulos do universo"
     },
     {
       "title": "Como sabemos que a Terra tem 4,54 bilhões de anos?",
@@ -42,10 +70,23 @@
       "reading_minutes": 4,
       "status": "published",
       "sources": [
-        {"name": "USGS — Geologic Time: Age of the Earth", "url": "https://pubs.usgs.gov/gip/geotime/age.html"},
-        {"name": "NIST — How Do You Know the Age of Fossils and Other Old Things?", "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-know-age-fossils-and-other-old-things"},
-        {"name": "USGS — Geologic Time: Radiometric Time Scale", "url": "https://pubs.usgs.gov/gip/geotime/radiometric.html"}
-      ]
+        {
+          "name": "USGS — Geologic Time: Age of the Earth",
+          "url": "https://pubs.usgs.gov/gip/geotime/age.html"
+        },
+        {
+          "name": "NIST — How Do You Know the Age of Fossils and Other Old Things?",
+          "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-know-age-fossils-and-other-old-things"
+        },
+        {
+          "name": "USGS — Geologic Time: Radiometric Time Scale",
+          "url": "https://pubs.usgs.gov/gip/geotime/radiometric.html"
+        }
+      ],
+      "image": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2014/03/04/18/zircon-afpgtv2.jpg?crop=1200%3A800&height=800&width=1200",
+      "alt": "Cristal de zircão antigo observado em imagem microscópica",
+      "caption": "Cristais de zircão preservam registros químicos que ajudam a reconstruir a história antiga da Terra. Imagem ilustrativa de zircão.",
+      "kicker": "O planeta tem uma história escrita em minerais"
     },
     {
       "title": "O fundo do oceano ainda é um território desconhecido",
@@ -58,11 +99,27 @@
       "reading_minutes": 5,
       "status": "published",
       "sources": [
-        {"name": "NOAA Ocean Exploration — How much of the ocean has been explored?", "url": "https://oceanexplorer.noaa.gov/ocean-fact/explored/"},
-        {"name": "GEBCO — Release of the GEBCO_2026 Grid", "url": "https://www.gebco.net/news/release-gebco2026-grid"},
-        {"name": "Bell et al. — How little we’ve seen (Science Advances, 2025)", "url": "https://doi.org/10.1126/sciadv.adp8602"},
-        {"name": "Seabed 2030 — Our Mission", "url": "https://seabed2030.org/our-mission/"}
-      ]
+        {
+          "name": "NOAA Ocean Exploration — How much of the ocean has been explored?",
+          "url": "https://oceanexplorer.noaa.gov/ocean-fact/explored/"
+        },
+        {
+          "name": "GEBCO — Release of the GEBCO_2026 Grid",
+          "url": "https://www.gebco.net/news/release-gebco2026-grid"
+        },
+        {
+          "name": "Bell et al. — How little we’ve seen (Science Advances, 2025)",
+          "url": "https://doi.org/10.1126/sciadv.adp8602"
+        },
+        {
+          "name": "Seabed 2030 — Our Mission",
+          "url": "https://seabed2030.org/our-mission/"
+        }
+      ],
+      "image": "https://manoa.hawaii.edu/exploringourfluidearth/sites/default/files/M2U2-Fig2-3C%20Black%20Smoker.jpg",
+      "alt": "Chaminé hidrotermal no fundo do oceano cercada por organismos",
+      "caption": "Chaminés hidrotermais mostram como ambientes extremos podem sustentar ecossistemas no fundo do mar. Crédito: NOAA PMEL.",
+      "kicker": "Um mundo inteiro ainda espera ser observado"
     },
     {
       "title": "Ano-luz: por que uma medida de distância tem nome de tempo?",
@@ -74,10 +131,23 @@
       "reading_minutes": 4,
       "status": "published",
       "sources": [
-        {"name": "NASA Science — What is a light-year?", "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"},
-        {"name": "NASA Space Place — What Is a Light-Year?", "url": "https://spaceplace.nasa.gov/light-year/en/"},
-        {"name": "NASA Science — Cosmic Distances", "url": "https://science.nasa.gov/solar-system/cosmic-distances/"}
-      ]
+        {
+          "name": "NASA Science — What is a light-year?",
+          "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+        },
+        {
+          "name": "NASA Space Place — What Is a Light-Year?",
+          "url": "https://spaceplace.nasa.gov/light-year/en/"
+        },
+        {
+          "name": "NASA Science — Cosmic Distances",
+          "url": "https://science.nasa.gov/solar-system/cosmic-distances/"
+        }
+      ],
+      "image": "https://d2pn8kiwq2w21t.cloudfront.net/images/STScI-01K4T8XYNBJ9.2e16d0ba.fill-490x430-c70.format-jpeg.jpg",
+      "alt": "Campo estelar denso da Via Láctea",
+      "caption": "Observar objetos muito distantes é receber luz que viajou durante milhões ou bilhões de anos. Imagem: NASA/ESA/Hubble.",
+      "kicker": "Olhar para longe é olhar para o passado"
     },
     {
       "title": "A química que pode anteceder a vida",
@@ -89,11 +159,27 @@
       "reading_minutes": 5,
       "status": "published",
       "sources": [
-        {"name": "Hirakawa et al. — Evidence of abiotic phosphorylation in samples from asteroid Bennu, Nature (2026)", "url": "https://www.nature.com/articles/s41586-026-11329-2"},
-        {"name": "Nature Portfolio — Phosphorus compounds on Bennu hint at how organic molecules formed", "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"},
-        {"name": "NASA — OSIRIS-REx Frequently Asked Questions", "url": "https://science.nasa.gov/mission/osiris-rex/osiris-rex-faq/"},
-        {"name": "NASA Science — Bennu: Exploration", "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/exploration/"}
-      ]
+        {
+          "name": "Hirakawa et al. — Evidence of abiotic phosphorylation in samples from asteroid Bennu, Nature (2026)",
+          "url": "https://www.nature.com/articles/s41586-026-11329-2"
+        },
+        {
+          "name": "Nature Portfolio — Phosphorus compounds on Bennu hint at how organic molecules formed",
+          "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"
+        },
+        {
+          "name": "NASA — OSIRIS-REx Frequently Asked Questions",
+          "url": "https://science.nasa.gov/mission/osiris-rex/osiris-rex-faq/"
+        },
+        {
+          "name": "NASA Science — Bennu: Exploration",
+          "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/exploration/"
+        }
+      ],
+      "image": "https://www.washingtonpost.com/wp-apps/imrs.php?h=1800&src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FLHAWHGZDWJWMP5L5B7IV3MR7JA.JPG&w=1800",
+      "alt": "Asteroide Bennu visto de perto pela missão OSIRIS-REx, com superfície rochosa e irregular",
+      "caption": "Mosaico da superfície do asteroide Bennu produzido com imagens da missão OSIRIS-REx. Crédito: NASA/Goddard/University of Arizona.",
+      "kicker": "A química da vida pode começar muito antes da vida"
     }
   ]
 }

@@ -52,7 +52,47 @@ main{padding:72px 0 90px}.eyebrow{color:var(--gold);font-size:11px;font-weight:7
 
 </style></head><body>
 
-<script>
+
+<header><div class="wrap nav"><a class="brand" href="/">UMA JORNADA CÓSMICA</a><a class="back" href="/descobertas.html">← Voltar às descobertas</a></div></header>
+<main class="wrap"><div class="eyebrow">Tecnologia</div><div class="date">6 de dezembro de 2026 · Leitura de aproximadamente 6 minutos</div>
+<h1>Computação quântica: por que corrigir erros é tão difícil?</h1><p class="intro">Qubits são sensíveis ao ambiente e podem perder informação. Pesquisadores estão aprendendo a proteger estados quânticos combinando vários qubits físicos em unidades lógicas mais confiáveis.</p>
+<figure class="cover"><img src="https://img.digitimes.com/newsshow/20241211pr201_files/3_2b.jpg" alt="Chip quântico Willow apresentado por uma mão com luva, em uma montagem de laboratório" fetchpriority="high"><figcaption>O processador quântico Willow, desenvolvido pelo Google Quantum AI. Imagem: Google Quantum AI, reproduzida em cobertura da DigiTimes. <a href="https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/" target="_blank" rel="noopener noreferrer">Ver origem da imagem</a></figcaption></figure>
+
+<div class="reading-progress" role="progressbar" aria-label="Progresso da leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+<section class="article-tools" aria-label="Ferramentas da reportagem">
+<span class="article-tools-label">Explore esta reportagem</span>
+<button class="article-tool-button" type="button" data-article-share>Compartilhar</button>
+<button class="article-tool-button" type="button" data-article-copy>Copiar link</button>
+<output class="article-reading-status" data-reading-status aria-live="off">Leitura 0%</output>
+</section>
+<details class="article-toc" data-article-toc>
+<summary>Índice da reportagem</summary><ol data-article-toc-list></ol>
+</details>
+
+<article class="article">
+<p>Computadores quânticos prometem explorar propriedades da física que não existem da mesma maneira nos computadores convencionais. Mas há um obstáculo fundamental: os elementos que realizam os cálculos quânticos são extremamente sensíveis. Pequenas interações com o ambiente podem alterar a informação antes que a operação termine.</p>
+<p>É por isso que uma das áreas mais importantes da computação quântica não trata apenas de criar mais qubits, mas de <strong>corrigir erros</strong>. Sem essa proteção, aumentar o tamanho de um processador pode também aumentar a quantidade de falhas.</p>
+<h2>O que é um qubit?</h2>
+<p>O bit clássico representa informação como 0 ou 1. Um qubit é uma unidade física que pode ser preparada em uma combinação quântica desses estados. Essa possibilidade, chamada superposição, junto com o emaranhamento, permite certos tipos de processamento diferentes dos usados em máquinas clássicas.</p>
+<p>Mas um qubit não é simplesmente um bit que vale zero e um ao mesmo tempo em qualquer sentido cotidiano. Seu estado é descrito matematicamente por amplitudes de probabilidade, e uma medição produz um resultado concreto. Preservar essas relações delicadas é parte central do desafio de engenharia.</p>
+<h2>Por que os erros aparecem?</h2>
+<p>Qubits podem interagir com o ambiente, perder coerência ou sofrer falhas durante operações e medições. Temperatura, ruído eletromagnético, imperfeições de fabricação e controle dos pulsos são alguns dos fatores que os pesquisadores precisam administrar. O nome geral para a perda das propriedades quânticas relevantes é decoerência.</p>
+<p>Em um computador clássico, cópias redundantes de informação podem ajudar a detectar e corrigir erros. No mundo quântico, não é possível simplesmente copiar um estado quântico desconhecido de maneira perfeita. A correção precisa ser feita por códigos especiais que distribuem a informação lógica entre vários qubits físicos e medem sinais de erro sem revelar diretamente o estado que se deseja preservar.</p>
+<h2>O que é um qubit lógico?</h2>
+<p>Um qubit lógico é uma unidade de informação protegida por um conjunto de qubits físicos. Em vez de depender de um único componente, o sistema usa redundância e medições de síndrome para identificar padrões de erro e corrigi-los. O objetivo é que a informação lógica fique mais estável do que cada componente isolado.</p>
+<p>Um marco importante ocorreu com o processador Willow, do Google Quantum AI. Em um estudo publicado na <em>Nature</em>, a equipe demonstrou um código de superfície em que a taxa de erro lógico diminuía à medida que o tamanho do código aumentava. Esse comportamento abaixo do limiar é essencial: significa que adicionar recursos à correção pode, de fato, tornar a informação mais confiável.</p>
+<h2>Isso significa que os computadores quânticos já são úteis em tudo?</h2>
+<p>Não. Uma demonstração de correção de erros é um avanço científico e de engenharia, mas não equivale a ter um computador quântico de grande escala, tolerante a falhas e capaz de resolver problemas comerciais importantes. O desempenho também depende do número de operações confiáveis que o sistema consegue executar, da conectividade entre qubits, do tempo de coerência e da qualidade da correção.</p>
+<p>Outro cuidado importante envolve os benchmarks. Uma tarefa criada para demonstrar uma vantagem sobre computadores clássicos pode não ter aplicação prática direta. O próprio Google diferencia demonstrações de desempenho em tarefas específicas da meta de executar algoritmos úteis para problemas científicos e industriais.</p>
+<div class="note"><strong>O avanço:</strong> experimentos já demonstram regimes em que a correção de erros melhora conforme o código cresce. <strong>O desafio:</strong> escalar essa proteção para circuitos longos e aplicações úteis, com custos e taxas de falha controlados.</div>
+<h2>Uma tecnologia ainda em construção</h2>
+<p>O caminho para computadores quânticos tolerantes a falhas exige avanços simultâneos em materiais, fabricação, controle, criogenia, algoritmos e teoria da informação. Não é uma corrida medida apenas pela quantidade de qubits anunciada. A pergunta mais importante é quantas operações confiáveis o sistema consegue realizar e para quais problemas isso oferece uma vantagem real.</p>
+<div class="source"><small>Fontes e leituras</small><ul><li><a href="https://doi.org/10.1038/s41586-024-08449-y" target="_blank" rel="noopener noreferrer">Google Quantum AI — Quantum error correction below the surface code threshold, Nature (2025)</a></li><li><a href="https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/" target="_blank" rel="noopener noreferrer">Google — Meet Willow, our state-of-the-art quantum chip</a></li><li><a href="https://qir.mit.edu/benchmarking/" target="_blank" rel="noopener noreferrer">MIT Quantum Index Report 2026 — Quantum Processor Benchmarking</a></li></ul><p>Reportagem produzida com base nas fontes indicadas. Interpretações e limites das evidências são sinalizados ao longo do texto.</p></div>
+</article><section class="article-related" data-article-related aria-label="Matérias relacionadas">
+<div class="article-related-heading"><div><div class="eyebrow">Continue explorando</div><h2>Outras ideias para descobrir</h2></div></div>
+<div class="article-related-grid" data-related-grid></div>
+</section>
+</main><footer class="footer"><div class="wrap">Uma Jornada Cósmica · Conhecer o universo é descobrir até onde podemos compreender a realidade.</div></footer><script>
 (function(){
   const root=document.querySelector('.article,.content');
   if(!root)return;
@@ -134,43 +174,4 @@ main{padding:72px 0 90px}.eyebrow{color:var(--gold);font-size:11px;font-weight:7
   }
 })();
 </script>
-<header><div class="wrap nav"><a class="brand" href="/">UMA JORNADA CÓSMICA</a><a class="back" href="/descobertas.html">← Voltar às descobertas</a></div></header>
-<main class="wrap"><div class="eyebrow">Tecnologia</div><div class="date">6 de dezembro de 2026 · Leitura de aproximadamente 6 minutos</div>
-<h1>Computação quântica: por que corrigir erros é tão difícil?</h1><p class="intro">Qubits são sensíveis ao ambiente e podem perder informação. Pesquisadores estão aprendendo a proteger estados quânticos combinando vários qubits físicos em unidades lógicas mais confiáveis.</p>
-<figure class="cover"><img src="https://img.digitimes.com/newsshow/20241211pr201_files/3_2b.jpg" alt="Chip quântico Willow apresentado por uma mão com luva, em uma montagem de laboratório" fetchpriority="high"><figcaption>O processador quântico Willow, desenvolvido pelo Google Quantum AI. Imagem: Google Quantum AI, reproduzida em cobertura da DigiTimes. <a href="https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/" target="_blank" rel="noopener noreferrer">Ver origem da imagem</a></figcaption></figure>
-
-<div class="reading-progress" role="progressbar" aria-label="Progresso da leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
-<section class="article-tools" aria-label="Ferramentas da reportagem">
-<span class="article-tools-label">Explore esta reportagem</span>
-<button class="article-tool-button" type="button" data-article-share>Compartilhar</button>
-<button class="article-tool-button" type="button" data-article-copy>Copiar link</button>
-<output class="article-reading-status" data-reading-status aria-live="off">Leitura 0%</output>
-</section>
-<details class="article-toc" data-article-toc>
-<summary>Índice da reportagem</summary><ol data-article-toc-list></ol>
-</details>
-
-<article class="article">
-<p>Computadores quânticos prometem explorar propriedades da física que não existem da mesma maneira nos computadores convencionais. Mas há um obstáculo fundamental: os elementos que realizam os cálculos quânticos são extremamente sensíveis. Pequenas interações com o ambiente podem alterar a informação antes que a operação termine.</p>
-<p>É por isso que uma das áreas mais importantes da computação quântica não trata apenas de criar mais qubits, mas de <strong>corrigir erros</strong>. Sem essa proteção, aumentar o tamanho de um processador pode também aumentar a quantidade de falhas.</p>
-<h2>O que é um qubit?</h2>
-<p>O bit clássico representa informação como 0 ou 1. Um qubit é uma unidade física que pode ser preparada em uma combinação quântica desses estados. Essa possibilidade, chamada superposição, junto com o emaranhamento, permite certos tipos de processamento diferentes dos usados em máquinas clássicas.</p>
-<p>Mas um qubit não é simplesmente um bit que vale zero e um ao mesmo tempo em qualquer sentido cotidiano. Seu estado é descrito matematicamente por amplitudes de probabilidade, e uma medição produz um resultado concreto. Preservar essas relações delicadas é parte central do desafio de engenharia.</p>
-<h2>Por que os erros aparecem?</h2>
-<p>Qubits podem interagir com o ambiente, perder coerência ou sofrer falhas durante operações e medições. Temperatura, ruído eletromagnético, imperfeições de fabricação e controle dos pulsos são alguns dos fatores que os pesquisadores precisam administrar. O nome geral para a perda das propriedades quânticas relevantes é decoerência.</p>
-<p>Em um computador clássico, cópias redundantes de informação podem ajudar a detectar e corrigir erros. No mundo quântico, não é possível simplesmente copiar um estado quântico desconhecido de maneira perfeita. A correção precisa ser feita por códigos especiais que distribuem a informação lógica entre vários qubits físicos e medem sinais de erro sem revelar diretamente o estado que se deseja preservar.</p>
-<h2>O que é um qubit lógico?</h2>
-<p>Um qubit lógico é uma unidade de informação protegida por um conjunto de qubits físicos. Em vez de depender de um único componente, o sistema usa redundância e medições de síndrome para identificar padrões de erro e corrigi-los. O objetivo é que a informação lógica fique mais estável do que cada componente isolado.</p>
-<p>Um marco importante ocorreu com o processador Willow, do Google Quantum AI. Em um estudo publicado na <em>Nature</em>, a equipe demonstrou um código de superfície em que a taxa de erro lógico diminuía à medida que o tamanho do código aumentava. Esse comportamento abaixo do limiar é essencial: significa que adicionar recursos à correção pode, de fato, tornar a informação mais confiável.</p>
-<h2>Isso significa que os computadores quânticos já são úteis em tudo?</h2>
-<p>Não. Uma demonstração de correção de erros é um avanço científico e de engenharia, mas não equivale a ter um computador quântico de grande escala, tolerante a falhas e capaz de resolver problemas comerciais importantes. O desempenho também depende do número de operações confiáveis que o sistema consegue executar, da conectividade entre qubits, do tempo de coerência e da qualidade da correção.</p>
-<p>Outro cuidado importante envolve os benchmarks. Uma tarefa criada para demonstrar uma vantagem sobre computadores clássicos pode não ter aplicação prática direta. O próprio Google diferencia demonstrações de desempenho em tarefas específicas da meta de executar algoritmos úteis para problemas científicos e industriais.</p>
-<div class="note"><strong>O avanço:</strong> experimentos já demonstram regimes em que a correção de erros melhora conforme o código cresce. <strong>O desafio:</strong> escalar essa proteção para circuitos longos e aplicações úteis, com custos e taxas de falha controlados.</div>
-<h2>Uma tecnologia ainda em construção</h2>
-<p>O caminho para computadores quânticos tolerantes a falhas exige avanços simultâneos em materiais, fabricação, controle, criogenia, algoritmos e teoria da informação. Não é uma corrida medida apenas pela quantidade de qubits anunciada. A pergunta mais importante é quantas operações confiáveis o sistema consegue realizar e para quais problemas isso oferece uma vantagem real.</p>
-<div class="source"><small>Fontes e leituras</small><ul><li><a href="https://doi.org/10.1038/s41586-024-08449-y" target="_blank" rel="noopener noreferrer">Google Quantum AI — Quantum error correction below the surface code threshold, Nature (2025)</a></li><li><a href="https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/" target="_blank" rel="noopener noreferrer">Google — Meet Willow, our state-of-the-art quantum chip</a></li><li><a href="https://qir.mit.edu/benchmarking/" target="_blank" rel="noopener noreferrer">MIT Quantum Index Report 2026 — Quantum Processor Benchmarking</a></li></ul><p>Reportagem produzida com base nas fontes indicadas. Interpretações e limites das evidências são sinalizados ao longo do texto.</p></div>
-</article><section class="article-related" data-article-related aria-label="Matérias relacionadas">
-<div class="article-related-heading"><div><div class="eyebrow">Continue explorando</div><h2>Outras ideias para descobrir</h2></div></div>
-<div class="article-related-grid" data-related-grid></div>
-</section>
-</main><footer class="footer"><div class="wrap">Uma Jornada Cósmica · Conhecer o universo é descobrir até onde podemos compreender a realidade.</div></footer></body></html>
+</body></html>

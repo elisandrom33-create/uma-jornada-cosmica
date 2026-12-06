@@ -1,0 +1,51 @@
+{
+  "title": "Uma Jornada Cósmica — Descobertas",
+  "updated": "2026-12-06",
+  "editorial_policy": {
+    "language": "pt-BR",
+    "tone": "sério, acessível, preciso e não sensacionalista",
+    "required_fields": ["title", "slug", "category", "summary", "published_at", "reading_minutes", "body", "sources"],
+    "rules": [
+      "Distinguir fatos observados, hipóteses e questões em aberto.",
+      "Toda afirmação factual relevante deve ter fonte identificável.",
+      "Registrar a data de publicação e revisar informações que possam mudar.",
+      "Não inventar manchetes, números, citações ou links.",
+      "Não publicar conteúdo patrocinado sem identificação explícita."
+    ]
+  },
+  "articles": [
+    {
+      "title": "Uma galáxia do universo primordial",
+      "slug": "galaxia-mom-z14",
+      "path": "/descobertas/galaxia-mom-z14.html",
+      "category": "Astronomia",
+      "summary": "O que uma galáxia observada cerca de 280 milhões de anos após o Big Bang pode revelar sobre o universo primordial.",
+      "published_at": "2026-01-28",
+      "reading_minutes": 3,
+      "status": "published",
+      "sources": [{"name":"NASA","url":"https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"}]
+    },
+    {
+      "title": "Como sabemos que a Terra tem 4,54 bilhões de anos?",
+      "slug": "idade-da-terra",
+      "path": "/descobertas/idade-da-terra.html",
+      "category": "Ciência · Geologia",
+      "summary": "Meteoritos, rochas antigas e datação radiométrica ajudam a estimar a idade do planeta.",
+      "published_at": "2026-01-28",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [{"name":"Fontes científicas indicadas na matéria","url":"https://www.usgs.gov/"}]
+    },
+    {
+      "title": "O fundo do oceano ainda é um território desconhecido",
+      "slug": "oceano-profundo",
+      "path": "/descobertas/oceano-profundo.html",
+      "category": "Oceanos",
+      "summary": "Por que observar diretamente as profundezas marinhas continua sendo um desafio científico.",
+      "published_at": "2026-01-28",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [{"name":"NOAA Ocean Exploration","url":"https://oceanexplorer.noaa.gov/"}]
+    }
+  ]
+}

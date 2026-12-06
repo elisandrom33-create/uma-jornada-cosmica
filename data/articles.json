@@ -46,14 +46,23 @@
       "slug": "idade-da-terra",
       "path": "/descobertas/idade-da-terra.html",
       "category": "Ciência · Geologia",
-      "summary": "Meteoritos, rochas antigas e datação radiométrica ajudam a estimar a idade do planeta.",
+      "summary": "A idade da Terra foi reconstruída com relógios radioativos, minerais antigos e meteoritos. Entenda por que nenhuma rocha isolada conta toda essa história.",
       "published_at": "2026-01-28",
+      "updated_at": "2026-12-06",
       "reading_minutes": 4,
       "status": "published",
       "sources": [
         {
-          "name": "Fontes científicas indicadas na matéria",
-          "url": "https://www.usgs.gov/"
+          "name": "USGS — Geologic Time: Age of the Earth",
+          "url": "https://pubs.usgs.gov/gip/geotime/age.html"
+        },
+        {
+          "name": "NIST — How Do You Know the Age of Fossils and Other Old Things?",
+          "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-know-age-fossils-and-other-old-things"
+        },
+        {
+          "name": "USGS — Geologic Time: Radiometric Time Scale",
+          "url": "https://pubs.usgs.gov/gip/geotime/radiometric.html"
         }
       ]
     },

@@ -20,8 +20,8 @@
     *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#24231f,transparent 48%),var(--bg);color:var(--text);font:17px/1.8 "DM Sans",sans-serif}
     .wrap{width:min(800px,calc(100% - 36px));margin:auto}header{border-bottom:1px solid var(--line)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-size:12px;font-weight:700;letter-spacing:.12em}.back,.source a{color:var(--gold);text-decoration:none}
     .article-head{padding:76px 0 38px}.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.article-head h1{font:600 clamp(38px,7vw,62px)/1.1 "Playfair Display",serif;margin:16px 0}.dek{font-size:19px;color:#d0d0c9;line-height:1.6}.meta{font-size:12px;color:#92938d;margin-top:24px}
-    .cover{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid var(--line);margin:12px 0 30px}.content h2{font:600 30px/1.2 "Playfair Display",serif;margin:42px 0 12px}.content p{color:#d1d1cb}.content blockquote{border-left:2px solid var(--gold);margin:28px 0;padding:4px 0 4px 22px;color:#d5c7a8}.source{padding:22px;margin:40px 0;background:var(--panel);border:1px solid var(--line);border-radius:14px}.source h2{font:600 22px "Playfair Display",serif;margin:0 0 10px}.source li{margin:8px 0;color:var(--muted)}.disclaimer{font-size:12px;color:#92938d}.end{border-top:1px solid var(--line);padding:28px 0;margin-top:45px;color:var(--muted);font-size:12px}
-    @media(max-width:600px){.article-head{padding-top:48px}.dek{font-size:17px}}
+    .cover{margin:8px 0 38px}.cover img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:18px;background:#111}.cover figcaption{font-size:11px;line-height:1.55;color:#92938d;margin:11px 3px 0}.cover figcaption a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}.content h2{font:600 30px/1.2 "Playfair Display",serif;margin:42px 0 12px}.content p{color:#d1d1cb}.content blockquote{border-left:2px solid var(--gold);margin:28px 0;padding:4px 0 4px 22px;color:#d5c7a8}.source{padding:22px;margin:40px 0;background:var(--panel);border:1px solid var(--line);border-radius:14px}.source h2{font:600 22px "Playfair Display",serif;margin:0 0 10px}.source li{margin:8px 0;color:var(--muted)}.disclaimer{font-size:12px;color:#92938d}.end{border-top:1px solid var(--line);padding:28px 0;margin-top:45px;color:var(--muted);font-size:12px}
+    @media(max-width:600px){.article-head{padding-top:48px}.dek{font-size:17px}.cover{margin:4px 0 30px}.cover img{aspect-ratio:4/3;border-radius:13px}}
   </style>
 </head>
 <body>
@@ -34,8 +34,11 @@
       <p class="dek">{{RESUMO}}</p>
       <div class="meta">Publicado em {{DATA_FORMATADA}} · {{MINUTOS}} min de leitura · Revisado em {{DATA_REVISAO}}</div>
     </header>
-    <!-- Opcional: imagem de capa com texto alternativo descritivo. -->
-    <!-- <img class="cover" src="/assets/imagens/{{IMAGEM}}" alt="{{TEXTO_ALTERNATIVO}}"> -->
+    <!-- Imagem de capa obrigatória: use imagem pertinente, crédito e link da origem. -->
+    <figure class="cover">
+      <img src="{{URL_DA_IMAGEM}}" alt="{{TEXTO_ALTERNATIVO_DESCRITIVO}}" fetchpriority="high">
+      <figcaption>{{LEGENDA_E_CREDITO_DA_IMAGEM}} <a href="{{URL_DA_ORIGEM_DA_IMAGEM}}" target="_blank" rel="noopener noreferrer">Ver origem da imagem</a></figcaption>
+    </figure>
     <div class="content">
       <p>{{ABERTURA_QUE_APRESENTA_A_PERGUNTA_CENTRAL}}</p>
       <h2>{{PRIMEIRO_INTERTITULO}}</h2>

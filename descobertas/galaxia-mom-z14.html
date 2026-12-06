@@ -14,15 +14,64 @@ header{border-bottom:1px solid var(--line);background:#050607ef}.nav{height:72px
 main{padding:72px 0 90px}.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.date{color:#8f908a;font-size:12px;margin-top:12px}h1{font:600 clamp(38px,7vw,62px)/1.08 "Playfair Display",serif;letter-spacing:-.025em;margin:20px 0}.intro{font-size:19px;line-height:1.7;color:#d1d1ca;max-width:760px;margin:0 0 38px}.article{border-top:1px solid var(--line);padding-top:30px}.article h2{font:600 27px/1.25 "Playfair Display",serif;margin:38px 0 12px}.article p{color:#d0d0ca;margin:0 0 20px}.article strong{color:#fff}.note{margin:30px 0;padding:22px 24px;border-left:2px solid var(--gold);background:#ffffff08;color:#d8d5ca}.source{margin-top:42px;padding:22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#151715,#0b0d0c)}.source small{display:block;color:var(--gold);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px}.source ul{padding-left:20px;margin:8px 0 0}.source li{margin:9px 0;color:#d0d0ca}.source a{color:#e0c994;text-decoration:underline;text-underline-offset:3px}.source p{font-size:12px;color:#9d9e98;margin:14px 0 0}.footer{border-top:1px solid var(--line);padding:25px 0;color:#92938d;font-size:12px}
 @media(max-width:560px){main{padding:48px 0 64px}.intro{font-size:17px}.nav{height:64px}}
 .cover{margin:8px 0 38px}.cover img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--line);border-radius:18px;background:#111}.cover figcaption{font-size:11px;line-height:1.55;color:#92938d;margin:11px 3px 0}.cover a{color:inherit;text-decoration:none}.cover figcaption a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}@media(max-width:600px){.cover{margin:4px 0 30px}.cover img{aspect-ratio:4/3;border-radius:13px}}
+
+/* Ferramentas de leitura — experiência editorial */
+.reading-progress{position:fixed;inset:0 0 auto;height:3px;background:#ffffff18;z-index:9999;pointer-events:none}
+.reading-progress>span{display:block;height:100%;width:0;background:linear-gradient(90deg,#a98b58,#e1c58d);transition:width .08s linear}
+.article-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:26px 0 34px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#151715,#0b0d0c)}
+.article-tools-label{font-size:11px;color:#aaa9a3;letter-spacing:.08em;text-transform:uppercase;margin-right:auto}
+.article-tool-button{appearance:none;border:1px solid #c9aa7066;background:#ffffff08;color:#e5d2ad;border-radius:999px;padding:9px 14px;font:600 12px "DM Sans",sans-serif;cursor:pointer;min-height:40px}
+.article-tool-button:hover,.article-tool-button:focus-visible{background:#c9aa701c;border-color:#c9aa70;outline:none}
+.article-reading-status{font-size:11px;color:#aaa9a3;min-width:74px;text-align:right;font-variant-numeric:tabular-nums}
+.article-toc{margin:0 0 34px;border:1px solid var(--line);border-radius:16px;background:#101311;overflow:hidden}
+.article-toc summary{cursor:pointer;list-style:none;padding:17px 20px;color:#e4d2ae;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:space-between}
+.article-toc summary::-webkit-details-marker{display:none}
+.article-toc summary:after{content:"＋";color:var(--gold);font-size:18px}
+.article-toc[open] summary:after{content:"−"}
+.article-toc ol{margin:0;padding:0 22px 20px 44px;display:grid;gap:9px}
+.article-toc li{padding-left:4px;color:#777}
+.article-toc a{color:#d1d0c8;font-size:13px;text-decoration:none}
+.article-toc a:hover,.article-toc a:focus-visible{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+.article-related{margin:58px 0 22px;padding-top:30px;border-top:1px solid var(--line)}
+.article-related-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:20px}
+.article-related-heading .eyebrow{margin-bottom:7px}
+.article-related-heading h2{font:600 clamp(25px,4vw,34px)/1.15 "Playfair Display",serif;margin:0}
+.article-related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.related-card{display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);border-radius:15px;background:linear-gradient(155deg,#151815,#090b0a);transition:transform .2s,border-color .2s}
+.related-card:hover{transform:translateY(-3px);border-color:#c9aa7070}
+.related-card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#171a18}
+.related-card-copy{padding:15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.related-card-category{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.related-card-title{font:600 18px/1.2 "Playfair Display",serif;color:#f2f0e9}
+.related-card-summary{font-size:12px;line-height:1.55;color:#aaa9a3;margin:0}
+.related-card-cta{font-size:11px;font-weight:700;color:var(--gold);margin-top:auto;padding-top:7px}
+@media(max-width:700px){.article-related-grid{grid-template-columns:1fr}.related-card{display:grid;grid-template-columns:112px minmax(0,1fr)}.related-card img{height:100%;min-height:130px;aspect-ratio:auto}.related-card-copy{padding:13px}.article-related-heading{align-items:start;flex-direction:column}}
+@media(max-width:520px){.article-tools{gap:8px;padding:13px}.article-tools-label{flex-basis:100%}.article-reading-status{margin-left:auto}.article-tool-button{padding:8px 11px;font-size:11px}.article-toc ol{padding-left:38px}}
+@media(prefers-reduced-motion:reduce){.reading-progress>span,.related-card{transition:none}}
+
 </style>
 </head>
 <body>
+
+
 <header><div class="wrap nav"><a class="brand" href="/">UMA JORNADA CÓSMICA</a><a class="back" href="/descobertas.html">← Voltar às descobertas</a></div></header>
 <main class="wrap">
 <div class="eyebrow">Astronomia · Telescópio James Webb</div><div class="date">28 de janeiro de 2026 · Revisado em 6 de dezembro de 2026 · Leitura de aproximadamente 5 minutos</div>
 <h1>MoM-z14: uma galáxia do universo primordial</h1>
 <p class="intro">O James Webb confirmou a luz de uma galáxia que já existia quando o universo tinha cerca de 280 milhões de anos. A descoberta amplia nossa visão dos primeiros tempos cósmicos — e levanta perguntas sobre a rapidez com que as primeiras estrelas e galáxias surgiram.</p>
 <figure class="cover"><img src="https://cdn.esawebb.org/archives/images/screen/weic2603a.jpg" alt="Campo profundo do telescópio James Webb com a galáxia MoM-z14 destacada em um quadro ampliado" fetchpriority="high"><figcaption>A galáxia MoM-z14 aparece destacada em um campo profundo observado pelo James Webb. Crédito: NASA, ESA, CSA, STScI, R. Naidu (MIT) e J. DePasquale (STScI). <a href="https://esawebb.org/images/weic2603a/" target="_blank" rel="noopener noreferrer">Ver origem da imagem</a></figcaption></figure>
+
+<div class="reading-progress" role="progressbar" aria-label="Progresso da leitura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div>
+<section class="article-tools" aria-label="Ferramentas da reportagem">
+<span class="article-tools-label">Explore esta reportagem</span>
+<button class="article-tool-button" type="button" data-article-share>Compartilhar</button>
+<button class="article-tool-button" type="button" data-article-copy>Copiar link</button>
+<output class="article-reading-status" data-reading-status aria-live="off">Leitura 0%</output>
+</section>
+<details class="article-toc" data-article-toc>
+<summary>Índice da reportagem</summary><ol data-article-toc-list></ol>
+</details>
+
 <article class="article">
 <p>Olhar para longe no espaço é também olhar para trás no tempo. A luz não chega instantaneamente: ela viaja pelo universo e pode levar bilhões de anos até alcançar nossos telescópios. Por isso, quando observamos uma galáxia extremamente distante, vemos a luz que ela emitiu em uma etapa muito antiga de sua história.</p>
 <p>É assim que o telescópio espacial James Webb observou <strong>MoM-z14</strong>. A importância do resultado não está apenas na distância: está no que essa galáxia pode revelar sobre um período em que o universo ainda estava dando seus primeiros passos na formação de estruturas.</p>
@@ -58,6 +107,92 @@ main{padding:72px 0 90px}.eyebrow{color:var(--gold);font-size:11px;font-weight:7
 </ul>
 <p>Esta matéria é uma síntese editorial das fontes indicadas. Resultados observacionais, interpretações e hipóteses foram diferenciados; hipóteses sobre estrelas supermassivas e reionização permanecem em investigação.</p></div>
 </article>
+<section class="article-related" data-article-related aria-label="Matérias relacionadas">
+<div class="article-related-heading"><div><div class="eyebrow">Continue explorando</div><h2>Outras ideias para descobrir</h2></div></div>
+<div class="article-related-grid" data-related-grid></div>
+</section>
 </main>
 <footer class="footer"><div class="wrap">Uma Jornada Cósmica · Conhecer o universo é descobrir até onde podemos compreender a realidade.</div></footer>
+<script>
+(function(){
+  const root=document.querySelector('.article,.content');
+  if(!root)return;
+  const progress=document.querySelector('.reading-progress');
+  const progressFill=progress&&progress.querySelector('span');
+  const status=document.querySelector('[data-reading-status]');
+  const headings=Array.from(root.querySelectorAll('h2')).filter(h=>!h.closest('.source'));
+  const toc=document.querySelector('[data-article-toc]');
+  const tocList=document.querySelector('[data-article-toc-list]');
+  const slugify=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  if(tocList&&headings.length){
+    headings.forEach((heading,index)=>{
+      if(!heading.id)heading.id='secao-'+(index+1)+'-'+slugify(heading.textContent.trim());
+      const li=document.createElement('li');
+      const link=document.createElement('a');
+      link.href='#'+heading.id;
+      link.textContent=heading.textContent.trim();
+      li.append(link);tocList.append(li);
+    });
+    toc.querySelector('summary').setAttribute('aria-label','Abrir índice com '+headings.length+' seções');
+  }else if(toc){toc.hidden=true;}
+  let ticking=false;
+  function updateProgress(){
+    const start=root.getBoundingClientRect().top+window.scrollY;
+    const total=Math.max(0,root.offsetHeight-window.innerHeight);
+    const traveled=window.scrollY-start;
+    const value=total>0?Math.max(0,Math.min(100,Math.round(traveled/total*100))):(window.scrollY>=start?100:0);
+    if(progressFill)progressFill.style.width=value+'%';
+    if(progress)progress.setAttribute('aria-valuenow',String(value));
+    if(status)status.textContent='Leitura '+value+'%';
+    ticking=false;
+  }
+  function onScroll(){if(!ticking){window.requestAnimationFrame(updateProgress);ticking=true;}}
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  updateProgress();
+  const shareButton=document.querySelector('[data-article-share]');
+  const copyButton=document.querySelector('[data-article-copy]');
+  const shareTitle=document.querySelector('h1')?.textContent.trim()||document.title;
+  const shareUrl=window.location.href.split('#')[0];
+  async function copyLink(){
+    try{
+      if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(shareUrl);}
+      else{
+        const field=document.createElement('textarea');field.value=shareUrl;field.style.position='fixed';field.style.opacity='0';document.body.append(field);field.select();
+        const copied=document.execCommand('copy');field.remove();if(!copied)throw new Error('copy unavailable');
+      }
+      if(copyButton){copyButton.textContent='Link copiado';window.setTimeout(()=>copyButton.textContent='Copiar link',2200);}
+    }catch(error){if(copyButton)copyButton.textContent='Não foi possível copiar';}
+  }
+  if(copyButton)copyButton.addEventListener('click',copyLink);
+  if(shareButton)shareButton.addEventListener('click',async()=>{
+    if(navigator.share){
+      try{await navigator.share({title:shareTitle,text:'Leia esta reportagem da Uma Jornada Cósmica.',url:shareUrl});}
+      catch(error){if(error&&error.name!=='AbortError')await copyLink();}
+    }else{await copyLink();}
+  });
+  const relatedGrid=document.querySelector('[data-related-grid]');
+  const relatedSection=document.querySelector('[data-article-related]');
+  if(relatedGrid&&relatedSection){
+    fetch('/data/articles.json').then(response=>{if(!response.ok)throw new Error('catalog unavailable');return response.json();}).then(data=>{
+      const current=window.location.pathname;
+      const published=(data.articles||[]).filter(item=>item.status==='published'&&item.path!==current&&item.image&&item.alt);
+      const category=document.querySelector('.eyebrow')?.textContent.trim().split(/[·|]/)[0].trim().toLocaleLowerCase('pt-BR')||'';
+      const ranked=published.map(item=>({...item,score:(item.category||'').toLocaleLowerCase('pt-BR').split(/[·|]/)[0].trim()===category?1:0}));
+      ranked.sort((a,b)=>b.score-a.score||b.published_at.localeCompare(a.published_at));
+      ranked.slice(0,3).forEach(item=>{
+        const card=document.createElement('a');card.className='related-card';card.href=item.path;
+        const image=document.createElement('img');image.src=item.image;image.alt=item.alt;image.loading='lazy';image.decoding='async';card.append(image);
+        const copy=document.createElement('div');copy.className='related-card-copy';
+        const cat=document.createElement('span');cat.className='related-card-category';cat.textContent=item.category;
+        const title=document.createElement('span');title.className='related-card-title';title.textContent=item.title;
+        const summary=document.createElement('p');summary.className='related-card-summary';summary.textContent=item.summary;
+        const cta=document.createElement('span');cta.className='related-card-cta';cta.textContent='Ler reportagem →';
+        copy.append(cat,title,summary,cta);card.append(copy);relatedGrid.append(card);
+      });
+      if(!relatedGrid.children.length)relatedSection.hidden=true;
+    }).catch(()=>{relatedSection.hidden=true;});
+  }
+})();
+</script>
 </body></html>

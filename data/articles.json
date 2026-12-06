@@ -185,6 +185,143 @@
       "caption": "Bennu é um asteroide de superfície irregular, formado por blocos e fragmentos rochosos. Imagem da missão OSIRIS-REx, NASA/Goddard/University of Arizona; reprodução via Scientific American.",
       "kicker": "A química da vida pode começar muito antes da vida",
       "image_source_url": "https://www.scientificamerican.com/article/pebbles-from-an-asteroid-are-about-to-be-delivered-to-earth-and-its-totally-awesome/"
+    },
+    {
+      "title": "O mecanismo de Anticítera: o computador que veio da Grécia antiga",
+      "slug": "mecanismo-de-anticitera-computador-antigo",
+      "path": "/descobertas/mecanismo-de-anticitera-computador-antigo.html",
+      "category": "História",
+      "summary": "Resgatado de um naufrágio, um conjunto de engrenagens de bronze revelou uma máquina capaz de acompanhar ciclos astronômicos. O que sabemos — e o que ainda permanece em debate — sobre esse artefato extraordinário?",
+      "published_at": "2026-12-06",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Ministério da Cultura da Grécia — The Antikythera Mechanism",
+          "url": "https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html"
+        },
+        {
+          "name": "Seiradakis & Edmunds — Our current knowledge of the Antikythera Mechanism, Nature Astronomy (2018)",
+          "url": "https://www.nature.com/articles/s41550-017-0347-2"
+        },
+        {
+          "name": "Freeth et al. — Decoding the ancient Greek astronomical calculator, Nature (2006)",
+          "url": "https://doi.org/10.1038/nature05357"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mechanism_of_Antikythera%2C_150-100_BC%2C_NAMA%2C_191435.jpg",
+      "alt": "Fragmento corroído do mecanismo de Anticítera, com engrenagens circulares de bronze exposto em suporte de museu",
+      "caption": "Fragmento do mecanismo de Anticítera, datado aproximadamente de 150 a 100 a.C., preservado no Museu Arqueológico Nacional de Atenas. Foto: Zde / Wikimedia Commons, CC BY-SA.",
+      "kicker": "Uma máquina antiga para calcular os movimentos do céu",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera,_150-100_BC,_NAMA,_191435.jpg"
+    },
+    {
+      "title": "Computação quântica: por que corrigir erros é tão difícil?",
+      "slug": "computacao-quantica-correcao-erros",
+      "path": "/descobertas/computacao-quantica-correcao-erros.html",
+      "category": "Tecnologia",
+      "summary": "Qubits são sensíveis ao ambiente e podem perder informação. Pesquisadores estão aprendendo a proteger estados quânticos combinando vários qubits físicos em unidades lógicas mais confiáveis.",
+      "published_at": "2026-12-06",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Google Quantum AI — Quantum error correction below the surface code threshold, Nature (2025)",
+          "url": "https://doi.org/10.1038/s41586-024-08449-y"
+        },
+        {
+          "name": "Google — Meet Willow, our state-of-the-art quantum chip",
+          "url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/"
+        },
+        {
+          "name": "MIT Quantum Index Report 2026 — Quantum Processor Benchmarking",
+          "url": "https://qir.mit.edu/benchmarking/"
+        }
+      ],
+      "image": "https://img.digitimes.com/newsshow/20241211pr201_files/3_2b.jpg",
+      "alt": "Chip quântico Willow apresentado por uma mão com luva, em uma montagem de laboratório",
+      "caption": "O processador quântico Willow, desenvolvido pelo Google Quantum AI. Imagem: Google Quantum AI, reproduzida em cobertura da DigiTimes.",
+      "kicker": "O desafio não é apenas calcular: é manter a informação intacta",
+      "image_source_url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/"
+    },
+    {
+      "title": "Consciência: o que acontece no cérebro quando percebemos o mundo?",
+      "slug": "o-que-a-ciencia-sabe-sobre-consciencia",
+      "path": "/descobertas/o-que-a-ciencia-sabe-sobre-consciencia.html",
+      "category": "Consciência",
+      "summary": "Um estudo internacional publicado na Nature comparou duas teorias influentes da consciência em 256 participantes. Os resultados desafiaram partes de ambas — e mostram por que a pergunta continua aberta.",
+      "published_at": "2026-12-06",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Cogitate Consortium — Adversarial testing of global neuronal workspace and integrated information theories of consciousness, Nature (2025)",
+          "url": "https://www.nature.com/articles/s41586-025-08888-1"
+        },
+        {
+          "name": "Nature — Research briefing: Testing theories of consciousness",
+          "url": "https://www.nature.com/articles/s41586-025-08888-1"
+        }
+      ],
+      "image": "https://irp.nih.gov/sites/default/files/styles/image_half/public/media/image/2023-03/blog-examining_the_roots_of_opioid_use_disorder-fMRI_scanner.jpg?itok=MFN3W9Ky",
+      "alt": "Pessoa sendo posicionada em equipamento de ressonância magnética funcional em ambiente de pesquisa",
+      "caption": "Equipamento de ressonância magnética funcional usado para investigar a atividade cerebral. Foto: NIH Intramural Research Program.",
+      "kicker": "Duas teorias influentes foram colocadas à prova",
+      "image_source_url": "https://irp.nih.gov/blog/post/2023/03/examining-the-roots-of-opioid-use-disorder"
+    },
+    {
+      "title": "O passado ainda existe? Um debate filosófico sobre a realidade do tempo",
+      "slug": "o-tempo-so-existe-no-presente",
+      "path": "/descobertas/o-tempo-so-existe-no-presente.html",
+      "category": "Filosofia",
+      "summary": "Para o presentismo, só o presente existe. Para o eternalismo, passado, presente e futuro fazem parte da realidade. Conheça as ideias, suas diferenças e por que a pergunta permanece em aberto.",
+      "published_at": "2026-12-06",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Stanford Encyclopedia of Philosophy — Time",
+          "url": "https://plato.stanford.edu/entries/time/"
+        },
+        {
+          "name": "Stanford Encyclopedia of Philosophy — Presentism",
+          "url": "https://plato.stanford.edu/entries/presentism/"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/SunDialAiKhanoum.jpg",
+      "alt": "Relógio solar antigo de pedra, com marcações para acompanhar a passagem aparente do Sol",
+      "caption": "Relógio solar antigo de Ai Khanoum, um instrumento que relaciona a passagem aparente do Sol à medição do tempo. Imagem: Wikimedia Commons.",
+      "kicker": "O agora é tudo o que existe — ou apenas o ponto em que estamos?",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:SunDialAiKhanoum.jpg"
+    },
+    {
+      "title": "Tradição oral: como histórias preservam a memória de um povo",
+      "slug": "tradicao-oral-memoria-cultura",
+      "path": "/descobertas/tradicao-oral-memoria-cultura.html",
+      "category": "Cultura",
+      "summary": "Provérbios, cantos, narrativas e mitos transmitem conhecimentos e valores entre gerações. A UNESCO destaca que esse patrimônio vive na prática das comunidades — não apenas em arquivos.",
+      "published_at": "2026-12-06",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "UNESCO — Oral traditions and expressions, including language as a vehicle of intangible cultural heritage",
+          "url": "https://ich.unesco.org/en/oral-traditions-and-expressions-00053"
+        },
+        {
+          "name": "UNESCO — Frequently Asked Questions on Intangible Cultural Heritage",
+          "url": "https://ich.unesco.org/en/faq-00021"
+        },
+        {
+          "name": "El País — La hikaye palestina: el murmullo infinito de un pueblo",
+          "url": "https://elpais.com/planeta-futuro/2025-10-13/la-hikaye-palestina-el-murmullo-infinito-de-un-pueblo.html"
+        }
+      ],
+      "image": "https://imagenes.elpais.com/resizer/v2/OCHMB4LPTRH3PJT4TNOVIUJZHI.jpg?auth=f1594922b9de842c73ba66478902cdc613ae4c4f70da91382b2c5c5df65a0863&width=1200",
+      "alt": "Mulher palestina mais velha sentada em roda com crianças durante uma narrativa tradicional",
+      "caption": "Uma contadora de histórias palestina compartilha a tradição hikaye com crianças. Foto: El País.",
+      "kicker": "A memória coletiva também é transmitida pela voz",
+      "image_source_url": "https://elpais.com/planeta-futuro/2025-10-13/la-hikaye-palestina-el-murmullo-infinito-de-un-pueblo.html"
     }
   ]
 }

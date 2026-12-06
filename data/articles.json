@@ -4,17 +4,7 @@
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
-    "required_fields": [
-      "title",
-      "slug",
-      "path",
-      "category",
-      "summary",
-      "published_at",
-      "reading_minutes",
-      "status",
-      "sources"
-    ],
+    "required_fields": ["title", "slug", "path", "category", "summary", "published_at", "reading_minutes", "status", "sources"],
     "rules": [
       "Distinguir fatos observados, hipóteses e questões em aberto.",
       "Toda afirmação factual relevante deve ter fonte identificável.",
@@ -36,18 +26,9 @@
       "reading_minutes": 5,
       "status": "published",
       "sources": [
-        {
-          "name": "NASA — Webb Pushes Boundaries of Observable Universe Closer to Big Bang",
-          "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"
-        },
-        {
-          "name": "Naidu et al. — A Cosmic Miracle: A Remarkably Luminous Galaxy at zspec = 14.44 Confirmed with JWST",
-          "url": "https://doi.org/10.33232/001c.156033"
-        },
-        {
-          "name": "ESA/Webb — Webb pushes boundaries of observable Universe closer to Big Bang",
-          "url": "https://esawebb.org/news/weic2603/"
-        }
+        {"name": "NASA — Webb Pushes Boundaries of Observable Universe Closer to Big Bang", "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"},
+        {"name": "Naidu et al. — A Cosmic Miracle: A Remarkably Luminous Galaxy at zspec = 14.44 Confirmed with JWST", "url": "https://doi.org/10.33232/001c.156033"},
+        {"name": "ESA/Webb — Webb pushes boundaries of observable Universe closer to Big Bang", "url": "https://esawebb.org/news/weic2603/"}
       ]
     },
     {
@@ -61,18 +42,9 @@
       "reading_minutes": 4,
       "status": "published",
       "sources": [
-        {
-          "name": "USGS — Geologic Time: Age of the Earth",
-          "url": "https://pubs.usgs.gov/gip/geotime/age.html"
-        },
-        {
-          "name": "NIST — How Do You Know the Age of Fossils and Other Old Things?",
-          "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-know-age-fossils-and-other-old-things"
-        },
-        {
-          "name": "USGS — Geologic Time: Radiometric Time Scale",
-          "url": "https://pubs.usgs.gov/gip/geotime/radiometric.html"
-        }
+        {"name": "USGS — Geologic Time: Age of the Earth", "url": "https://pubs.usgs.gov/gip/geotime/age.html"},
+        {"name": "NIST — How Do You Know the Age of Fossils and Other Old Things?", "url": "https://www.nist.gov/how-do-you-measure-it/how-do-you-know-age-fossils-and-other-old-things"},
+        {"name": "USGS — Geologic Time: Radiometric Time Scale", "url": "https://pubs.usgs.gov/gip/geotime/radiometric.html"}
       ]
     },
     {
@@ -86,22 +58,10 @@
       "reading_minutes": 5,
       "status": "published",
       "sources": [
-        {
-          "name": "NOAA Ocean Exploration — How much of the ocean has been explored?",
-          "url": "https://oceanexplorer.noaa.gov/ocean-fact/explored/"
-        },
-        {
-          "name": "GEBCO — Release of the GEBCO_2026 Grid",
-          "url": "https://www.gebco.net/news/release-gebco2026-grid"
-        },
-        {
-          "name": "Bell et al. — How little we’ve seen (Science Advances, 2025)",
-          "url": "https://doi.org/10.1126/sciadv.adp8602"
-        },
-        {
-          "name": "Seabed 2030 — Our Mission",
-          "url": "https://seabed2030.org/our-mission/"
-        }
+        {"name": "NOAA Ocean Exploration — How much of the ocean has been explored?", "url": "https://oceanexplorer.noaa.gov/ocean-fact/explored/"},
+        {"name": "GEBCO — Release of the GEBCO_2026 Grid", "url": "https://www.gebco.net/news/release-gebco2026-grid"},
+        {"name": "Bell et al. — How little we’ve seen (Science Advances, 2025)", "url": "https://doi.org/10.1126/sciadv.adp8602"},
+        {"name": "Seabed 2030 — Our Mission", "url": "https://seabed2030.org/our-mission/"}
       ]
     },
     {
@@ -114,18 +74,25 @@
       "reading_minutes": 4,
       "status": "published",
       "sources": [
-        {
-          "name": "NASA Science — What is a light-year?",
-          "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
-        },
-        {
-          "name": "NASA Space Place — What Is a Light-Year?",
-          "url": "https://spaceplace.nasa.gov/light-year/en/"
-        },
-        {
-          "name": "NASA Science — Cosmic Distances",
-          "url": "https://science.nasa.gov/solar-system/cosmic-distances/"
-        }
+        {"name": "NASA Science — What is a light-year?", "url": "https://science.nasa.gov/exoplanets/what-is-a-light-year/"},
+        {"name": "NASA Space Place — What Is a Light-Year?", "url": "https://spaceplace.nasa.gov/light-year/en/"},
+        {"name": "NASA Science — Cosmic Distances", "url": "https://science.nasa.gov/solar-system/cosmic-distances/"}
+      ]
+    },
+    {
+      "title": "A química que pode anteceder a vida",
+      "slug": "quimica-vida-asteroide-bennu",
+      "path": "/descobertas/quimica-vida-asteroide-bennu.html",
+      "category": "Ciência · Astrobiologia",
+      "summary": "Amostras do asteroide Bennu revelaram fosfoésteres, ligações químicas presentes em moléculas fundamentais à vida. O estudo mostra como esses compostos podem surgir sem organismos vivos.",
+      "published_at": "2026-12-06",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {"name": "Hirakawa et al. — Evidence of abiotic phosphorylation in samples from asteroid Bennu, Nature (2026)", "url": "https://www.nature.com/articles/s41586-026-11329-2"},
+        {"name": "Nature Portfolio — Phosphorus compounds on Bennu hint at how organic molecules formed", "url": "https://www.natureasia.com/en/info/press-releases/detail/9493"},
+        {"name": "NASA — OSIRIS-REx Frequently Asked Questions", "url": "https://science.nasa.gov/mission/osiris-rex/osiris-rex-faq/"},
+        {"name": "NASA Science — Bennu: Exploration", "url": "https://science.nasa.gov/solar-system/asteroids/101955-bennu/exploration/"}
       ]
     }
   ]

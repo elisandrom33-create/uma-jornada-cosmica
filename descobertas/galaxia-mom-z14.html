@@ -137,10 +137,10 @@ main{padding:72px 0 90px}.eyebrow{color:var(--gold);font-size:11px;font-weight:7
   }else if(toc){toc.hidden=true;}
   let ticking=false;
   function updateProgress(){
-    const rect=root.getBoundingClientRect();
-    const total=root.offsetHeight-window.innerHeight*.45;
-    const traveled=Math.max(0,Math.min(total,-rect.top+window.innerHeight*.15));
-    const value=total>0?Math.round(traveled/total*100):0;
+    const start=root.getBoundingClientRect().top+window.scrollY;
+    const total=Math.max(0,root.offsetHeight-window.innerHeight);
+    const traveled=window.scrollY-start;
+    const value=total>0?Math.max(0,Math.min(100,Math.round(traveled/total*100))):(window.scrollY>=start?100:0);
     if(progressFill)progressFill.style.width=value+'%';
     if(progress)progress.setAttribute('aria-valuenow',String(value));
     if(status)status.textContent='Leitura '+value+'%';

@@ -26,18 +26,27 @@
   },
   "articles": [
     {
-      "title": "Uma galáxia do universo primordial",
+      "title": "MoM-z14: uma galáxia do universo primordial",
       "slug": "galaxia-mom-z14",
       "path": "/descobertas/galaxia-mom-z14.html",
       "category": "Astronomia",
-      "summary": "O que uma galáxia observada cerca de 280 milhões de anos após o Big Bang pode revelar sobre o universo primordial.",
+      "summary": "Confirmada com desvio para o vermelho de 14,44, MoM-z14 é observada como era quando o universo tinha cerca de 280 milhões de anos. Sua luminosidade e composição química ajudam a investigar a formação das primeiras galáxias.",
       "published_at": "2026-01-28",
-      "reading_minutes": 3,
+      "updated_at": "2026-12-06",
+      "reading_minutes": 5,
       "status": "published",
       "sources": [
         {
-          "name": "NASA",
+          "name": "NASA — Webb Pushes Boundaries of Observable Universe Closer to Big Bang",
           "url": "https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/"
+        },
+        {
+          "name": "Naidu et al. — A Cosmic Miracle: A Remarkably Luminous Galaxy at zspec = 14.44 Confirmed with JWST",
+          "url": "https://doi.org/10.33232/001c.156033"
+        },
+        {
+          "name": "ESA/Webb — Webb pushes boundaries of observable Universe closer to Big Bang",
+          "url": "https://esawebb.org/news/weic2603/"
         }
       ]
     },

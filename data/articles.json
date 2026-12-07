@@ -31,6 +31,27 @@
   },
   "articles": [
     {
+      "title": "A teia cósmica: o capítulo 17 de Uma Jornada Cósmica, com imagens da NASA e a voz do audiolivro",
+      "slug": "a-teia-cosmica",
+      "path": "/descobertas/a-teia-cosmica.html",
+      "category": "Astronomia",
+      "summary": "No capítulo 17 de Uma Jornada Cósmica, Téo flutua acima da Via Láctea e enxerga a teia cósmica, a estrutura em larga escala do universo. Esta matéria traz o trecho do livro, ilustrado com imagens e vídeo da NASA e com a narração original do audiolivro.",
+      "published_at": "2026-12-07",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — NASA Image Library — Campo Profundo do Hubble e Evolution of Galaxies",
+          "url": "https://images.nasa.gov/details/PIA12110"
+        }
+      ],
+      "image": "https://images-assets.nasa.gov/image/PIA12110/PIA12110~orig.jpg",
+      "alt": "Campo Profundo do Hubble: milhares de galáxias em um pequeno pedaço do céu",
+      "caption": "O Campo Profundo do Hubble: cada ponto de luz é uma galáxia inteira. Crédito: NASA, ESA, STScI.",
+      "kicker": "Do átomo à teia cósmica, com imagens da NASA e a voz do audiolivro.",
+      "image_source_url": "https://images.nasa.gov/details/PIA12110"
+    },
+    {
       "title": "NASA divulga as primeiras imagens do telescópio espacial Nancy Grace Roman",
       "slug": "telescopio-roman-primeiras-imagens",
       "path": "/descobertas/telescopio-roman-primeiras-imagens.html",

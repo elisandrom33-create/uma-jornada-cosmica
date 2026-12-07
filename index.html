@@ -62,6 +62,34 @@ header{background:#050607eF}
 .preview-label{border-color:#c9aa704d;background:#090b0bee;color:#d5c7a8}
 @media(max-width:850px){.hero{background-position:58% center}}
 
+
+/* Menu movel (hamburguer) e cabecalho compacto em telas estreitas */
+.nav-toggle-input{position:absolute;width:1px;height:1px;opacity:0}
+.nav-toggle{display:none}
+header .nav-cta{white-space:nowrap}
+@media(max-width:920px){
+.nav{justify-content:flex-start;gap:14px}
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:auto;border:1px solid var(--line);border-radius:10px;background:transparent;color:#f5f7ff;font-size:17px;line-height:1;cursor:pointer;flex:0 0 auto}
+.nav-toggle .nav-toggle-close{display:none}
+#nav-toggle:checked~.nav-toggle .nav-toggle-open{display:none}
+#nav-toggle:checked~.nav-toggle .nav-toggle-close{display:inline}
+#nav-toggle:focus-visible~.nav-toggle{outline:2px solid #c9aa70;outline-offset:2px}
+.nav-cta{margin-left:0}
+.navlinks{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin-left:0;padding:6px 20px 14px;background:rgba(5,6,7,.97);border-bottom:1px solid var(--line)}
+.navlinks a{padding:12px 0;border-bottom:1px solid #ffffff14;font-size:15px}
+.navlinks a:last-child{border-bottom:0}
+.navlinks a:nth-child(3),.navlinks a:nth-child(4){display:block}
+#nav-toggle:checked~.navlinks{display:flex}
+}
+@media(max-width:560px){
+header .wrap{width:calc(100% - 24px)}
+.nav{gap:6px;height:58px}
+.brand{font-size:12px;gap:6px}
+.brandmark{width:26px;height:26px}
+.nav-cta{padding:8px 9px;font-size:12px}
+.cta-arrow{display:none}
+}
+html,body{overflow-x:clip}
 </style>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -79,8 +107,9 @@ header{background:#050607eF}
 <div class="topline"></div>
 <header><div class="wrap nav">
 <a class="brand" href="#"><span class="brandmark"></span><span>UMA JORNADA CÓSMICA</span></a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Abrir menu de navegação"><label for="nav-toggle" class="nav-toggle" aria-hidden="true"><span class="nav-toggle-open">☰</span><span class="nav-toggle-close">✕</span></label>
 <nav class="navlinks" aria-label="Navegação principal"><a href="#descobertas">Descobertas</a><a href="#explorar">Explorar</a><a href="#videos">Vídeos</a><a href="#comunidade">Comunidade</a><a href="#livro">O livro</a></nav>
-<a class="nav-cta" href="/livro.html#comprar">Conheça o livro ↗</a>
+<a class="nav-cta" href="/livro.html#comprar">Conheça o livro <span class="cta-arrow" aria-hidden="true">↗</span></a>
 </div></header>
 <main>
 <section class="hero"><div class="wrap"><div class="hero-inner">

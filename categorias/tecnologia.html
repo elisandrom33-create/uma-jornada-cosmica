@@ -27,6 +27,30 @@
 .empty-state p{max-width:650px}
 @media(max-width:650px){.hero{padding:70px 0 54px}.hero:after{width:240px;height:240px;right:-110px;opacity:.65}.lead{font-size:16px}.content{padding:34px 0}#category-articles{grid-template-columns:1fr;gap:16px}.category-cover img{aspect-ratio:16/10}.category-card-body{padding:18px}.category-card-body h2{font-size:23px}#latest-articles>h2{margin-bottom:20px}}
 
+
+/* Menu movel (hamburguer) e cabecalho compacto em telas estreitas */
+.nav-toggle-input{position:absolute;width:1px;height:1px;opacity:0}
+.nav-toggle{display:none}
+@media(max-width:920px){
+.nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;margin-left:auto;border:1px solid var(--line);border-radius:10px;background:transparent;color:#f5f5f2;font-size:17px;line-height:1;cursor:pointer;flex:0 0 auto}
+.nav-toggle .nav-toggle-close{display:none}
+#nav-toggle:checked~.nav-toggle .nav-toggle-open{display:none}
+#nav-toggle:checked~.nav-toggle .nav-toggle-close{display:inline}
+#nav-toggle:focus-visible~.nav-toggle{outline:2px solid var(--gold);outline-offset:2px}
+.nav-cta{margin-left:0}
+.navlinks{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin-left:0;padding:6px 18px 14px;background:rgba(5,6,7,.97);border-bottom:1px solid var(--line)}
+.navlinks a{padding:12px 0;border-bottom:1px solid #ffffff14;font-size:15px}
+.navlinks a:last-child{border-bottom:0}
+#nav-toggle:checked~.navlinks{display:flex}
+}
+@media(max-width:520px){
+.nav{gap:6px;width:calc(100% - 24px)}
+.brand{font-size:11px;letter-spacing:.05em;gap:6px}
+.brandmark{width:18px;height:18px}
+.nav-cta{padding:8px 9px;font-size:12px}
+.cta-arrow{display:none}
+}
+html,body{overflow-x:clip}
 </style>  <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -38,7 +62,7 @@
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TZ84S4V5"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager (noscript) --><header><div class="wrap nav"><a class="brand" href="/"><span class="brandmark"></span><span>UMA JORNADA CÓSMICA</span></a><nav class="navlinks" aria-label="Navegação principal"><a href="/#descobertas">Descobertas</a><a href="/#explorar">Explorar</a><a href="/#videos">Vídeos</a><a href="/#comunidade">Comunidade</a><a href="/#livro">O livro</a></nav><a class="nav-cta" href="/livro.html#comprar">Conheça o livro ↗</a></div></header><main><section class="hero"><div class="wrap"><div class="eyebrow">Observatório de conhecimento · Categoria</div><h1>Tecnologia</h1><p class="lead">As ferramentas que transformam nossas possibilidades. Da engenharia à inteligência artificial, acompanhe invenções, sistemas e seus impactos na sociedade.</p></div></section><section class="content wrap"><article class="panel"><span class="status">Ponto de partida</span><h2>Tecnologia e sociedade</h2><p>Uma tecnologia não é apenas um artefato: envolve escolhas de projeto, infraestrutura, usos, consequências e acesso.</p></article><article class="panel"><h2>Leitura relacionada</h2><p>Estamos preparando as primeiras leituras desta categoria. Esta página já organiza o tema e será ampliada com artigos revisados e fontes identificadas.</p><span class="status">Novas leituras em preparação</span></article><p><a class="link" href="/#descobertas">Explorar todas as descobertas →</a></p></section><section class="content wrap" id="latest-articles"><div class="eyebrow">Leituras da categoria</div><h2 style="font:600 30px/1.2 'Playfair Display',serif;margin:12px 0 18px">Matérias publicadas</h2><div id="category-articles" aria-live="polite"><article class="panel"><p>Carregando matérias…</p></article></div></section></main><footer><div class="wrap foot"><div><strong>UMA JORNADA CÓSMICA</strong><br>Conhecer o universo é descobrir até onde podemos compreender a realidade.</div><div><a href="mailto:contato@umajornadacosmica.com.br">Contato</a> · <a href="/livro.html#comprar">O livro</a><br>© Uma Jornada Cósmica</div></div></footer><script>
+  <!-- End Google Tag Manager (noscript) --><header><div class="wrap nav"><a class="brand" href="/"><span class="brandmark"></span><span>UMA JORNADA CÓSMICA</span></a><input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Abrir menu de navegação"><label for="nav-toggle" class="nav-toggle" aria-hidden="true"><span class="nav-toggle-open">☰</span><span class="nav-toggle-close">✕</span></label><nav class="navlinks" aria-label="Navegação principal"><a href="/#descobertas">Descobertas</a><a href="/#explorar">Explorar</a><a href="/#videos">Vídeos</a><a href="/#comunidade">Comunidade</a><a href="/#livro">O livro</a></nav><a class="nav-cta" href="/livro.html#comprar">Conheça o livro <span class="cta-arrow" aria-hidden="true">↗</span></a></div></header><main><section class="hero"><div class="wrap"><div class="eyebrow">Observatório de conhecimento · Categoria</div><h1>Tecnologia</h1><p class="lead">As ferramentas que transformam nossas possibilidades. Da engenharia à inteligência artificial, acompanhe invenções, sistemas e seus impactos na sociedade.</p></div></section><section class="content wrap"><article class="panel"><span class="status">Ponto de partida</span><h2>Tecnologia e sociedade</h2><p>Uma tecnologia não é apenas um artefato: envolve escolhas de projeto, infraestrutura, usos, consequências e acesso.</p></article><article class="panel"><h2>Leitura relacionada</h2><p>Estamos preparando as primeiras leituras desta categoria. Esta página já organiza o tema e será ampliada com artigos revisados e fontes identificadas.</p><span class="status">Novas leituras em preparação</span></article><p><a class="link" href="/#descobertas">Explorar todas as descobertas →</a></p></section><section class="content wrap" id="latest-articles"><div class="eyebrow">Leituras da categoria</div><h2 style="font:600 30px/1.2 'Playfair Display',serif;margin:12px 0 18px">Matérias publicadas</h2><div id="category-articles" aria-live="polite"><article class="panel"><p>Carregando matérias…</p></article></div></section></main><footer><div class="wrap foot"><div><strong>UMA JORNADA CÓSMICA</strong><br>Conhecer o universo é descobrir até onde podemos compreender a realidade.</div><div><a href="mailto:contato@umajornadacosmica.com.br">Contato</a> · <a href="/livro.html#comprar">O livro</a><br>© Uma Jornada Cósmica</div></div></footer><script>
 fetch('/data/articles.json').then(r=>{if(!r.ok)throw new Error('catalog');return r.json()}).then(data=>{
  const category="Tecnologia";
  const list=data.articles.filter(a=>a.status==='published' && a.category.toLocaleLowerCase('pt-BR').includes(category.toLocaleLowerCase('pt-BR')));

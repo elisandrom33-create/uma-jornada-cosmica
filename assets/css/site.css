@@ -2,6 +2,8 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;min-height:100vh;background:linear-gradient(rgba(5,8,18,.48),rgba(5,8,18,.64)),url("https://d2ol7oe51mr4n9.cloudfront.net/user_3MfKEKah8lhRehdZ69GRtFlxPIR/3fd5ed8d-a51a-497b-b7de-d6323aede249.jpg") center 38%/cover fixed no-repeat;color:var(--text);font-family:"DM Sans",system-ui,sans-serif;line-height:1.7}
+.wrap{width:min(100% - 36px,900px);margin:0 auto}
+header{position:sticky;top:0;z-index:50;background:rgba(5,6,7,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;gap:28px;height:64px}.brand{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.12em;color:#f5f5f2;text-decoration:none;white-space:nowrap}.brandmark{width:22px;height:22px;border-radius:50%;flex:0 0 auto;background:radial-gradient(circle at 65% 35%,#f3d68a 0 28%,#c9aa70 55%,#6f5a2e 100%);box-shadow:0 0 0 2px rgba(201,170,112,.35),0 0 14px rgba(201,170,112,.45)}.navlinks{display:flex;align-items:center;gap:18px;margin-left:auto}.navlinks a{font-size:13px;font-weight:600;color:#c9c9c4;text-decoration:none;white-space:nowrap}.navlinks a:hover{color:#f5f5f2}.nav-cta{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:linear-gradient(110deg,#d4bd8d,#a88e5c);color:#10100e;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.nav-cta:hover{filter:brightness(1.07)}@media(max-width:920px){.navlinks{display:none}.nav{height:58px;gap:14px}.nav-cta{margin-left:auto}}
 .page-shell{width:min(100% - 36px,900px);margin:0 auto;padding:48px 0 60px}
 .chapter{padding:36px clamp(22px,5vw,54px);border:0;border-radius:0;background:transparent;box-shadow:none}
 .eyebrow{margin:0 0 12px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-shadow:0 2px 12px #000}
@@ -10,40 +12,41 @@ h1{margin:0 0 22px;font:clamp(48px,8vw,72px)/1.05 "Playfair Display",Georgia,ser
 .reflection{margin:24px 0 0;padding:20px 22px;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;background:#ffffff0d;color:#e2e7f1;font-size:15px;line-height:1.8}
 .reflection strong{color:var(--gold)}
 .chapter-cta{display:flex;justify-content:center;margin:24px 0 0}
-.chapter-cta .button{min-width:220px;box-shadow:0 8px 24px #19a85b40}
+.chapter-cta .button{min-width:220px;box-shadow:0 8px 24px #c9aa7040}
 .checkout-section{margin-top:64px;padding-top:0}
 .checkout-card{max-width:620px;margin:0 auto;padding:clamp(22px,4vw,34px);border:1px solid #ffffff35;border-radius:20px;background:#0e121a;box-shadow:0 22px 75px #0008}
 .checkout-heading h2{margin:0 0 8px;font:clamp(30px,5vw,40px)/1.15 "Playfair Display",Georgia,serif}
 .checkout-heading>p:last-child{margin:0 0 20px;color:var(--muted);font-size:14px}
 .checkout-price{display:flex;justify-content:space-between;align-items:center;padding:15px 0;margin-bottom:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font-size:13px}
 .checkout-price strong{color:#fff;font-size:26px}
+.checkout-top-cta{margin-bottom:18px}.checkout-summary{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:10px}.checkout-summary li{padding:12px 14px;border:1px solid #ffffff22;border-radius:12px;background:#ffffff0d}.checkout-summary strong{display:block;color:var(--gold);font-size:14px}.checkout-summary span{color:var(--muted);font-size:13px}.checkout-trecho{margin:0 0 18px;font-size:13px}.checkout-trecho a{color:var(--gold)}
 .field{display:flex;flex-direction:column;gap:7px;margin-bottom:15px}
-.field span{color:var(--muted);font-size:12px}
+.field span{color:var(--muted);font-size:13px}
 .field input,.field textarea{width:100%;padding:14px;border:1px solid #53617a;border-radius:10px;background:#080f20;color:#fff;font:14px "DM Sans",sans-serif;outline:none}
-.field input:focus,.field textarea:focus{border-color:#65d995;box-shadow:0 0 0 3px #19a85b25}
+.field input:focus,.field textarea:focus{border-color:#c9aa70;box-shadow:0 0 0 3px #c9aa7040}
 .field textarea{resize:vertical;overflow-wrap:anywhere}
 .button{display:inline-flex;justify-content:center;align-items:center;gap:12px;min-height:50px;padding:14px 22px;border:0;border-radius:999px;font:700 14px "DM Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
 .button:hover{transform:translateY(-1px)}
 .button:disabled{opacity:.65;cursor:wait;transform:none}
-.button-primary{background:var(--green);color:#fff}
-.button-primary:hover{background:var(--green-dark)}
+.button-primary{background:linear-gradient(110deg,#d4bd8d,#a88e5c);color:#10100e}
+.button-primary:hover{background:linear-gradient(110deg,#e2cda0,#b59a68)}
 .button-wide{width:100%;margin-top:6px}
-.secure-note{color:#b0bdd1;font-size:12px;line-height:1.55}
+.secure-note{color:#b8b8b8;font-size:13px;line-height:1.55}
 .form-message{min-height:20px;margin:10px 0 0;color:#ffaaaa;font-size:13px}
 .pix-panel[hidden]{display:none}
 .pix-divider{height:1px;background:var(--line);margin:24px 0}
 .pix-panel h3{margin:0;font:28px "Playfair Display",Georgia,serif}
 .pix-instruction{color:var(--muted);font-size:13px}
 .pix-qr{display:block;width:210px;max-width:100%;margin:20px auto;padding:10px;background:#fff;border-radius:12px}
-.button-outline{width:100%;background:transparent;border:1px solid var(--green);color:#8ce2ad}
+.button-outline{width:100%;background:transparent;border:1px solid var(--gold);color:#e8c77a}
 .payment-status{margin:16px 0 8px;padding:12px;border-radius:9px;background:#ffffff0d;color:#e6c879;font-size:13px}
 .payment-status[data-state=success]{color:#8ce2ad}
 .payment-status[data-state=error]{color:#ffaaaa}
 @media(max-width:600px){.page-shell{width:min(100% - 24px,900px);padding:22px 0 36px}.chapter{padding:26px 8px;border-radius:0}.chapter-text{font-size:15px;line-height:1.75}.reflection{padding:16px;font-size:14px}.chapter-cta{margin-top:20px}.chapter-cta .button{width:100%;max-width:320px}.checkout-section{margin-top:64px;padding-top:0}.checkout-card{padding:22px 18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
 /* --- Novo layout: hero, trecho, travessia, autor, captura, FAQ, rodapé --- */
-.hero{display:grid;grid-template-columns:minmax(240px,340px) 1fr;gap:clamp(24px,4vw,48px);align-items:center;padding:12px clamp(22px,5vw,54px) 40px}
-.hero-cover img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 24px 60px #000a,0 0 0 1px #ffffff22}
+.hero{display:grid;grid-template-columns:1fr minmax(240px,340px);gap:clamp(24px,4vw,48px);align-items:center;padding:12px clamp(22px,5vw,54px) 40px;background:#050607}
+.hero-cover img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;height:auto;border-radius:16px;box-shadow:0 24px 60px #000a,0 0 0 1px #ffffff22}
 .hero-copy h1{margin:0 0 16px;font-size:clamp(40px,6vw,64px)}
 .hero-tagline{margin:0 0 20px;color:#fff;font-size:clamp(16px,2vw,19px);line-height:1.7;text-shadow:0 2px 10px #000}
 .hero-price{display:flex;flex-direction:column;gap:2px;margin:0 0 22px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -51,7 +54,7 @@ h1{margin:0 0 22px;font:clamp(48px,8vw,72px)/1.05 "Playfair Display",Georgia,ser
 .hero-price span{color:var(--muted);font-size:13px}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
 .hero-actions .button{min-width:190px}
-section.excerpt,section.journey,section.author,section.capture,section.faq{padding:44px clamp(22px,5vw,54px)}
+section.excerpt,section.journey,section.author,section.capture,section.faq{padding:44px clamp(22px,5vw,54px)}section.journey,section.faq{background:#050607}
 section.excerpt h2,section.journey h2,section.author h2,section.capture h2,section.faq h2{margin:0 0 18px;font:clamp(30px,5vw,40px)/1.15 "Playfair Display",Georgia,serif;text-shadow:0 2px 10px #000}
 .excerpt blockquote{margin:0;padding:24px 26px;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;background:#ffffff0d}
 .excerpt blockquote p{margin:0 0 14px;color:#f2f4fa;font-size:clamp(15px,1.8vw,17px);line-height:1.85}
@@ -70,5 +73,5 @@ section.excerpt h2,section.journey h2,section.author h2,section.capture h2,secti
 .faq details p{margin:10px 0 0;color:var(--muted);font-size:14px;line-height:1.7}
 .site-footer{max-width:900px;margin:0 auto;padding:28px 18px 40px;text-align:center;color:#b0bdd1;font-size:13px;line-height:1.7}
 .site-footer a{color:var(--gold)}
-.checkout-section{margin-top:64px}
-@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:0}.hero-cover{max-width:340px;margin:0 auto}.hero-actions .button{flex:1;min-width:0}}
+.checkout-section{margin-top:64px;padding:44px clamp(22px,5vw,54px);background:#050607}
+@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:0}.hero-cover{max-width:340px;margin:0 auto}.hero-actions .button{flex:1;min-width:0}.checkout-section{padding:32px 18px}}

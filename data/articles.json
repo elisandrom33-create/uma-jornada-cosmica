@@ -58,7 +58,8 @@
       "alt": "Campo profundo do telescópio James Webb com a galáxia MoM-z14 destacada em um quadro ampliado",
       "caption": "A galáxia MoM-z14 aparece destacada em um campo profundo observado pelo James Webb. Crédito: NASA, ESA, CSA, STScI, R. Naidu (MIT) e J. DePasquale (STScI).",
       "kicker": "Uma janela para os primeiros capítulos do universo",
-      "image_source_url": "https://esawebb.org/images/weic2603a/"
+      "image_source_url": "https://esawebb.org/images/weic2603a/",
+      "image_focus": "right center"
     },
     {
       "title": "Como sabemos que a Terra tem 4,54 bilhões de anos?",
@@ -88,7 +89,8 @@
       "alt": "Cristal de zircão azul observado em imagem microscópica",
       "caption": "Um cristal de zircão, mineral capaz de preservar registros de processos geológicos muito antigos. Imagem: The Independent.",
       "kicker": "O planeta tem uma história escrita em minerais",
-      "image_source_url": "https://www.independent.co.uk/news/science/crystal-clear-how-one-tiny-grain-of-zircon-can-tell-us-so-much-about-our-planet-9169158.html"
+      "image_source_url": "https://www.independent.co.uk/news/science/crystal-clear-how-one-tiny-grain-of-zircon-can-tell-us-so-much-about-our-planet-9169158.html",
+      "image_filter": "invert(1) hue-rotate(180deg)"
     },
     {
       "title": "O fundo do oceano ainda é um território desconhecido",

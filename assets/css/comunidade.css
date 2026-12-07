@@ -1,0 +1,99 @@
+/* Camada social — comentários, curtidas, compartilhamento, perfil e feed.
+ * Cores explícitas (sem depender das variáveis do tema da página), para
+ * funcionar tanto nas páginas de matéria quanto na home. Identidade:
+ * fundo escuro, dourado #c9aa70, texto claro. */
+
+/* Barra de engajamento no fim da matéria */
+.social-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:36px 0 8px;padding:18px 20px;border:1px solid #ffffff20;border-radius:16px;background:#111413}
+.social-bar .social-label{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#c9aa70;margin-right:4px}
+.like-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid #c9aa7066;background:transparent;color:#f5f5f2;font:600 13px "DM Sans",sans-serif;cursor:pointer}
+.like-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
+.like-btn.liked{background:#c9aa7022;border-color:#c9aa70;color:#e7c98a}
+.like-btn.liked svg{fill:#e7c98a;stroke:#e7c98a}
+.like-btn:hover{border-color:#c9aa70}
+.like-count{font-weight:700;color:#e7c98a}
+.share-group{display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;gap:6px;padding:9px 13px;border-radius:999px;border:1px solid #ffffff26;background:#ffffff08;color:#e8e8e3;font:600 12px "DM Sans",sans-serif;text-decoration:none;cursor:pointer}
+.share-btn:hover{border-color:#c9aa70;color:#fff}
+.share-btn svg{width:14px;height:14px;fill:currentColor}
+.share-note{width:100%;font-size:12px;color:#b8b8b8;margin:2px 0 0}
+
+/* Comentários */
+.comments{margin:34px 0 8px;padding:26px 22px;border:1px solid #ffffff20;border-radius:18px;background:#111413}
+.comments h2{font:600 26px/1.2 "Playfair Display",Georgia,serif;margin:0 0 6px;color:#f5f5f2}
+.comments .comments-sub{font-size:13px;color:#b8b8b8;margin:0 0 20px}
+.comment-list{display:flex;flex-direction:column;gap:14px;margin:0 0 20px}
+.comment{display:flex;gap:12px;padding:16px;border:1px solid #ffffff14;border-radius:14px;background:#0b0d0d}
+.comment-avatar{width:38px;height:38px;border-radius:50%;flex:0 0 auto;object-fit:cover;background:linear-gradient(135deg,#b8b1a1,#56554e)}
+.comment-avatar-fallback{width:38px;height:38px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;background:linear-gradient(135deg,#c9aa70,#6f5a2e);color:#10100e;font-weight:700;font-size:15px}
+.comment-body{flex:1;min-width:0}
+.comment-head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.comment-author{font-weight:700;font-size:14px;color:#f5f5f2}
+.comment-date{font-size:12px;color:#b8b8b8}
+.comment-text{font-size:14px;line-height:1.6;color:#d1d1cb;margin:6px 0 0;white-space:pre-wrap;overflow-wrap:break-word}
+.comment-article{font-size:12px;color:#c9aa70;margin-top:6px}
+.comment-article a{color:#c9aa70;text-decoration:none}
+.comment-empty{font-size:14px;color:#b8b8b8;padding:18px;border:1px dashed #ffffff26;border-radius:14px;text-align:center}
+.comment-form textarea{width:100%;min-height:96px;resize:vertical;padding:13px 14px;border:1px solid #ffffff26;border-radius:12px;background:#0b0d0d;color:#f5f5f2;font:15px/1.6 "DM Sans",sans-serif}
+.comment-form textarea:focus{outline:2px solid #c9aa70;outline-offset:1px}
+.comment-form-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:12px}
+.comment-submit{padding:11px 22px;border:0;border-radius:999px;background:linear-gradient(110deg,#d4bd8d,#a88e5c);color:#10100e;font:700 13px "DM Sans",sans-serif;cursor:pointer}
+.comment-submit:disabled{opacity:.55;cursor:default}
+.comment-login-note{font-size:13px;color:#b8b8b8}
+.comment-login-note a{color:#c9aa70}
+.comment-status{font-size:13px;color:#b8b8b8;margin-top:10px}
+.comment-setup{font-size:13px;color:#d5c7a8;padding:14px 16px;border:1px solid #c9aa7055;border-radius:12px;background:#1a1710;margin-bottom:16px}
+
+/* Perfil */
+.profile-card{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start;padding:28px;border:1px solid #ffffff20;border-radius:18px;background:#111413;margin:26px 0}
+.profile-avatar{width:84px;height:84px;border-radius:50%;object-fit:cover;background:linear-gradient(135deg,#c9aa70,#6f5a2e)}
+.profile-avatar-fallback{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#c9aa70,#6f5a2e);color:#10100e;font-weight:700;font-size:34px}
+.profile-info{flex:1;min-width:240px}
+.profile-info h2{font:600 28px/1.2 "Playfair Display",Georgia,serif;margin:0 0 4px;color:#f5f5f2}
+.profile-info .profile-email{font-size:13px;color:#b8b8b8;margin:0 0 12px}
+.profile-badge{display:inline-block;padding:5px 10px;border:1px solid #c9aa7055;border-radius:99px;color:#d8c49b;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.profile-bio-label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#c9aa70}
+.profile-bio{width:100%;min-height:74px;resize:vertical;margin-top:8px;padding:12px 13px;border:1px solid #ffffff26;border-radius:12px;background:#0b0d0d;color:#f5f5f2;font:15px/1.6 "DM Sans",sans-serif}
+.profile-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.profile-list{margin:10px 0 30px;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.profile-list li{padding:14px 16px;border:1px solid #ffffff14;border-radius:12px;background:#0b0d0d;font-size:14px}
+.profile-list li a{color:#f5f5f2;text-decoration:none}
+.profile-list li a:hover{color:#e7c98a}
+.profile-list .profile-list-meta{font-size:12px;color:#b8b8b8;margin-top:4px}
+.auth-slot{display:inline-flex;align-items:center;gap:10px}
+.auth-slot img{width:30px;height:30px;border-radius:50%;object-fit:cover}
+.auth-slot a{color:#c9aa70;font-weight:700;text-decoration:none;font-size:13px}
+.auth-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;border:1px solid #c9aa7066;background:transparent;color:#f5f5f2;font:600 13px "DM Sans",sans-serif;cursor:pointer;text-decoration:none}
+.auth-btn:hover{border-color:#c9aa70}
+
+/* Feed da comunidade */
+.feed-hero{padding:64px 0 30px}
+.feed-hero h1{font:600 clamp(36px,6vw,58px)/1.1 "Playfair Display",Georgia,serif;margin:14px 0}
+.feed-hero p{font-size:17px;color:#d0d0c9;max-width:640px;line-height:1.6}
+.feed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.feed-card{border:1px solid #ffffff20;border-radius:18px;background:linear-gradient(145deg,#141719,#090b0c);overflow:hidden;display:flex;flex-direction:column}
+.feed-card img{display:block;width:100%;height:170px;object-fit:cover}
+.feed-card-body{padding:18px;flex:1;display:flex;flex-direction:column}
+.feed-card .tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#a7b7aa;font-weight:700}
+.feed-card h3{font:600 19px/1.3 "Playfair Display",Georgia,serif;margin:8px 0;color:#f5f5f2}
+.feed-card h3 a{color:inherit;text-decoration:none}
+.feed-card p{font-size:13px;color:#b8b8b8;margin:0 0 12px;flex:1}
+.feed-engage{display:flex;gap:14px;font-size:12px;color:#c9aa70;font-weight:700}
+.feed-section{margin:40px 0}
+.feed-section h2{font:600 clamp(26px,4vw,34px)/1.15 "Playfair Display",Georgia,serif;margin:0 0 6px;color:#f5f5f2}
+.feed-section .feed-section-sub{font-size:13px;color:#b8b8b8;margin:0 0 20px}
+.activity-list{display:flex;flex-direction:column;gap:12px}
+.feed-cta{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:44px 0}
+.feed-cta-box{padding:26px;border:1px solid #ffffff20;border-radius:18px;background:#111413}
+.feed-cta-box h3{font:600 24px "Playfair Display",Georgia,serif;margin:8px 0;color:#f5f5f2}
+.feed-cta-box p{font-size:13px;color:#b8b8b8}
+.feed-cta-box .tag{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#c9aa70;font-weight:700}
+
+@media(max-width:850px){.feed-grid{grid-template-columns:1fr 1fr}.feed-cta{grid-template-columns:1fr}}
+@media(max-width:560px){
+  .feed-grid{grid-template-columns:1fr}
+  .social-bar{padding:14px}
+  .share-group{margin-left:0}
+  .comments{padding:20px 14px}
+  .profile-card{padding:20px 14px}
+}

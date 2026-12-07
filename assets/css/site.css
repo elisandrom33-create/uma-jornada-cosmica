@@ -135,3 +135,29 @@ html,body{overflow-x:clip}
 .paywall-card p{color:var(--muted);font-size:14px;margin:0 0 18px}
 .paywall-card .paywall-cta{min-width:220px}
 .paywall-badge{display:inline-block;padding:5px 10px;border:1px solid #c9aa7055;border-radius:99px;color:#d8c49b;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+
+/* Enriquecimento visual: ícones, arte do herói da assinatura, preço sem quebra */
+.sub-price strong{white-space:nowrap}
+.sub-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 85% 20%,#c9aa7016,transparent 45%),#050607}
+.sub-hero-art{position:absolute;right:6%;top:50%;width:150px;height:150px;transform:translateY(-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#d8d2c3,#7b7569 20%,#242321 58%,#080909 72%);box-shadow:0 0 0 2px #c9aa7055,0 0 60px #c9aa7025,0 0 0 34px #c9aa7012,0 0 0 78px #c9aa7008}
+.sub-hero-art::after{content:"";position:absolute;left:50%;top:50%;width:230px;height:70px;border:1px solid #c9aa7070;border-radius:50%;transform:translate(-50%,-50%) rotate(-24deg)}
+@media(max-width:700px){.sub-hero-art{display:none}}
+.sub-benefits li{position:relative;padding-left:58px}
+.benefit-icon{position:absolute;left:18px;top:20px;width:26px;height:26px;color:var(--gold)}
+.benefit-icon svg{width:100%;height:100%;display:block}
+.sub-price-note .note-icon{display:inline-block;width:15px;height:15px;vertical-align:-2px;margin-right:6px;color:var(--gold)}
+.sub-price-note .note-icon svg{width:100%;height:100%;display:block}
+.button .g-icon{width:18px;height:18px;flex:0 0 auto}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:20px;line-height:1;flex:0 0 auto}
+.faq details[open] summary::after{content:"\2212"}
+.journey-list li{position:relative;padding-left:54px}
+.journey-list .j-icon{position:absolute;left:16px;top:18px;width:24px;height:24px;color:var(--gold)}
+.journey-list .j-icon svg{width:100%;height:100%;display:block}
+.checkout-summary li{position:relative;padding-left:52px}
+.checkout-summary .j-icon{position:absolute;left:14px;top:15px;width:22px;height:22px;color:var(--gold)}
+.checkout-summary .j-icon svg{width:100%;height:100%;display:block}
+.author-mark{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#e8d5a4,#a88e5c 55%,#6f5a2e);color:#10100e;font:700 30px "Playfair Display",Georgia,serif;box-shadow:0 0 0 2px #c9aa7055,0 8px 24px #0008;margin-bottom:14px}
+.excerpt blockquote{position:relative}
+.excerpt blockquote::before{content:"\201C";position:absolute;right:20px;top:6px;font:700 72px "Playfair Display",Georgia,serif;color:#c9aa7028;line-height:1;pointer-events:none}

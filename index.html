@@ -62,48 +62,6 @@ header{background:#050607eF}
 .preview-label{border-color:#c9aa704d;background:#090b0bee;color:#d5c7a8}
 @media(max-width:850px){.hero{background-position:58% center}}
 
-/* Portal de entrada: o livro como porta */
-.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-#portal{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 28%,#101623 0,#050607 62%);overflow:auto;padding:28px 18px;transition:opacity .9s ease .35s}
-.portal-energy{position:fixed;inset:0;overflow:hidden;pointer-events:none}
-.portal-swirl{position:absolute;left:50%;top:35%;width:900px;height:900px;transform:translate(-50%,-50%);background:conic-gradient(from 0deg,transparent 0deg,#1c5cff 60deg,transparent 120deg,#7a5cff 180deg,transparent 240deg,#22c8ff 300deg,transparent 360deg);filter:blur(70px);opacity:.5;animation:portal-swirl 46s linear infinite}
-@keyframes portal-swirl{to{transform:translate(-50%,-50%) rotate(360deg)}}
-.portal-rays{position:absolute;left:50%;top:35%;width:1100px;height:1100px;transform:translate(-50%,-50%);background:repeating-conic-gradient(from 0deg,#79baff22 0deg 2deg,transparent 2deg 14deg);animation:portal-swirl 90s linear infinite reverse}
-.portal-glow{position:absolute;left:50%;top:35%;width:520px;height:520px;transform:translate(-50%,-50%);background:radial-gradient(circle,#e7c98a55 0,#e7c98a18 42%,transparent 68%);animation:portal-glow 4.5s ease-in-out infinite}
-@keyframes portal-glow{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(1)}50%{opacity:.95;transform:translate(-50%,-50%) scale(1.08)}}
-.portal-stars{position:absolute;inset:0;background-image:radial-gradient(#e7c98a 1px,transparent 1.4px),radial-gradient(#fff 1px,transparent 1.4px),radial-gradient(#9ecbff 1px,transparent 1.4px);background-size:120px 90px,170px 130px,220px 180px;background-position:0 0,40px 60px,90px 20px;opacity:.4;animation:portal-twinkle 3.2s ease-in-out infinite}
-@keyframes portal-twinkle{0%,100%{opacity:.28}50%{opacity:.5}}
-.portal-burst{position:absolute;left:50%;top:35%;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;pointer-events:none;opacity:0;background:radial-gradient(circle,#fff 0,#ffe9ad 30%,#e7c98a 55%,transparent 72%)}
-.portal-ring{position:absolute;left:50%;top:35%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;pointer-events:none;opacity:0;border:2px solid #9ecbff}
-#portal .portal-inner{width:min(620px,100%);text-align:center;position:relative;animation:portal-enter .8s ease-out}
-@keyframes portal-enter{from{opacity:0}to{opacity:1}}
-.portal-book{margin:0 auto 26px;max-width:560px;perspective:1200px;animation:portal-float 4.5s ease-in-out infinite}
-@keyframes portal-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.portal-book img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #c9aa7055;box-shadow:0 30px 70px #000c,0 0 60px #c9aa7022;transition:transform 1s ease,opacity .9s ease;transform-origin:left center}
-.portal-msg{font:600 clamp(24px,4.6vw,34px)/1.25 "Playfair Display",serif;color:#e9d9ac;margin:0 0 8px;letter-spacing:.01em;text-shadow:0 0 24px #e7c98a44}
-.portal-sub{color:#a5a6a4;font-size:14px;margin:0 0 22px}
-.portal-form{display:flex;gap:10px;max-width:480px;margin:0 auto}
-.portal-form input{flex:1;min-width:0;height:52px;padding:0 18px;border-radius:999px;border:1px solid #ffffff2e;background:#ffffff0a;color:#f5f5f2;font:500 15px "DM Sans",sans-serif;outline:none}
-.portal-form input:focus{border-color:#c9aa70}
-.portal-form input::placeholder{color:#8f908c}
-.portal-form button{height:52px;padding:0 24px;border:0;border-radius:999px;background:linear-gradient(110deg,#d4bd8d,#a88e5c);color:#10100e;font:700 14px "DM Sans",sans-serif;cursor:pointer;white-space:nowrap;box-shadow:0 8px 26px #c4a76a22}
-.portal-form button:hover{filter:brightness(1.08)}
-.portal-hint{color:#8f908c;font-size:12px;margin:14px 0 0}
-.portal-error{display:none;color:#e8a0a0;font-size:13px;margin:12px 0 0}
-.portal-error.show{display:block}
-#portal.opening{opacity:0;pointer-events:none}
-#portal.opening .portal-book{animation:none}
-#portal.opening .portal-book img{transform:rotateY(-155deg) translateX(-24px);opacity:0}
-#portal.opening .portal-burst{animation:portal-burst 1.15s ease-out forwards}
-@keyframes portal-burst{0%{opacity:0;transform:scale(1)}12%{opacity:1}100%{opacity:0;transform:scale(90)}}
-#portal.opening .portal-ring{animation:portal-ring 1.15s ease-out forwards}
-@keyframes portal-ring{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(60)}}
-#portal.gone{display:none}
-html.ujc-entered #portal{display:none}
-body.portal-locked{overflow:hidden}
-@media(max-width:560px){.portal-book{margin-bottom:20px}.portal-form{flex-direction:column}.portal-form button{width:100%}.portal-swirl,.portal-rays{width:700px;height:700px}}
-@media(prefers-reduced-motion:reduce){#portal,.portal-book img{transition:none!important}.portal-swirl,.portal-rays,.portal-glow,.portal-stars,.portal-book,.portal-inner{animation:none!important}}
-
 </style>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -112,31 +70,8 @@ body.portal-locked{overflow:hidden}
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-TZ84S4V5');</script>
   <!-- End Google Tag Manager -->
-  <script>try{if(localStorage.getItem('ujc_portal_entered')==='1'){document.documentElement.className+=' ujc-entered'}}catch(e){}</script>
 </head>
 <body>
-<div id="portal" role="dialog" aria-label="Entrada do site" aria-modal="true">
-  <div class="portal-energy" aria-hidden="true">
-    <div class="portal-swirl"></div>
-    <div class="portal-rays"></div>
-    <div class="portal-glow"></div>
-    <div class="portal-stars"></div>
-    <div class="portal-burst"></div>
-    <div class="portal-ring"></div>
-  </div>
-  <div class="portal-inner">
-    <figure class="portal-book"><img src="https://drive.google.com/uc?id=1VRktuCTgk9T2FMCgzr7FpJnOY6JO8nd9&amp;export=download" alt="Capa do livro Uma Jornada Cósmica, de Elisandro Bitencourt"></figure>
-    <p class="portal-msg">Você está embarcando em uma jornada cósmica</p>
-    <p class="portal-sub">Digite seu e-mail para abrir o livro e entrar.</p>
-    <form class="portal-form" id="portal-form" novalidate>
-      <label class="sr-only" for="portal-email">Seu e-mail</label>
-      <input id="portal-email" type="email" name="email" placeholder="Seu e-mail" autocomplete="email" required>
-      <button type="submit">Entrar na jornada</button>
-    </form>
-    <p class="portal-error" id="portal-error" role="alert">Digite um e-mail válido para entrar.</p>
-    <p class="portal-hint">Sem senha — o e-mail é só a chave para abrir o livro.</p>
-  </div>
-</div>
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TZ84S4V5"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -197,33 +132,5 @@ body.portal-locked{overflow:hidden}
 <section class="section" style="padding-top:0"><div class="wrap"><div class="sponsor"><div><strong>Marcas e instituições que valorizam o conhecimento</strong><br>Um espaço para futuros patrocinadores e parceiros.</div><a class="text-link" href="mailto:contato@umajornadacosmica.com.br">Seja um parceiro ↗</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><div><strong>UMA JORNADA CÓSMICA</strong><br>Conhecer o universo é descobrir até onde podemos compreender a realidade.</div><div><a href="mailto:contato@umajornadacosmica.com.br">Contato</a> · <a href="/livro.html#comprar">O livro</a><br>© Uma Jornada Cósmica</div></div></footer>
-<script>
-(function(){
-  var KEY='ujc_portal_entered';
-  var portal=document.getElementById('portal');
-  if(!portal) return;
-  var form=document.getElementById('portal-form');
-  var email=document.getElementById('portal-email');
-  var error=document.getElementById('portal-error');
-  try{
-    if(localStorage.getItem(KEY)==='1'){ portal.classList.add('gone'); return; }
-  }catch(e){}
-  document.body.classList.add('portal-locked');
-  email.focus();
-  form.addEventListener('submit',function(ev){
-    ev.preventDefault();
-    var v=(email.value||'').trim();
-    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){
-      error.classList.add('show');
-      email.focus();
-      return;
-    }
-    error.classList.remove('show');
-    try{ localStorage.setItem(KEY,'1'); }catch(e){}
-    portal.classList.add('opening');
-    document.body.classList.remove('portal-locked');
-    setTimeout(function(){ portal.classList.add('gone'); },1400);
-  });
-})();
-</script>
+
 </body></html>

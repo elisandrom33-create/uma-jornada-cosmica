@@ -49,7 +49,8 @@
       "alt": "Colagem das sete primeiras imagens do telescópio espacial Nancy Grace Roman, com nebulosas, galáxias e aglomerados de galáxias",
       "caption": "Colagem das sete primeiras imagens do telescópio espacial Nancy Grace Roman. Crédito: NASA, Caltech/IPAC, STScI; processamento de imagem: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA Goddard), Garreth Ruane (JPL), Joon Seo (JPL).",
       "kicker": "Sete olhares inéditos sobre o cosmos",
-      "image_source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      "image_source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "exclusivo": false
     },
     {
       "title": "MoM-z14: uma galáxia do universo primordial",
@@ -80,7 +81,8 @@
       "caption": "A galáxia MoM-z14 aparece destacada em um campo profundo observado pelo James Webb. Crédito: NASA, ESA, CSA, STScI, R. Naidu (MIT) e J. DePasquale (STScI).",
       "kicker": "Uma janela para os primeiros capítulos do universo",
       "image_source_url": "https://esawebb.org/images/weic2603a/",
-      "image_focus": "right center"
+      "image_focus": "right center",
+      "exclusivo": false
     },
     {
       "title": "Como sabemos que a Terra tem 4,54 bilhões de anos?",
@@ -111,7 +113,8 @@
       "caption": "Um cristal de zircão, mineral capaz de preservar registros de processos geológicos muito antigos. Imagem: The Independent.",
       "kicker": "O planeta tem uma história escrita em minerais",
       "image_source_url": "https://www.independent.co.uk/news/science/crystal-clear-how-one-tiny-grain-of-zircon-can-tell-us-so-much-about-our-planet-9169158.html",
-      "image_filter": "invert(1) hue-rotate(180deg)"
+      "image_filter": "invert(1) hue-rotate(180deg)",
+      "exclusivo": false
     },
     {
       "title": "O fundo do oceano ainda é um território desconhecido",
@@ -145,7 +148,8 @@
       "alt": "Chaminé hidrotermal no fundo do mar liberando uma pluma escura e cercada por organismos",
       "caption": "Uma chaminé hidrotermal ativa, cercada por animais adaptados às condições extremas do fundo do mar. Crédito: NOAA Ocean Exploration, 2016 Deepwater Exploration of the Marianas.",
       "kicker": "Um mundo inteiro ainda espera ser observado",
-      "image_source_url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210304/"
+      "image_source_url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210304/",
+      "exclusivo": false
     },
     {
       "title": "Ano-luz: por que uma medida de distância tem nome de tempo?",
@@ -174,7 +178,8 @@
       "alt": "Campo denso de estrelas na região central da Via Láctea, com faixas escuras de poeira interestelar",
       "caption": "Um campo estelar denso na região central da Via Láctea, registrado pelo telescópio Hubble. Crédito: NASA/JPL-Caltech.",
       "kicker": "Olhar para longe é olhar para o passado",
-      "image_source_url": "https://www.jpl.nasa.gov/news/nasa-selects-mission-to-study-churning-chaos-in-milky-way-and-beyond/"
+      "image_source_url": "https://www.jpl.nasa.gov/news/nasa-selects-mission-to-study-churning-chaos-in-milky-way-and-beyond/",
+      "exclusivo": false
     },
     {
       "title": "A química que pode anteceder a vida",
@@ -207,7 +212,8 @@
       "alt": "Asteroide Bennu visto de longe, com superfície irregular coberta por rochas e crateras",
       "caption": "Bennu é um asteroide de superfície irregular, formado por blocos e fragmentos rochosos. Imagem da missão OSIRIS-REx, NASA/Goddard/University of Arizona; reprodução via Scientific American.",
       "kicker": "A química da vida pode começar muito antes da vida",
-      "image_source_url": "https://www.scientificamerican.com/article/pebbles-from-an-asteroid-are-about-to-be-delivered-to-earth-and-its-totally-awesome/"
+      "image_source_url": "https://www.scientificamerican.com/article/pebbles-from-an-asteroid-are-about-to-be-delivered-to-earth-and-its-totally-awesome/",
+      "exclusivo": false
     },
     {
       "title": "O mecanismo de Anticítera: o computador que veio da Grécia antiga",
@@ -236,7 +242,8 @@
       "alt": "Fragmento corroído do mecanismo de Anticítera, com engrenagens circulares de bronze exposto em suporte de museu",
       "caption": "Fragmento do mecanismo de Anticítera, datado aproximadamente de 150 a 100 a.C., preservado no Museu Arqueológico Nacional de Atenas. Foto: Zde / Wikimedia Commons, CC BY-SA.",
       "kicker": "Uma máquina antiga para calcular os movimentos do céu",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera,_150-100_BC,_NAMA,_191435.jpg"
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera,_150-100_BC,_NAMA,_191435.jpg",
+      "exclusivo": false
     },
     {
       "title": "Computação quântica: por que corrigir erros é tão difícil?",
@@ -265,7 +272,8 @@
       "alt": "Chip quântico Willow apresentado por uma mão com luva, em uma montagem de laboratório",
       "caption": "O processador quântico Willow, desenvolvido pelo Google Quantum AI. Imagem: Google Quantum AI, reproduzida em cobertura da DigiTimes.",
       "kicker": "O desafio não é apenas calcular: é manter a informação intacta",
-      "image_source_url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/"
+      "image_source_url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/",
+      "exclusivo": false
     },
     {
       "title": "Consciência: o que acontece no cérebro quando percebemos o mundo?",
@@ -290,7 +298,8 @@
       "alt": "Pessoa sendo posicionada em equipamento de ressonância magnética funcional em ambiente de pesquisa",
       "caption": "Equipamento de ressonância magnética funcional usado para investigar a atividade cerebral. Foto: NIH Intramural Research Program.",
       "kicker": "Duas teorias influentes foram colocadas à prova",
-      "image_source_url": "https://irp.nih.gov/blog/post/2023/03/examining-the-roots-of-opioid-use-disorder"
+      "image_source_url": "https://irp.nih.gov/blog/post/2023/03/examining-the-roots-of-opioid-use-disorder",
+      "exclusivo": false
     },
     {
       "title": "O passado ainda existe? Um debate filosófico sobre a realidade do tempo",
@@ -315,7 +324,8 @@
       "alt": "Relógio solar antigo de pedra, com marcações para acompanhar a passagem aparente do Sol",
       "caption": "Relógio solar antigo de Ai Khanoum, um instrumento que relaciona a passagem aparente do Sol à medição do tempo. Imagem: Wikimedia Commons.",
       "kicker": "O agora é tudo o que existe — ou apenas o ponto em que estamos?",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:SunDialAiKhanoum.jpg"
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:SunDialAiKhanoum.jpg",
+      "exclusivo": false
     },
     {
       "title": "Tradição oral: como histórias preservam a memória de um povo",
@@ -344,7 +354,8 @@
       "alt": "Mulher palestina mais velha sentada em roda com crianças durante uma narrativa tradicional",
       "caption": "Uma contadora de histórias palestina compartilha a tradição hikaye com crianças. Imagem: UNESCO, publicada em reportagem do El País.",
       "kicker": "A memória coletiva também é transmitida pela voz",
-      "image_source_url": "https://elpais.com/planeta-futuro/2025-10-13/la-hikaye-palestina-el-murmullo-infinito-de-un-pueblo.html"
+      "image_source_url": "https://elpais.com/planeta-futuro/2025-10-13/la-hikaye-palestina-el-murmullo-infinito-de-un-pueblo.html",
+      "exclusivo": false
     }
   ]
 }

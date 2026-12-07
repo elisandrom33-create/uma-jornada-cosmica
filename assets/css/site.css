@@ -3,7 +3,7 @@
 html{scroll-behavior:smooth}
 body{margin:0;min-height:100vh;background:linear-gradient(rgba(5,8,18,.48),rgba(5,8,18,.64)),url("https://d2ol7oe51mr4n9.cloudfront.net/user_3MfKEKah8lhRehdZ69GRtFlxPIR/3fd5ed8d-a51a-497b-b7de-d6323aede249.jpg") center 38%/cover fixed no-repeat;color:var(--text);font-family:"DM Sans",system-ui,sans-serif;line-height:1.7}
 .wrap{width:min(100% - 36px,900px);margin:0 auto}
-header{position:sticky;top:0;z-index:50;background:rgba(5,6,7,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;gap:28px;height:64px}.brand{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.12em;color:#f5f5f2;text-decoration:none;white-space:nowrap}.brandmark{width:22px;height:22px;border-radius:50%;flex:0 0 auto;background:radial-gradient(circle at 65% 35%,#f3d68a 0 28%,#c9aa70 55%,#6f5a2e 100%);box-shadow:0 0 0 2px rgba(201,170,112,.35),0 0 14px rgba(201,170,112,.45)}.navlinks{display:flex;align-items:center;gap:18px;margin-left:auto}.navlinks a{font-size:13px;font-weight:600;color:#c9c9c4;text-decoration:none;white-space:nowrap}.navlinks a:hover{color:#f5f5f2}.nav-cta{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:linear-gradient(110deg,#d4bd8d,#a88e5c);color:#10100e;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.nav-cta:hover{filter:brightness(1.07)}@media(max-width:920px){.navlinks{display:none}.nav{height:58px;gap:14px}.nav-cta{margin-left:auto}}
+header{position:sticky;top:0;z-index:50;background:rgba(5,6,7,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;gap:28px;height:64px}.brand{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.12em;color:#f5f5f2;text-decoration:none;white-space:nowrap}.brandmark{width:22px;height:22px;border-radius:50%;flex:0 0 auto;background:radial-gradient(circle at 65% 35%,#f3d68a 0 28%,#c9aa70 55%,#6f5a2e 100%);box-shadow:0 0 0 2px rgba(201,170,112,.35),0 0 14px rgba(201,170,112,.45)}.navlinks{display:flex;align-items:center;gap:18px;margin-left:auto}.navlinks a{font-size:13px;font-weight:600;color:#c9c9c4;text-decoration:none;white-space:nowrap}.navlinks a:hover{color:#f5f5f2}.navlinks a.nav-assinar{color:var(--gold);font-weight:700}.nav-cta{display:inline-flex;align-items:center;gap:6px;padding:10px 18px;border-radius:999px;background:linear-gradient(110deg,#d4bd8d,#a88e5c);color:#10100e;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}.nav-cta:hover{filter:brightness(1.07)}@media(max-width:920px){.navlinks{display:none}.nav{height:58px;gap:14px}.nav-cta{margin-left:auto}}
 .page-shell{width:min(100% - 36px,900px);margin:0 auto;padding:48px 0 60px}
 .chapter{padding:36px clamp(22px,5vw,54px);border:0;border-radius:0;background:transparent;box-shadow:none}
 .eyebrow{margin:0 0 12px;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-shadow:0 2px 12px #000}
@@ -99,3 +99,39 @@ section.excerpt h2,section.journey h2,section.author h2,section.capture h2,secti
 .cta-arrow{display:none}
 }
 html,body{overflow-x:clip}
+
+
+/* --- Assinatura (R$ 4,90/mês) e paywall de conteúdo exclusivo --- */
+.sub-hero{padding:56px clamp(22px,5vw,54px) 36px;background:#050607}
+.sub-hero h1{margin:0 0 16px;font:clamp(38px,6vw,60px)/1.08 "Playfair Display",Georgia,serif}
+.sub-lead{max-width:640px;color:#eef1f8;font-size:clamp(16px,2vw,18px);line-height:1.75}
+.sub-price{display:flex;align-items:baseline;gap:10px;margin:26px 0 8px}
+.sub-price strong{font-size:44px;color:#fff}
+.sub-price span{color:var(--muted);font-size:14px}
+.sub-price-note{color:var(--muted);font-size:13px;margin:0 0 22px}
+.sub-benefits{list-style:none;margin:28px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.sub-benefits li{padding:16px 18px;border:1px solid #ffffff22;border-radius:14px;background:#0e121acc}
+.sub-benefits strong{display:block;color:var(--gold);font-size:15px;margin-bottom:4px}
+.sub-benefits span{color:var(--muted);font-size:13px;line-height:1.6}
+.sub-card{max-width:620px;margin:0 auto;padding:clamp(22px,4vw,34px);border:1px solid #ffffff35;border-radius:20px;background:#0e121a;box-shadow:0 22px 75px #0008}
+.sub-card h2{margin:0 0 8px;font:clamp(28px,4vw,36px)/1.15 "Playfair Display",Georgia,serif}
+.sub-card>p{color:var(--muted);font-size:14px;margin:0 0 18px}
+.sub-login{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.sub-login h3{margin:0 0 6px;font:24px "Playfair Display",Georgia,serif}
+.sub-login p{color:var(--muted);font-size:13px;margin:0 0 14px}
+.sub-login .button{width:100%}
+.sub-status{margin:12px 0 0;min-height:20px;color:#b8b8b8;font-size:13px}
+.sub-status[data-state="ok"]{color:#8ce2ad}
+.sub-status[data-state="error"]{color:#ffaaaa}
+.sub-note{max-width:620px;margin:26px auto 0;color:var(--muted);font-size:13px;text-align:center}
+.sub-note a{color:var(--gold)}
+/* Paywall nas páginas de matéria exclusiva: o artigo fica cortado com
+   fade e o cartão da assinatura entra logo depois dele (o paywall.js
+   insere o cartão como irmão do <article>, fora da área cortada). */
+.paywall-locked{position:relative;max-height:640px;overflow:hidden}
+.paywall-locked::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;background:linear-gradient(0deg,#050607 0%,transparent 100%);pointer-events:none}
+.paywall-card{margin:26px 0;padding:26px;border:1px solid #c9aa7066;border-radius:18px;background:linear-gradient(145deg,#1a1710,#0b0d0d);text-align:center}
+.paywall-card h2{margin:0 0 10px;font:clamp(24px,4vw,30px)/1.2 "Playfair Display",Georgia,serif}
+.paywall-card p{color:var(--muted);font-size:14px;margin:0 0 18px}
+.paywall-card .paywall-cta{min-width:220px}
+.paywall-badge{display:inline-block;padding:5px 10px;border:1px solid #c9aa7055;border-radius:99px;color:#d8c49b;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}

@@ -97,3 +97,6 @@
   .comments{padding:20px 14px}
   .profile-card{padding:20px 14px}
 }
+
+/* Ícone "G" do Google nos botões de login (mesma regra do site.css). */
+.g-icon{width:18px;height:18px;flex:0 0 auto}

@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,27 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "NASA divulga as primeiras imagens do telescópio espacial Nancy Grace Roman",
+      "slug": "telescopio-roman-primeiras-imagens",
+      "path": "/descobertas/telescopio-roman-primeiras-imagens.html",
+      "category": "Astronomia",
+      "summary": "Sete novas imagens do telescópio espacial Nancy Grace Roman mostram o poder de mapear o universo em alta resolução e em grande velocidade — a maior delas contém mais de 10 bilhões de pixels.",
+      "published_at": "2026-12-07",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — NASA Releases First Images From Nancy Grace Roman Space Telescope",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        }
+      ],
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
+      "alt": "Colagem das sete primeiras imagens do telescópio espacial Nancy Grace Roman, com nebulosas, galáxias e aglomerados de galáxias",
+      "caption": "Colagem das sete primeiras imagens do telescópio espacial Nancy Grace Roman. Crédito: NASA, Caltech/IPAC, STScI; processamento de imagem: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA Goddard), Garreth Ruane (JPL), Joon Seo (JPL).",
+      "kicker": "Sete olhares inéditos sobre o cosmos",
+      "image_source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    },
     {
       "title": "MoM-z14: uma galáxia do universo primordial",
       "slug": "galaxia-mom-z14",

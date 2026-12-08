@@ -24,7 +24,7 @@
     card.innerHTML =
       '<span class="paywall-badge">Conteúdo exclusivo</span>' +
       "<h2>Continue lendo com a assinatura</h2>" +
-      "<p>Esta matéria é exclusiva para assinantes: R$ 4,90 por mês, com vídeos explicativos, estudos aprofundados, matérias exclusivas e acesso antecipado — e o livro Uma Jornada Cósmica incluído.</p>" +
+      "<p>Esta matéria é exclusiva para assinantes: R$ 4,90 por mês, com vídeos explicativos, estudos aprofundados, matérias exclusivas e acesso antecipado — e o livro digital e o audiolivro, grátis.</p>" +
       '<a class="paywall-cta" href="/assinatura.html">Assinar por R$ 4,90/mês →</a>' +
       '<p style="margin:14px 0 0"><a href="/assinatura.html" style="color:var(--gold)">Já sou assinante? Entrar com Google</a></p>';
     article.parentNode.insertBefore(card, article.nextSibling);

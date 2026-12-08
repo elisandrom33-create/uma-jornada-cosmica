@@ -84,6 +84,17 @@ html,body{overflow-x:clip}
       <h2>{{SEGUNDO_INTERTITULO}}</h2>
       <p>{{EXPLICACAO_DE_METODOS_E_EVIDENCIAS}}</p>
       <blockquote>{{CITACAO_CURTA_VERIFICADA_OU_DESTAQUE_EDITORIAL}}</blockquote>
+      <!-- CONCEITO "A TEIA CÓSMICA" (formato padrão das matérias): trecho do livro em destaque (verbatim, conferido no livro) + áudio original do audiolivro embutido como data URI (64 kbps mono) + vídeo com legenda em português (WebVTT). Preencha os placeholders {{TRECHO_*}} / {{AUDIO_*}} / {{VIDEO_*}} abaixo. Se a matéria não tiver trecho do livro nem vídeo, REMOVA este bloco inteiro antes de publicar. Vídeo sem .vtt em português NÃO pode ser publicado. -->
+      <h2>{{INTERTITULO_TRECHO}}</h2>
+      <p>{{INTRODUCAO_TRECHO}}</p>
+      <p>E o trecho do livro, na íntegra:</p>
+      <blockquote>{{TRECHO_DO_LIVRO_HTML}}</blockquote>
+      <p>O trecho é do capítulo {{NUMERO_CAPITULO}}, “{{TITULO_CAPITULO}}”, de <em>Uma Jornada Cósmica</em>, de Elisandro Bitencourt — um livro feito integralmente por inteligência artificial.</p>
+      <p>Ouça o trecho na narração original do audiolivro de <em>Uma Jornada Cósmica</em> (voz digital Gemini), capítulo {{NUMERO_CAPITULO}}, “{{TITULO_CAPITULO}}”. O recorte tem {{DURACAO_TRECHO}}.</p>
+      <p><audio controls preload="metadata" src="{{AUDIO_DATA_URI}}" style="width:100%"></audio></p>
+      <p>{{INTRODUCAO_VIDEO}}</p>
+      <p><video controls preload="metadata" poster="{{URL_POSTER_VIDEO}}" style="width:100%;border-radius:14px;border:1px solid #ffffff20"><source src="{{URL_VIDEO}}" type="video/mp4"><track kind="subtitles" srclang="pt" label="Português" src="{{URL_LEGENDA_VTT}}" default>Seu navegador não suporta vídeo.</video></p>
+      <p>Vídeo: {{CREDITO_VIDEO}}. <a href="{{URL_ORIGEM_VIDEO}}" target="_blank" rel="noopener noreferrer" style="color:#c9aa70">Ver origem do vídeo</a></p>
       <h2>O que sabemos — e o que ainda está em aberto</h2>
       <p>{{SEPARAR_RESULTADOS_CONSOLIDADOS_DE_HIPOTESES_E_INCERTEZAS}}</p>
     </div>

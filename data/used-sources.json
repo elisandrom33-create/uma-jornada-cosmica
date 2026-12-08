@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
     {
       "source": "nasa-news-release",
@@ -14,6 +14,13 @@
       "title": "NASA Image Library — Campo Profundo do Hubble e Evolution of Galaxies",
       "used_at": "2026-12-07",
       "slug": "a-teia-cosmica"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "title": "Carina Nebula Complex from Roman Space Telescope",
+      "used_at": "2026-12-08",
+      "slug": "berco-das-estrelas-carina-roman"
     }
   ]
 }

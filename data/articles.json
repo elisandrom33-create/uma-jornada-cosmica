@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,27 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "O berço das estrelas: o Roman revela a nebulosa de Carina em detalhe inédito",
+      "slug": "berco-das-estrelas-carina-roman",
+      "path": "/descobertas/berco-das-estrelas-carina-roman.html",
+      "category": "Astronomia",
+      "summary": "A foto do dia da NASA mostra o Complexo da Nebulosa de Carina pelo telescópio espacial Roman: um minimosaico de mais de 1 bilhão de pixels, montado em 9 horas, com milhões de estrelas em quase todos os estágios da vida estelar.",
+      "published_at": "2026-12-08",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Carina Nebula Complex from Roman Space Telescope",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg",
+      "alt": "Imagem do telescópio espacial Roman do Complexo da Nebulosa de Carina, com gás brilhante, poeira escura e milhões de estrelas",
+      "caption": "O Complexo da Nebulosa de Carina, na imagem do telescópio espacial Nancy Grace Roman. Crédito: NASA, STScI, Caltech/IPAC; processamento: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC).",
+      "kicker": "O berço das estrelas, com a imagem do Roman e a voz do audiolivro.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
+    },
     {
       "title": "A teia cósmica: o capítulo 17 de Uma Jornada Cósmica, com imagens da NASA e a voz do audiolivro",
       "slug": "a-teia-cosmica",

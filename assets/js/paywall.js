@@ -1,4 +1,4 @@
-/* Paywall de conteúdo exclusivo nas páginas de matéria.
+/* Cartão de convite à assinatura nas matérias exclusivas.
  *
  * LIGAÇÃO (na página da matéria, a partir de templates/artigo-base.html):
  *   1. <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -7,24 +7,24 @@
  *   (nada de atributo por matéria: o script consulta data/articles.json,
  *   encontra a matéria pelo caminho da página e lê o campo "exclusivo".)
  *
- * Sem login e assinatura ativa, o artigo fica cortado (fade) e aparece o
- * cartão da assinatura logo depois dele. Assinante logado lê tudo.
- * Matéria gratuita (exclusivo=false ou ausente): nada muda.
+ * O conteúdo exclusivo ainda NÃO é trancado de verdade: o texto completo
+ * está no HTML da página e o login com Google ainda não está ativo. Por
+ * isso o cartão é só um convite honesto para assinar e apoiar — ele NÃO
+ * diz que o conteúdo está restrito e o artigo NÃO é cortado. Assinante
+ * logado não vê o cartão. Matéria gratuita (exclusivo=false ou ausente):
+ * nada muda.
  *
- * OBS: é um paywall visual (o texto continua no HTML da página, como
- * nos paywalls de jornais). O bloqueio total do conteúdo no servidor
- * é um passo posterior, quando a verificação de assinante estiver
- * ligada ao Supabase. */
+ * O bloqueio real do conteúdo no servidor é um trabalho futuro, depois
+ * do login. Não afirmar que o conteúdo está protegido. */
 (function () {
   function showPaywall(article) {
     if (!article || document.querySelector(".paywall-card")) return;
-    article.classList.add("paywall-locked");
     var card = document.createElement("div");
     card.className = "paywall-card";
     card.innerHTML =
-      '<span class="paywall-badge">Conteúdo exclusivo</span>' +
-      "<h2>Continue lendo com a assinatura</h2>" +
-      "<p>Esta matéria é exclusiva para assinantes: R$ 4,90 por mês, com vídeos explicativos, estudos aprofundados, matérias exclusivas e acesso antecipado — e o livro digital e o audiolivro, grátis.</p>" +
+      '<span class="paywall-badge">Matéria exclusiva</span>' +
+      "<h2>Apoie a jornada</h2>" +
+      "<p>Esta matéria faz parte do programa Exclusivo: uma matéria exclusiva nova todo dia para assinantes. Assine por <strong>R$ 4,90/mês</strong> e apoie o projeto — e leve o livro digital e o audiolivro, grátis.</p>" +
       '<a class="paywall-cta" href="/assinatura.html">Assinar por R$ 4,90/mês →</a>' +
       '<p style="margin:14px 0 0"><a href="/assinatura.html" style="color:var(--gold)">Já sou assinante? Entrar com Google</a></p>';
     article.parentNode.insertBefore(card, article.nextSibling);

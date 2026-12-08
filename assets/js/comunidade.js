@@ -387,7 +387,7 @@
     var date = formatDateShort(a.published_at);
     var dateHTML = date ? '<span class="feed-date">' + esc(date) + "</span>" : "";
     return '<article class="feed-card">' +
-      (a.image ? '<a href="' + esc(a.path) + '"><img src="' + esc(a.image) + '" alt="' + esc(a.alt || a.title) + '" loading="lazy"></a>' : "") +
+      (a.image ? '<a href="' + esc(a.path) + '"><img src="' + esc(a.image) + '" alt="' + esc(a.alt || a.title) + '" loading="lazy"' + (a.image_focus ? ' style="object-position:' + esc(a.image_focus) + '"' : '') + '></a>' : "") +
       '<div class="feed-card-body"><span class="tag">' + esc(a.category || "") + "</span>" +
       '<h3><a href="' + esc(a.path) + '">' + esc(a.title) + "</a></h3>" +
       "<p>" + esc(a.summary || "") + "</p>" + dateHTML + engage +
@@ -412,14 +412,15 @@
     var countEl = document.querySelector("[data-article-count]");
     if (countEl) countEl.textContent = articles.length + (articles.length === 1 ? " matéria publicada" : " matérias publicadas");
 
+    var top = [];
     var alta = document.getElementById("feed-em-alta");
     if (alta) {
-      var top = articles.slice().sort(byScoreThenDate(scores)).slice(0, 3);
+      top = articles.slice().sort(byScoreThenDate(scores)).slice(0, 3);
       alta.innerHTML = top.map(function (a) { return cardHTML(a, scores[a.slug] || 0); }).join("");
     }
     var ultimas = document.getElementById("feed-ultimas");
     if (ultimas) {
-      var recent = articles.slice().sort(function (a, b) { return String(b.published_at).localeCompare(String(a.published_at)); }).slice(0, 6);
+      var recent = articles.slice().sort(function (a, b) { return String(b.published_at).localeCompare(String(a.published_at)); }).filter(function (a) { return top.indexOf(a) === -1; }).slice(0, 6);
       ultimas.innerHTML = recent.map(function (a) { return cardHTML(a, scores[a.slug] || 0); }).join("");
     }
     var activity = document.getElementById("feed-atividade");

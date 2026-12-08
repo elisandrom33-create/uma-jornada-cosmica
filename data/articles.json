@@ -48,6 +48,7 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
       "alt": "Retrato profundo da galáxia de Andrômeda, com núcleo amarelado brilhante, faixas escuras de poeira e filamentos azuis e vermelhos de gás ao redor do disco",
       "caption": "A galáxia de Andrômeda (M31) em retrato profundo, com quase 250 horas de exposição ao longo de dois anos. Crédito: Kay Ogetay.",
+      "credit_short": "Kay Ogetay",
       "kicker": "A vizinha mais próxima, vista como nunca antes — com a voz do audiolivro.",
       "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
       "exclusivo": true
@@ -70,6 +71,7 @@
       "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg",
       "alt": "Imagem do telescópio espacial Roman do Complexo da Nebulosa de Carina, com gás brilhante, poeira escura e milhões de estrelas",
       "caption": "O Complexo da Nebulosa de Carina, na imagem do telescópio espacial Nancy Grace Roman. Crédito: NASA, STScI, Caltech/IPAC; processamento: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC).",
+      "credit_short": "NASA, STScI, Caltech/IPAC",
       "kicker": "O berço das estrelas, com a imagem do Roman e a voz do audiolivro.",
       "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
     },
@@ -91,6 +93,7 @@
       "image": "https://images-assets.nasa.gov/image/PIA12110/PIA12110~orig.jpg",
       "alt": "Campo Profundo do Hubble: milhares de galáxias em um pequeno pedaço do céu",
       "caption": "O Campo Profundo do Hubble: cada ponto de luz é uma galáxia inteira. Crédito: NASA, ESA, STScI.",
+      "credit_short": "NASA, ESA, STScI",
       "kicker": "Do átomo à teia cósmica, com imagens da NASA e a voz do audiolivro.",
       "image_source_url": "https://images.nasa.gov/details/PIA12110"
     },
@@ -112,7 +115,9 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
       "alt": "Colagem das sete primeiras imagens do telescópio espacial Nancy Grace Roman, com nebulosas, galáxias e aglomerados de galáxias",
       "caption": "Colagem das sete primeiras imagens do telescópio espacial Nancy Grace Roman. Crédito: NASA, Caltech/IPAC, STScI; processamento de imagem: Robert Hurt (Caltech/IPAC), Alyssa Pagan (STScI), Joseph DePasquale (STScI), Dario Fadda (STScI), Vihang Mehta (Caltech/IPAC), Maxime Rizzo (NASA Goddard), Garreth Ruane (JPL), Joon Seo (JPL).",
+      "credit_short": "NASA, Caltech/IPAC, STScI",
       "kicker": "Sete olhares inéditos sobre o cosmos",
+      "image_focus": "30% center",
       "image_source_url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
       "exclusivo": false
     },
@@ -143,6 +148,7 @@
       "image": "https://cdn.esawebb.org/archives/images/screen/weic2603a.jpg",
       "alt": "Campo profundo do telescópio James Webb com a galáxia MoM-z14 destacada em um quadro ampliado",
       "caption": "A galáxia MoM-z14 aparece destacada em um campo profundo observado pelo James Webb. Crédito: NASA, ESA, CSA, STScI, R. Naidu (MIT) e J. DePasquale (STScI).",
+      "credit_short": "NASA, ESA, CSA, STScI",
       "kicker": "Uma janela para os primeiros capítulos do universo",
       "image_source_url": "https://esawebb.org/images/weic2603a/",
       "image_focus": "right center",
@@ -175,6 +181,7 @@
       "image": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2014/03/04/18/zircon-afpgtv2.jpg?crop=1200%3A800&height=800&width=1200",
       "alt": "Cristal de zircão azul observado em imagem microscópica",
       "caption": "Um cristal de zircão, mineral capaz de preservar registros de processos geológicos muito antigos. Imagem: The Independent.",
+      "credit_short": "The Independent",
       "kicker": "O planeta tem uma história escrita em minerais",
       "image_source_url": "https://www.independent.co.uk/news/science/crystal-clear-how-one-tiny-grain-of-zircon-can-tell-us-so-much-about-our-planet-9169158.html",
       "image_filter": "invert(1) hue-rotate(180deg)",
@@ -211,6 +218,7 @@
       "image": "https://oceanexplorer.noaa.gov/wp-content/uploads/2021/02/20210304-hires.jpg",
       "alt": "Chaminé hidrotermal no fundo do mar liberando uma pluma escura e cercada por organismos",
       "caption": "Uma chaminé hidrotermal ativa, cercada por animais adaptados às condições extremas do fundo do mar. Crédito: NOAA Ocean Exploration, 2016 Deepwater Exploration of the Marianas.",
+      "credit_short": "NOAA Ocean Exploration",
       "kicker": "Um mundo inteiro ainda espera ser observado",
       "image_source_url": "https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20210304/",
       "exclusivo": false
@@ -241,6 +249,7 @@
       "image": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/imagesgalaxies20170327galaxy20170327-16.jpg",
       "alt": "Campo denso de estrelas na região central da Via Láctea, com faixas escuras de poeira interestelar",
       "caption": "Um campo estelar denso na região central da Via Láctea, registrado pelo telescópio Hubble. Crédito: NASA/JPL-Caltech.",
+      "credit_short": "NASA / JPL-Caltech",
       "kicker": "Olhar para longe é olhar para o passado",
       "image_source_url": "https://www.jpl.nasa.gov/news/nasa-selects-mission-to-study-churning-chaos-in-milky-way-and-beyond/",
       "exclusivo": false
@@ -275,6 +284,7 @@
       "image": "https://static.scientificamerican.com/sciam/cache/file/81D2D7A3-4C73-47C9-B5BCE2D464A46994_medium.jpg?w=1536",
       "alt": "Asteroide Bennu visto de longe, com superfície irregular coberta por rochas e crateras",
       "caption": "Bennu é um asteroide de superfície irregular, formado por blocos e fragmentos rochosos. Imagem da missão OSIRIS-REx, NASA/Goddard/University of Arizona; reprodução via Scientific American.",
+      "credit_short": "NASA / Goddard / University of Arizona",
       "kicker": "A química da vida pode começar muito antes da vida",
       "image_source_url": "https://www.scientificamerican.com/article/pebbles-from-an-asteroid-are-about-to-be-delivered-to-earth-and-its-totally-awesome/",
       "exclusivo": false
@@ -305,6 +315,7 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Mechanism_of_Antikythera%2C_150-100_BC%2C_NAMA%2C_191435.jpg",
       "alt": "Fragmento corroído do mecanismo de Anticítera, com engrenagens circulares de bronze exposto em suporte de museu",
       "caption": "Fragmento do mecanismo de Anticítera, datado aproximadamente de 150 a 100 a.C., preservado no Museu Arqueológico Nacional de Atenas. Foto: Zde / Wikimedia Commons, CC BY-SA.",
+      "credit_short": "Zde / Wikimedia Commons",
       "kicker": "Uma máquina antiga para calcular os movimentos do céu",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Mechanism_of_Antikythera,_150-100_BC,_NAMA,_191435.jpg",
       "exclusivo": false
@@ -335,6 +346,7 @@
       "image": "https://img.digitimes.com/newsshow/20241211pr201_files/3_2b.jpg",
       "alt": "Chip quântico Willow apresentado por uma mão com luva, em uma montagem de laboratório",
       "caption": "O processador quântico Willow, desenvolvido pelo Google Quantum AI. Imagem: Google Quantum AI, reproduzida em cobertura da DigiTimes.",
+      "credit_short": "Google Quantum AI",
       "kicker": "O desafio não é apenas calcular: é manter a informação intacta",
       "image_source_url": "https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/",
       "exclusivo": false
@@ -361,6 +373,7 @@
       "image": "https://irp.nih.gov/sites/default/files/styles/image_half/public/media/image/2023-03/blog-examining_the_roots_of_opioid_use_disorder-fMRI_scanner.jpg?itok=MFN3W9Ky",
       "alt": "Pessoa sendo posicionada em equipamento de ressonância magnética funcional em ambiente de pesquisa",
       "caption": "Equipamento de ressonância magnética funcional usado para investigar a atividade cerebral. Foto: NIH Intramural Research Program.",
+      "credit_short": "NIH Intramural Research Program",
       "kicker": "Duas teorias influentes foram colocadas à prova",
       "image_source_url": "https://irp.nih.gov/blog/post/2023/03/examining-the-roots-of-opioid-use-disorder",
       "exclusivo": false
@@ -387,6 +400,7 @@
       "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/SunDialAiKhanoum.jpg",
       "alt": "Relógio solar antigo de pedra, com marcações para acompanhar a passagem aparente do Sol",
       "caption": "Relógio solar antigo de Ai Khanoum, um instrumento que relaciona a passagem aparente do Sol à medição do tempo. Imagem: Wikimedia Commons.",
+      "credit_short": "Wikimedia Commons",
       "kicker": "O agora é tudo o que existe — ou apenas o ponto em que estamos?",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:SunDialAiKhanoum.jpg",
       "exclusivo": false
@@ -417,6 +431,7 @@
       "image": "https://imagenes.elpais.com/resizer/v2/OCHMB4LPTRH3PJT4TNOVIUJZHI.jpg?auth=f1594922b9de842c73ba66478902cdc613ae4c4f70da91382b2c5c5df65a0863&width=1200",
       "alt": "Mulher palestina mais velha sentada em roda com crianças durante uma narrativa tradicional",
       "caption": "Uma contadora de histórias palestina compartilha a tradição hikaye com crianças. Imagem: UNESCO, publicada em reportagem do El País.",
+      "credit_short": "UNESCO / El País",
       "kicker": "A memória coletiva também é transmitida pela voz",
       "image_source_url": "https://elpais.com/planeta-futuro/2025-10-13/la-hikaye-palestina-el-murmullo-infinito-de-un-pueblo.html",
       "exclusivo": false

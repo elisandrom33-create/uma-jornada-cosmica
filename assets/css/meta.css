@@ -68,9 +68,8 @@ main{display:block}
 .topline{display:none}
 
 /* ---------- Cabeçalho / navegação ---------- */
-body>header,header{
-  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
-  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+body>header{
+  position:sticky;top:0;z-index:50;background:var(--bg);
   border-bottom:1px solid var(--line);
 }
 .nav{display:flex;align-items:center;gap:28px;height:60px}
@@ -178,8 +177,8 @@ header .nav-cta{white-space:nowrap}
   color:#fff;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.18);
 }
 .hero-visual .hero-book-mini strong{display:block;font-size:15px;line-height:1.25;letter-spacing:.02em}
-.hero-visual .hero-book-mini span{display:block;margin-top:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9db8e8}
-.hero-visual .hero-book-mini .price{white-space:nowrap}
+.hero-visual .hero-book-mini .mini-author{display:block;margin-top:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9db8e8}
+.hero-visual .hero-book-mini .price{display:block;margin-top:4px;font-size:15px;font-weight:800;letter-spacing:.02em;color:#fff;white-space:nowrap}
 .hero-cta{margin-top:28px}
 
 /* Heróis de páginas internas (categorias, descobertas, newsletter, livro) */
@@ -638,7 +637,7 @@ section.excerpt h2,section.journey h2,section.author h2,section.capture h2,secti
 /* ==========================================================================
    MATÉRIAS (artigos)
    ========================================================================== */
-.article-head{padding:64px 0 32px}
+.article-head{position:static;padding:64px 0 32px}
 .article-head h1{font-size:clamp(34px,6vw,48px);line-height:1.12;font-weight:800;margin:16px 0;letter-spacing:-.025em}
 .dek{font-size:19px;color:var(--text-2);line-height:1.6;margin:0}
 .cover{margin:8px 0 36px}
@@ -773,6 +772,7 @@ footer a:hover{color:var(--accent);text-decoration:underline}
   .manchete-main{grid-template-columns:1fr}
   .manchete-img{min-height:220px}
   .hero-grid{grid-template-columns:1fr;gap:32px}
+  .page-shell .hero{grid-template-columns:1fr;gap:28px}
   .hero-visual .hero-book-mini{left:12px;bottom:-16px;width:130px}
   .featured{grid-template-columns:1fr}
   .feature-image{min-height:300px}

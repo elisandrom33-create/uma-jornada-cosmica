@@ -28,6 +28,34 @@
       "title": "Deep Andromeda",
       "used_at": "2026-12-08",
       "slug": "andromeda-profunda-250-horas"
+    },
+    {
+      "source": "world-history-encyclopedia",
+      "id": "https://www.worldhistory.org/sumer/",
+      "title": "Sumer: The Cradle of Civilization",
+      "used_at": "2026-12-08",
+      "slug": "sumeria-o-numero-nasceu"
+    },
+    {
+      "source": "world-history-encyclopedia",
+      "id": "https://www.worldhistory.org/Great_Pyramid_of_Giza/",
+      "title": "Great Pyramid of Giza",
+      "used_at": "2026-12-08",
+      "slug": "egito-os-trabalhadores-da-grande-piramide"
+    },
+    {
+      "source": "world-history-encyclopedia",
+      "id": "https://www.worldhistory.org/socrates/",
+      "title": "Socrates",
+      "used_at": "2026-12-08",
+      "slug": "grecia-socrates-o-que-e-viver-bem"
+    },
+    {
+      "source": "world-history-encyclopedia",
+      "id": "https://www.worldhistory.org/article/825/platos-greater-better-world-in-the-last-days-of-so/",
+      "title": "Plato's Greater, Better World in The Last Days of Socrates",
+      "used_at": "2026-12-08",
+      "slug": "platao-o-mundo-das-ideias"
     }
   ]
 }

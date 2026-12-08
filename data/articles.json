@@ -31,6 +31,103 @@
   },
   "articles": [
     {
+      "title": "Platão: o círculo perfeito que ninguém jamais viu",
+      "slug": "platao-o-mundo-das-ideias",
+      "path": "/descobertas/platao-o-mundo-das-ideias.html",
+      "category": "História",
+      "summary": "Platão, aluno de Sócrates, dizia que existe um mundo que não muda — o mundo das ideias — onde o círculo perfeito, o bem perfeito e a beleza perfeita existem, e de onde as coisas daqui são cópias imperfeitas.",
+      "published_at": "2026-12-08",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Plato's Greater, Better World in The Last Days of Socrates",
+          "url": "https://www.worldhistory.org/article/825/platos-greater-better-world-in-the-last-days-of-so/"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+      "alt": "Busto de mármore de Platão, com barba e testa larga, cópia romana de original grego",
+      "caption": "Busto de Platão, cópia romana de original de Silanião. Crédito: Marie-Lan Nguyen / Wikimedia Commons.",
+      "kicker": "Nenhum círculo traçado é perfeito — e, no entanto, todos sabemos o que é um círculo perfeito.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg",
+      "image_focus": "50% 15%",
+      "credit_short": "Marie-Lan Nguyen",
+      "numero_capitulo": 11,
+      "titulo_capitulo": "Os gregos: a filosofia nasce"
+    },
+    {
+      "title": "Grécia: Sócrates parava gente na ágora para perguntar o que é viver bem",
+      "slug": "grecia-socrates-o-que-e-viver-bem",
+      "path": "/descobertas/grecia-socrates-o-que-e-viver-bem.html",
+      "category": "História",
+      "summary": "Sócrates, de Atenas (c. 470/469–399 a.C.), não escreveu nada — e mesmo assim fundou a filosofia ocidental. Ele passava os dias na ágora perguntando aos outros o que achavam que sabiam, até que descobrissem que não sabiam.",
+      "published_at": "2026-12-08",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Socrates",
+          "url": "https://www.worldhistory.org/socrates/"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/David_-_The_Death_of_Socrates.jpg",
+      "alt": "A morte de Sócrates, pintura de Jacques-Louis David: Sócrates sentado na prisão, com o copo de cicuta na mão, cercado pelos discípulos",
+      "caption": "A morte de Sócrates (1787), de Jacques-Louis David. Crédito: Jacques-Louis David / Wikimedia Commons.",
+      "kicker": "Sem armas, sem dinheiro, sem exército — só perguntas.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",
+      "credit_short": "Jacques-Louis David",
+      "numero_capitulo": 11,
+      "titulo_capitulo": "Os gregos: a filosofia nasce"
+    },
+    {
+      "title": "Egito: a Grande Pirâmide não foi erguida por escravos — foi por trabalhadores pagos",
+      "slug": "egito-os-trabalhadores-da-grande-piramide",
+      "path": "/descobertas/egito-os-trabalhadores-da-grande-piramide.html",
+      "category": "História",
+      "summary": "A Grande Pirâmide de Gizé levou cerca de vinte anos para ser erguida, com mais de dois milhões de blocos de pedra. Ao contrário do que contam filmes e lendas, quem a construiu foram egípcios contratados e pagos — com casa, comida e médicos.",
+      "published_at": "2026-12-08",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Great Pyramid of Giza",
+          "url": "https://www.worldhistory.org/Great_Pyramid_of_Giza/"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/af/All_Gizah_Pyramids.jpg",
+      "alt": "As três pirâmides de Gizé sob o céu azul, com a Grande Pirâmide de Quéops em destaque",
+      "caption": "As pirâmides de Gizé, com a Grande Pirâmide de Quéops. Crédito: Ricardo Liberato / Wikimedia Commons.",
+      "kicker": "Pão, cerveja, carne e um nome pintado nos blocos: os construtores de Gizé eram gente.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg",
+      "credit_short": "Ricardo Liberato",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias"
+    },
+    {
+      "title": "Suméria: a escrita nasceu para guardar contas — e o número nasceu junto",
+      "slug": "sumeria-o-numero-nasceu",
+      "path": "/descobertas/sumeria-o-numero-nasceu.html",
+      "category": "História",
+      "summary": "Na Suméria, a escrita nasceu por volta de 3600 a.C. para registrar o comércio — e, com ela, o número se separou da coisa contada. O sistema de base 60 dos sumérios ainda marca o nosso relógio: sessenta segundos, sessenta minutos, 24 horas.",
+      "published_at": "2026-12-08",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Sumer: The Cradle of Civilization",
+          "url": "https://www.worldhistory.org/sumer/"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Clay_tablet%2C_beer_for_the_workers._Temples_issued_workers_with_daily_rations_of_barely_beer%2C_the_staple_drink_of_Mesopotamia._Late_Uruk_period%2C_3000-3100_BCE._Purchased_via_Christie%27s_in_1989.jpg",
+      "alt": "Tabuleta de argila com escrita proto-cuneiforme, com sinais em forma de cunha gravados no barro",
+      "caption": "Tabuleta de argila do período de Uruk tardio (3000–3100 a.C.) com registro de cerveja para os trabalhadores — a escrita nascendo como contabilidade. Crédito: Osama Shukir Muhammed Amin / Wikimedia Commons.",
+      "kicker": "A primeira escrita do mundo nasceu de fichas de barro — e o relógio ainda conta como os sumérios.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Clay_tablet,_beer_for_the_workers._Temples_issued_workers_with_daily_rations_of_barely_beer,_the_staple_drink_of_Mesopotamia._Late_Uruk_period,_3000-3100_BCE._Purchased_via_Christie%27s_in_1989.jpg",
+      "credit_short": "Osama Shukir Muhammed Amin",
+      "numero_capitulo": 8,
+      "titulo_capitulo": "Suméria: a escrita e os números"
+    },
+    {
       "title": "Andrômeda profunda: 250 horas de exposição revelam a galáxia vizinha como nunca se viu",
       "slug": "andromeda-profunda-250-horas",
       "path": "/descobertas/andromeda-profunda-250-horas.html",
@@ -51,7 +148,9 @@
       "credit_short": "Kay Ogetay",
       "kicker": "A vizinha mais próxima, vista como nunca antes — com a voz do audiolivro.",
       "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-      "exclusivo": true
+      "exclusivo": true,
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas"
     },
     {
       "title": "O berço das estrelas: o Roman revela a nebulosa de Carina em detalhe inédito",
@@ -73,7 +172,9 @@
       "caption": "O Complexo da Nebulosa de Carina, na imagem do telescópio espacial Nancy Grace Roman. Crédito: NASA, STScI, Caltech/IPAC; processamento: J. DePasquale (STScI), A. Pagan (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC).",
       "credit_short": "NASA, STScI, Caltech/IPAC",
       "kicker": "O berço das estrelas, com a imagem do Roman e a voz do audiolivro.",
-      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas"
     },
     {
       "title": "A teia cósmica: o capítulo 17 de Uma Jornada Cósmica, com imagens da NASA e a voz do audiolivro",
@@ -95,7 +196,9 @@
       "caption": "O Campo Profundo do Hubble: cada ponto de luz é uma galáxia inteira. Crédito: NASA, ESA, STScI.",
       "credit_short": "NASA, ESA, STScI",
       "kicker": "Do átomo à teia cósmica, com imagens da NASA e a voz do audiolivro.",
-      "image_source_url": "https://images.nasa.gov/details/PIA12110"
+      "image_source_url": "https://images.nasa.gov/details/PIA12110",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas"
     },
     {
       "title": "NASA divulga as primeiras imagens do telescópio espacial Nancy Grace Roman",

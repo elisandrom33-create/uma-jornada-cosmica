@@ -4,13 +4,50 @@ function sendJson(res, status, payload) {
   return res.status(status).json(payload);
 }
 
+/* Link de download do audiolivro completo (MP3, 315 MB, Google Drive).
+ * O link vai dentro do e-mail enviado ao assinante; não é exposto no site. */
+const AUDIOBOOK_DOWNLOAD_URL = 'https://drive.google.com/uc?id=1RlaY4xPASRw53CDJNdZ70Ku5ftEFPWo4&export=download';
+
+/* Klaviyo: o envio do e-mail é feito por EVENTO, não por envio direto.
+ *
+ * A API do Klaviyo NÃO tem endpoint para enviar um e-mail a uma pessoa
+ * (nem SMTP). O caminho oficial é registrar um evento (Create Event,
+ * POST https://a.klaviyo.com/api/events) e deixar um fluxo no painel do
+ * Klaviyo disparar o e-mail a partir desse evento. Documentação:
+ * https://developers.klaviyo.com/en/docs/guide_to_setting_up_api_based_transactional_events
+ * https://developers.klaviyo.com/en/reference/events
+ *
+ * O QUE AINDA FALTA NO PAINEL (não é código): criar no Klaviyo um fluxo
+ * disparado pela métrica "Assinatura confirmada", com um e-mail dizendo que
+ * o audiolivro está incluído na assinatura e com o link de download
+ * (disponível na propriedade do evento "AudiobookDownloadUrl"). Como o
+ * e-mail é a entrega de algo já pago, o ideal é marcar o e-mail do fluxo
+ * como transacional no Klaviyo (sujeito a aprovação do Klaviyo, conta paga)
+ * para ele chegar mesmo a quem ainda não confirmou a inscrição na lista.
+ * Sem esse fluxo, o evento é registrado no Klaviyo, mas nenhum e-mail sai.
+ *
+ * Chave: variável de ambiente KLAVIYO_API_KEY no Vercel (chave privada da
+ * API do Klaviyo). Sem ela, o evento não é enviado e o webhook só loga.
+ *
+ * Idempotência: o evento usa unique_id fixo por assinatura
+ * ("assinatura-confirmada-<preapproval_id>") — o Klaviyo descarta eventos
+ * repetidos com o mesmo unique_id para o mesmo perfil e métrica. Quando o
+ * Supabase estiver configurado, também registramos o envio na coluna
+ * `audiobook_email_sent_at` da tabela `assinantes` (criar com:
+ * alter table assinantes add column audiobook_email_sent_at timestamptz;)
+ * e pulamos o envio se ela já estiver preenchida. Se a coluna ainda não
+ * existir, essas consultas falham silenciosamente (só log) e a proteção
+ * fica por conta do unique_id do Klaviyo. */
+
 /* Webhook das assinaturas do Mercado Pago.
  *
  * O Mercado Pago avisa sobre a assinatura (criada, autorizada, pausada,
  * cancelada) com uma notificação contendo id + topic=preapproval. Este
- * endpoint busca o estado atual da assinatura na API do Mercado Pago e,
- * quando o Supabase estiver configurado, registra o assinante na tabela
- * `assinantes` (email, status, preapproval_id).
+ * endpoint busca o estado atual da assinatura na API do Mercado Pago e, quando
+ * o Supabase estiver configurado, registra o assinante na tabela `assinantes`
+ * (email, status, preapproval_id). Quando a assinatura está autorizada, ele
+ * também dispara o evento "Assinatura confirmada" no Klaviyo, que é o que
+ * faz o e-mail do audiolivro sair (ver o bloco do Klaviyo acima).
  *
  * LIGAÇÃO (passo no painel do Mercado Pago, não é código): cadastrar
  * esta URL como notificação/webhook da conta vendedora:
@@ -21,6 +58,135 @@ function sendJson(res, status, payload) {
  *   servidor — nunca no frontend) e criar a tabela `assinantes`
  *   (email único, status, preapproval_id). Sem essas variáveis, o
  *   webhook só registra o evento no log e responde 200. */
+
+const KLAVIYO_API_URL = 'https://a.klaviyo.com/api/events';
+const KLAVIYO_METRIC_NAME = 'Assinatura confirmada';
+const KLAVIYO_REVISION = '2025-07-15';
+
+function supabaseHeaders(serviceKey) {
+  return {
+    apikey: serviceKey,
+    Authorization: 'Bearer ' + serviceKey,
+    'Content-Type': 'application/json'
+  };
+}
+
+function supabaseBaseUrl(supabaseUrl) {
+  return supabaseUrl.replace(/\/$/, '');
+}
+
+/* Verifica no Supabase se o e-mail do audiolivro já foi enviado para este
+ * assinante. Devolve true (já enviado), false (ainda não) ou null (não foi
+ * possível verificar — ex.: coluna ainda não criada; nesse caso o envio
+ * prossegue e a proteção fica por conta do unique_id do Klaviyo). */
+async function audiobookEmailAlreadySent(supabaseUrl, serviceKey, email) {
+  try {
+    const response = await fetch(
+      supabaseBaseUrl(supabaseUrl) + '/rest/v1/assinantes?email=eq.' + encodeURIComponent(email) + '&select=audiobook_email_sent_at',
+      { headers: supabaseHeaders(serviceKey) }
+    );
+    if (!response.ok) return null;
+    const rows = await response.json();
+    const sentAt = Array.isArray(rows) && rows[0] ? rows[0].audiobook_email_sent_at : null;
+    return Boolean(sentAt);
+  } catch (error) {
+    console.error('[webhook-assinatura] Não foi possível verificar envio anterior no Supabase:', error?.message || error);
+    return null;
+  }
+}
+
+/* Registra no Supabase que o e-mail do audiolivro foi enviado. Melhor
+ * esforço: se a coluna não existir (ou qualquer outra falha), só loga. */
+async function markAudiobookEmailSent(supabaseUrl, serviceKey, email) {
+  try {
+    const response = await fetch(
+      supabaseBaseUrl(supabaseUrl) + '/rest/v1/assinantes?email=eq.' + encodeURIComponent(email),
+      {
+        method: 'PATCH',
+        headers: supabaseHeaders(serviceKey),
+        body: JSON.stringify({ audiobook_email_sent_at: new Date().toISOString() })
+      }
+    );
+    if (!response.ok) {
+      console.error('[webhook-assinatura] Falha ao registrar envio do audiolivro no Supabase:', response.status, (await response.text()).slice(0, 200));
+    }
+  } catch (error) {
+    console.error('[webhook-assinatura] Falha ao registrar envio do audiolivro no Supabase:', error?.message || error);
+  }
+}
+
+/* Dispara o evento "Assinatura confirmada" no Klaviyo para o e-mail do
+ * assinante. Devolve { sent: true } quando o Klaviyo aceitou o evento (202),
+ * ou { sent: false, reason } nos demais casos. Nunca lança exceção e nunca
+ * deve quebrar o webhook: qualquer falha aqui é só logada. */
+async function sendAudiobookEventToKlaviyo({ email, preapprovalId, supabaseUrl, serviceKey }) {
+  const klaviyoKey = process.env.KLAVIYO_API_KEY;
+  if (!klaviyoKey) {
+    console.log('[webhook-assinatura] KLAVIYO_API_KEY não configurada; evento do audiolivro não enviado (pendente).');
+    return { sent: false, reason: 'klaviyo-key-missing' };
+  }
+
+  if (supabaseUrl && serviceKey) {
+    const alreadySent = await audiobookEmailAlreadySent(supabaseUrl, serviceKey, email);
+    if (alreadySent) {
+      console.log('[webhook-assinatura] E-mail do audiolivro já enviado para', email, '; pulando.');
+      return { sent: false, reason: 'already-sent' };
+    }
+  }
+
+  try {
+    const response = await fetch(KLAVIYO_API_URL, {
+      method: 'POST',
+      headers: {
+        Authorization: 'Klaviyo-API-Key ' + klaviyoKey,
+        accept: 'application/json',
+        'content-type': 'application/json',
+        revision: KLAVIYO_REVISION
+      },
+      body: JSON.stringify({
+        data: {
+          type: 'event',
+          attributes: {
+            properties: {
+              AudiobookDownloadUrl: AUDIOBOOK_DOWNLOAD_URL,
+              PreapprovalId: preapprovalId,
+              Plano: 'Assinatura Uma Jornada Cósmica — R$ 4,90/mês'
+            },
+            value: 4.9,
+            metric: {
+              data: {
+                type: 'metric',
+                attributes: { name: KLAVIYO_METRIC_NAME }
+              }
+            },
+            profile: {
+              data: {
+                type: 'profile',
+                attributes: { email }
+              }
+            },
+            unique_id: 'assinatura-confirmada-' + preapprovalId
+          }
+        }
+      })
+    });
+
+    if (response.status !== 202 && response.status !== 200) {
+      console.error('[webhook-assinatura] Klaviyo recusou o evento:', response.status, (await response.text()).slice(0, 300));
+      return { sent: false, reason: 'klaviyo-rejected' };
+    }
+
+    console.log('[webhook-assinatura] Evento "Assinatura confirmada" aceito pelo Klaviyo para', email);
+    if (supabaseUrl && serviceKey) {
+      await markAudiobookEmailSent(supabaseUrl, serviceKey, email);
+    }
+    return { sent: true };
+  } catch (error) {
+    console.error('[webhook-assinatura] Falha de comunicação com o Klaviyo:', error?.message || error);
+    return { sent: false, reason: 'klaviyo-error' };
+  }
+}
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
@@ -61,13 +227,14 @@ export default async function handler(req, res) {
 
     const payerEmail = typeof data.payer_email === 'string' ? data.payer_email.toLowerCase() : null;
     const status = typeof data.status === 'string' ? data.status : null;
-    console.log('[webhook-assinatura] Assinatura', String(data.id || id), 'status:', status, 'e-mail:', payerEmail || '(sem e-mail)');
+    const preapprovalId = data.id ? String(data.id) : String(id);
+    console.log('[webhook-assinatura] Assinatura', preapprovalId, 'status:', status, 'e-mail:', payerEmail || '(sem e-mail)');
 
     const supabaseUrl = process.env.SUPABASE_URL;
     const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
     if (supabaseUrl && serviceKey && payerEmail && status) {
       try {
-        const upsert = await fetch(supabaseUrl.replace(/\/$/, '') + '/rest/v1/assinantes?on_conflict=email', {
+        const upsert = await fetch(supabaseBaseUrl(supabaseUrl) + '/rest/v1/assinantes?on_conflict=email', {
           method: 'POST',
           headers: {
             apikey: serviceKey,
@@ -78,7 +245,7 @@ export default async function handler(req, res) {
           body: JSON.stringify({
             email: payerEmail,
             status: status === 'authorized' ? 'active' : status,
-            preapproval_id: data.id ? String(data.id) : String(id),
+            preapproval_id: preapprovalId,
             updated_at: new Date().toISOString()
           })
         });
@@ -92,7 +259,20 @@ export default async function handler(req, res) {
       console.log('[webhook-assinatura] Supabase não configurado; assinante não gravado (pendente).');
     }
 
-    return sendJson(res, 200, { received: true, processed: true });
+    // Assinatura autorizada: dispara o evento do audiolivro no Klaviyo.
+    // Qualquer falha aqui é só logada e nunca impede a resposta 200 ao MP.
+    let audiobookEmail = 'not-authorized';
+    if (status === 'authorized' && payerEmail) {
+      const result = await sendAudiobookEventToKlaviyo({
+        email: payerEmail,
+        preapprovalId,
+        supabaseUrl: supabaseUrl && serviceKey ? supabaseUrl : null,
+        serviceKey: supabaseUrl && serviceKey ? serviceKey : null
+      });
+      audiobookEmail = result.sent ? 'sent' : 'skipped:' + result.reason;
+    }
+
+    return sendJson(res, 200, { received: true, processed: true, audiobook_email: audiobookEmail });
   } catch (error) {
     console.error('[webhook-assinatura] Falha de comunicação:', error?.message || error);
     return sendJson(res, 200, { received: true, processed: false });

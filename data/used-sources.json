@@ -21,6 +21,13 @@
       "title": "Carina Nebula Complex from Roman Space Telescope",
       "used_at": "2026-12-08",
       "slug": "berco-das-estrelas-carina-roman"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "title": "Deep Andromeda",
+      "used_at": "2026-12-08",
+      "slug": "andromeda-profunda-250-horas"
     }
   ]
 }

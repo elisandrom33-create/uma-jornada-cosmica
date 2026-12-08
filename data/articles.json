@@ -31,6 +31,28 @@
   },
   "articles": [
     {
+      "title": "Andrômeda profunda: 250 horas de exposição revelam a galáxia vizinha como nunca se viu",
+      "slug": "andromeda-profunda-250-horas",
+      "path": "/descobertas/andromeda-profunda-250-horas.html",
+      "category": "Astronomia",
+      "summary": "A foto do dia da NASA mostra Andrômeda, a grande galáxia espiral mais próxima da Terra, num retrato profundo de quase 250 horas de exposição ao longo de dois anos — com filamentos de oxigênio e hidrogênio ionizados que um retrato comum não revela.",
+      "published_at": "2026-12-08",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Deep Andromeda",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&h=1227&fit=clip",
+      "alt": "Retrato profundo da galáxia de Andrômeda, com núcleo amarelado brilhante, faixas escuras de poeira e filamentos azuis e vermelhos de gás ao redor do disco",
+      "caption": "A galáxia de Andrômeda (M31) em retrato profundo, com quase 250 horas de exposição ao longo de dois anos. Crédito: Kay Ogetay.",
+      "kicker": "A vizinha mais próxima, vista como nunca antes — com a voz do audiolivro.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "exclusivo": true
+    },
+    {
       "title": "O berço das estrelas: o Roman revela a nebulosa de Carina em detalhe inédito",
       "slug": "berco-das-estrelas-carina-roman",
       "path": "/descobertas/berco-das-estrelas-carina-roman.html",

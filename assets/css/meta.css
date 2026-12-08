@@ -167,10 +167,10 @@ header .nav-cta{white-space:nowrap}
 .hero-meta .meta-icon{position:absolute;left:0;top:0;width:28px;height:28px;color:var(--accent)}
 .hero-meta .meta-icon svg{width:100%;height:100%;display:block}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.hero-visual{position:relative}
+.hero-visual{position:relative;background:var(--surface);border-radius:var(--radius-lg)}
 .hero-visual img{
   display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius-lg);
-  border:1px solid var(--line);box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);box-shadow:var(--shadow-lg);background:var(--surface);
 }
 .hero-visual .hero-book-mini{
   position:absolute;left:-24px;bottom:-24px;width:150px;padding:16px 14px;text-align:center;
@@ -179,6 +179,7 @@ header .nav-cta{white-space:nowrap}
 }
 .hero-visual .hero-book-mini strong{display:block;font-size:15px;line-height:1.25;letter-spacing:.02em}
 .hero-visual .hero-book-mini span{display:block;margin-top:6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#9db8e8}
+.hero-visual .hero-book-mini .price{white-space:nowrap}
 .hero-cta{margin-top:28px}
 
 /* Heróis de páginas internas (categorias, descobertas, newsletter, livro) */

@@ -19,6 +19,16 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/site.css">
+  <style>
+    /* Assinatura (frente B): só visual. Preço e lógica de assinatura não mudam aqui. */
+    .inclui-title{font:clamp(28px,4vw,36px)/1.15 "Playfair Display",Georgia,serif;margin:0 0 8px}
+    .plan-highlight{margin:0 0 20px;padding:18px;border:1px solid #c9aa7066;border-radius:14px;background:linear-gradient(145deg,#1a1710,#0b0d0d);text-align:center}
+    .plan-highlight .plan-price{font-size:34px;font-weight:700;color:#fff;white-space:nowrap;line-height:1.1}
+    .plan-highlight .plan-price span{font-size:15px;color:var(--muted);font-weight:500}
+    .plan-highlight p{margin:8px 0 0;color:var(--muted);font-size:13px;line-height:1.6}
+    .plan-highlight p strong{color:var(--gold)}
+    @media(max-width:600px){.plan-highlight .plan-price{font-size:30px}}
+  </style>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -47,7 +57,7 @@
 
     <section aria-labelledby="inclui-title">
       <p class="eyebrow">O que está incluído</p>
-      <h2 id="inclui-title" style="font:clamp(28px,4vw,36px)/1.15 'Playfair Display',Georgia,serif;margin:0 0 8px">Tudo o que o assinante ganha</h2>
+      <h2 id="inclui-title" class="inclui-title">Tudo o que o assinante ganha</h2>
       <ul class="sub-benefits">
         <li><span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor" stroke="none"/></svg></span><strong>Vídeos explicativos exclusivos</strong><span>Explicações em vídeo, só para assinantes, sobre os temas das matérias.</span></li>
         <li><span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M15.8 15.8 20.5 20.5"/></svg></span><strong>Estudos aprofundados</strong><span>Estudos mais longos e detalhados, para ir além da matéria do dia.</span></li>
@@ -62,6 +72,10 @@
         <p class="eyebrow">Comece agora</p>
         <h2 id="assinar-title">Assinar por R$ 4,90/mês</h2>
         <p>Informe seus dados para abrir o pagamento seguro do Mercado Pago. A cobrança é mensal, de R$ 4,90, e você pode cancelar quando quiser.</p>
+        <div class="plan-highlight">
+          <p class="plan-price">R$ 4,90<span>/mês</span></p>
+          <p><strong>O livro Uma Jornada Cósmica (R$ 14,90) está incluído.</strong><br>Cancele quando quiser, sem fidelidade.</p>
+        </div>
         <div id="subscribe-done" hidden>
           <p class="payment-status" data-state="success" style="margin:0 0 14px">Assinatura concluída no Mercado Pago. Se você acabou de assinar, entre com o Google abaixo para liberar o conteúdo exclusivo.</p>
         </div>

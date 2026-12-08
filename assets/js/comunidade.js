@@ -374,14 +374,23 @@
     };
   }
 
+  var MESES_CURTOS = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  function formatDateShort(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ""));
+    if (!m) return "";
+    return parseInt(m[3], 10) + " " + MESES_CURTOS[parseInt(m[2], 10) - 1] + " " + m[1];
+  }
+
   function cardHTML(a, score) {
     var engage = (score != null && score > 0)
       ? '<div class="feed-engage"><span>♥ ' + score + " em alta</span></div>" : "";
+    var date = formatDateShort(a.published_at);
+    var dateHTML = date ? '<span class="feed-date">' + esc(date) + "</span>" : "";
     return '<article class="feed-card">' +
       (a.image ? '<a href="' + esc(a.path) + '"><img src="' + esc(a.image) + '" alt="' + esc(a.alt || a.title) + '" loading="lazy"></a>' : "") +
       '<div class="feed-card-body"><span class="tag">' + esc(a.category || "") + "</span>" +
       '<h3><a href="' + esc(a.path) + '">' + esc(a.title) + "</a></h3>" +
-      "<p>" + esc(a.summary || "") + "</p>" + engage +
+      "<p>" + esc(a.summary || "") + "</p>" + dateHTML + engage +
       '<span class="text-link" style="color:#d2b77f;font-size:13px;font-weight:700"><a href="' + esc(a.path) + '">Ler a matéria →</a></span></div></article>';
   }
 
@@ -399,6 +408,9 @@
     var articles = await fetchArticles();
     if (!articles.length) return;
     var scores = await engagementScores();
+
+    var countEl = document.querySelector("[data-article-count]");
+    if (countEl) countEl.textContent = articles.length + (articles.length === 1 ? " matéria publicada" : " matérias publicadas");
 
     var alta = document.getElementById("feed-em-alta");
     if (alta) {
@@ -425,7 +437,13 @@
         } catch (e) { /* ignora */ }
       }
       if (!shown) {
-        activity.innerHTML = '<p class="comment-empty">A conversa começa com o primeiro comentário. Abra uma matéria, curta e comente — sua participação aparece aqui.</p>';
+        var latest = articles.slice().sort(function (a, b) { return String(b.published_at).localeCompare(String(a.published_at)); })[0];
+        var latestLink = latest ? latest.path : "/#descobertas";
+        activity.innerHTML = '<div class="activity-empty"><span class="activity-empty-mark" aria-hidden="true">✦</span>' +
+          "<h3>A conversa está começando</h3>" +
+          "<p>Ainda não há comentários publicados na comunidade. Abra uma matéria, leia com calma e seja a primeira pessoa a comentar — sua participação aparece aqui.</p>" +
+          '<p class="activity-empty-note">Os comentários abrem com o login do Google, que está sendo ativado. Enquanto isso, ler é grátis e sem login — e curtir já funciona em cada matéria.</p>' +
+          '<a class="auth-btn" href="' + esc(latestLink) + '">Ler a matéria mais recente →</a></div>';
       }
     }
   }
@@ -437,9 +455,16 @@
     if (!root) return;
     var session = window.UJCAuth ? await window.UJCAuth.getSession() : null;
     if (!session || !session.user) {
-      root.innerHTML = '<div class="profile-card"><div class="profile-info"><h2>Entre para ver seu perfil</h2>' +
-        '<p style="color:#b8b8b8;font-size:14px">Seu perfil guarda sua bio, suas curtidas e seus comentários. O login é com Google e ler o site continua livre, sem login.</p>' +
-        '<div class="profile-actions"><a href="#" class="auth-btn" data-login>' + GOOGLE_ICON + 'Entrar com Google</a></div></div></div>';
+      root.innerHTML = '<div class="profile-card"><span class="profile-avatar-fallback" aria-hidden="true">✦</span><div class="profile-info"><h2>Entre para ver seu perfil</h2>' +
+        '<p style="color:#b8b8b8;font-size:14px">Seu perfil é a sua identidade na comunidade de Uma Jornada Cósmica. Ele guarda tudo o que é seu por aqui:</p>' +
+        '<ul class="profile-features">' +
+        "<li><strong>Foto e nome</strong> — como você aparece nos comentários</li>" +
+        "<li><strong>Bio</strong> — uma frase sobre o que você gosta de descobrir</li>" +
+        "<li><strong>Selo Assinante ou Leitor</strong> — quem assina leva o selo dourado de Assinante</li>" +
+        "<li><strong>Minhas curtidas</strong> — as matérias que você curtiu, reunidas</li>" +
+        "<li><strong>Meus comentários</strong> — tudo o que você já comentou, em um só lugar</li></ul>" +
+        '<div class="profile-actions"><a href="#" class="auth-btn" data-login>' + GOOGLE_ICON + 'Entrar com Google</a><a class="auth-btn" href="/comunidade.html">Ver a comunidade →</a></div>' +
+        '<p class="profile-note">O login com Google está sendo ativado no Supabase — assim que o provedor for habilitado, o botão acima funciona. Ler o site continua livre, sem login.</p></div></div>';
       initLoginButtons();
       return;
     }

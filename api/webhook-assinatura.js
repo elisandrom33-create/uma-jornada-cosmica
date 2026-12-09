@@ -73,11 +73,10 @@ const AUDIOBOOK_DOWNLOAD_URL = 'https://drive.google.com/uc?id=1RlaY4xPASRw53CDJ
  * esta URL como notificação/webhook da conta vendedora:
  *   https://umajornadacosmica.com.br/api/webhook-assinatura
  *
- * SUPABASE (passo posterior): definir no Vercel as variáveis
- *   SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY (chave secreta, só no
- *   servidor — nunca no frontend) e criar a tabela `assinantes`
- *   (email único, status, preapproval_id). Sem essas variáveis, o
- *   webhook só registra o evento no log e responde 200. */
+ * O handler usa SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY no servidor
+ * quando ambas estão disponíveis. Se estiverem ausentes, registra o
+ * evento no log, mas não persiste o status do assinante. A chave
+ * service_role nunca deve ser exposta no frontend. */
 
 const KLAVIYO_API_URL = 'https://a.klaviyo.com/api/events';
 const KLAVIYO_METRIC_NAME = 'Assinatura confirmada';
@@ -235,11 +234,8 @@ export default async function handler(req, res) {
   // de assinatura; "preapproval" também é aceito para integrações legadas.
   // Não tratar o nome atual do evento como tópico desconhecido.
   const acceptedTopics = new Set(['preapproval', 'subscription_preapproval']);
-  const receivedTopic = topic || type;
-  if (receivedTopic && !acceptedTopics.has(receivedTopic)) {
-    return sendJson(res, 200, { received: true, ignored: true, topic: receivedTopic });
-  }
-  if (topic && type && !acceptedTopics.has(topic) && !acceptedTopics.has(type)) {
+  const receivedTopics = [topic, type].filter(Boolean);
+  if (receivedTopics.length && !receivedTopics.some(value => acceptedTopics.has(value))) {
     return sendJson(res, 200, { received: true, ignored: true, topic, type });
   }
 

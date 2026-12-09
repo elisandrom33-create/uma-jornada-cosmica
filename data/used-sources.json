@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
     {
       "source": "nasa-news-release",
@@ -56,6 +56,13 @@
       "title": "Plato's Greater, Better World in The Last Days of Socrates",
       "used_at": "2026-12-08",
       "slug": "platao-o-mundo-das-ideias"
+    },
+    {
+      "source": "nasa-news-release",
+      "id": "https://www.nasa.gov/?post_type=press-release&p=1071358",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "used_at": "2026-12-09",
+      "slug": "nasa-italia-modulo-habitacional-base-lunar"
     }
   ]
 }

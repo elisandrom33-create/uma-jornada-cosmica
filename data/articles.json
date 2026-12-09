@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,30 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "NASA e Itália vão construir a primeira casa da humanidade na Lua",
+      "slug": "nasa-italia-modulo-habitacional-base-lunar",
+      "path": "/descobertas/nasa-italia-modulo-habitacional-base-lunar.html",
+      "category": "Astronomia",
+      "summary": "A NASA e a Agência Espacial Italiana assinaram um acordo para o projeto e a construção de um módulo habitacional para a base lunar: a Itália projeta e desenvolve o módulo, a NASA integra, lança e o entrega na superfície da Lua, onde astronautas poderão viver por até 30 dias.",
+      "published_at": "2026-12-09",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — News Release — NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+          "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+        }
+      ],
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
+      "alt": "Assinatura do acordo entre a NASA e a Agência Espacial Italiana para o módulo habitacional lunar, durante o Dia Italiano do Espaço, em Washington",
+      "caption": "A assinatura do acordo entre a NASA e a Agência Espacial Italiana (ASI) para o módulo habitacional da base lunar, durante o Dia Italiano do Espaço, na Embaixada da Itália em Washington. Crédito: NASA.",
+      "kicker": "A primeira casa da humanidade na Lua, com a voz do audiolivro.",
+      "image_source_url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "NASA"
+    },
     {
       "title": "Platão: o círculo perfeito que ninguém jamais viu",
       "slug": "platao-o-mundo-das-ideias",

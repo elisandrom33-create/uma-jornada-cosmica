@@ -18,7 +18,10 @@ link canonical -> feed RSS devolvendo vídeos com o author do canal):
 Seleção: vídeos dos últimos 14 dias, ordenados por data (mais recente
 primeiro), no máximo 2 por canal na primeira passada (diversidade) e
 6 a 8 no total. Se houver menos de 6 no período, completa com os mais
-recentes fora da janela e avisa no relatório.
+recentes fora da janela e avisa no relatório. Só entram vídeos
+incorporáveis: cada candidato é verificado no endpoint oEmbed do
+YouTube (200 = incorporável; 401/404 = reprodução em outros sites
+desativada) e os não incorporáveis são descartados antes da seleção.
 
 Saída: data/videos.json em dois espelhos:
   ~/workspace/redesign-meta/staging/data/videos.json
@@ -30,6 +33,7 @@ Uso: python3 bin/fetch_videos.py
 """
 import json
 import sys
+import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -166,8 +170,39 @@ def parse_feed(xml_bytes, channel_name):
     return videos
 
 
+def is_embeddable(video_id):
+    """True se o vídeo permite incorporação em outros sites.
+
+    Usa o endpoint oEmbed do YouTube: HTTP 200 = incorporável;
+    401/404 = reprodução em outros sites desativada (o embed mostraria
+    "Vídeo indisponível"). Erro de rede não bloqueia a seleção: assume
+    incorporável e avisa, para um feed fora do ar não esvaziar a lista.
+    """
+    if video_id in _OEMBED_CACHE:
+        return _OEMBED_CACHE[video_id]
+    url = ("https://www.youtube.com/oembed?url="
+           f"https://www.youtube.com/watch?v={video_id}&format=json")
+    try:
+        req = urllib.request.Request(url, headers=UA)
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            ok = resp.status == 200
+    except urllib.error.HTTPError as exc:
+        ok = False
+        print(f"  oEmbed {video_id}: HTTP {exc.code} (não incorporável)",
+              file=sys.stderr)
+    except Exception as exc:
+        ok = True
+        print(f"  oEmbed {video_id}: não verificado ({exc}); "
+              f"assumido incorporável", file=sys.stderr)
+    _OEMBED_CACHE[video_id] = ok
+    return ok
+
+
+_OEMBED_CACHE = {}
+
+
 def select(videos, now):
-    """6 a 8 vídeos recentes, no máximo 2 por canal na primeira passada."""
+    """6 a 8 vídeos recentes e incorporáveis, no máximo 2 por canal."""
     cutoff = now - timedelta(days=WINDOW_DAYS)
     recent = [v for v in videos if v["_published_dt"] >= cutoff]
     recent.sort(key=lambda v: v["_published_dt"], reverse=True)
@@ -176,6 +211,10 @@ def select(videos, now):
         if len(chosen) >= MAX_VIDEOS:
             break
         if per_channel.get(v["channel"], 0) >= MAX_PER_CHANNEL:
+            continue
+        if not is_embeddable(v["videoId"]):
+            print(f"  pulado (não incorporável): {v['videoId']} | "
+                  f"{v['title'][:60]}", file=sys.stderr)
             continue
         chosen.append(v)
         per_channel[v["channel"]] = per_channel.get(v["channel"], 0) + 1
@@ -189,6 +228,10 @@ def select(videos, now):
             if len(chosen) >= MIN_VIDEOS:
                 break
             if v["videoId"] in seen:
+                continue
+            if not is_embeddable(v["videoId"]):
+                print(f"  pulado (não incorporável): {v['videoId']} | "
+                      f"{v['title'][:60]}", file=sys.stderr)
                 continue
             chosen.append(v)
             seen.add(v["videoId"])

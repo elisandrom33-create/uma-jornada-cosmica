@@ -4,10 +4,14 @@
 
 create table if not exists public.conteudos_exclusivos (
   slug text primary key check (slug ~ '^[a-z0-9-]+$'),
+  title text not null,
   content_html text not null,
   sources_html text not null default '',
   updated_at timestamptz not null default now()
 );
+
+alter table public.conteudos_exclusivos
+  add column if not exists title text;
 
 alter table public.conteudos_exclusivos enable row level security;
 revoke all on table public.conteudos_exclusivos from public, anon, authenticated;
@@ -19,9 +23,9 @@ alter table public.assinantes enable row level security;
 revoke all on table public.assinantes from public, anon, authenticated;
 grant all on table public.assinantes to service_role;
 
-insert into public.conteudos_exclusivos (slug, content_html, sources_html)
+insert into public.conteudos_exclusivos (slug, title, content_html, sources_html)
 values
-  ('gaia-milhares-exoplanetas-potenciais', $ujc_gaia_milhares_exoplanetas_potenciais_html$
+  ('gaia-milhares-exoplanetas-potenciais', 'Gaia descobre milhares de exoplanetas em potencial na Via Láctea', $ujc_gaia_milhares_exoplanetas_potenciais_html$
 
       <p>A foto do dia da NASA desta quarta-feira, 9 de dezembro, parece um cordão de luzes de festa estendido sobre a Via Láctea. São 963 luzes piscando — e cada uma delas está associada a um possível exoplaneta encontrado pela missão Gaia, da Agência Espacial Europeia (ESA), pelo método do trânsito: o planeta passa na frente da estrela e bloqueia parte da sua luz. A imagem é um quadro do vídeo original, acelerado para reunir 5 anos e meio de missão.</p>
       <h2>9.600 planetas em potencial</h2>
@@ -49,7 +53,7 @@ $ujc_gaia_milhares_exoplanetas_potenciais_html$, $ujc_gaia_milhares_exoplanetas_
       <p class="disclaimer">As fontes são apresentadas para permitir a conferência das informações e o aprofundamento do tema.</p>
     
 $ujc_gaia_milhares_exoplanetas_potenciais_sources$),
-  ('andromeda-profunda-250-horas', $ujc_andromeda_profunda_250_horas_html$
+  ('andromeda-profunda-250-horas', 'Andrômeda profunda: 250 horas de exposição revelam a galáxia vizinha como nunca se viu', $ujc_andromeda_profunda_250_horas_html$
 
       <p>O que há ao redor da galáxia de Andrômeda? A foto do dia da NASA desta segunda-feira, 7 de dezembro, mostra a vizinha mais próxima da Via Láctea num retrato profundo que quase ninguém tinha visto: uma imagem construída ao longo de dois anos, com quase 250 horas de exposição do céu, que revela nuvens de gás brilhante ao redor do disco da galáxia.</p>
       <h2>Um retrato de 250 horas</h2>
@@ -78,6 +82,7 @@ $ujc_andromeda_profunda_250_horas_html$, $ujc_andromeda_profunda_250_horas_sourc
     
 $ujc_andromeda_profunda_250_horas_sources$)
 on conflict (slug) do update set
+  title = excluded.title,
   content_html = excluded.content_html,
   sources_html = excluded.sources_html,
   updated_at = now();

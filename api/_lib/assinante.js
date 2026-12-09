@@ -1,5 +1,6 @@
 const SUPABASE_URL = (process.env.SUPABASE_URL || '').replace(/\/$/, '');
 const SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || '';
+const ANON_KEY = process.env.SUPABASE_ANON_KEY || 'sb_publishable_3Ip4ANzOkFDfNHTcx82U4Q__lP9TmCY';
 
 function bearerToken(req) {
   const header = req.headers?.authorization || req.headers?.Authorization || '';
@@ -28,7 +29,7 @@ export async function validarAssinante(req) {
   try {
     const authResponse = await fetch(SUPABASE_URL + '/auth/v1/user', {
       headers: {
-        apikey: SERVICE_KEY,
+        apikey: ANON_KEY,
         Authorization: 'Bearer ' + token
       }
     });

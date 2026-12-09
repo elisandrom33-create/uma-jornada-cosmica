@@ -4,12 +4,9 @@
  * vai no código do frontend por design e é protegida pelas regras de
  * acesso (RLS) do banco. NUNCA colocar aqui a chave secreta (service_role).
  *
- * PENDENTE (não é código): o provedor Google ainda precisa ser habilitado
- * no painel do Supabase (Authentication > Providers > Google), com um
- * cliente OAuth do Google; e a tabela `assinantes` (email, status,
- * preapproval_id) ainda precisa ser criada, com política de leitura para
- * o próprio usuário. Enquanto isso, o login mostra "em breve" e a
- * verificação de assinante retorna não-assinante. */
+ * A consulta de assinatura considera ativo somente o registro cujo status
+ * seja "active". A autorização real do conteúdo deve continuar sendo
+ * validada no servidor sempre que o conteúdo deixar de ser estático. */
 (function () {
   var CONFIG = {
     supabaseUrl: "https://nhsldydymzeaegohjyzo.supabase.co",
@@ -62,21 +59,21 @@
     }
   }
 
-  /* Verifica se o e-mail tem assinatura ativa na tabela `assinantes`.
-   * Sem a tabela (ou sem permissão de leitura), retorna false — o
-   * conteúdo exclusivo fica bloqueado até a tabela existir. */
+  /* Consulta o status no servidor. O navegador nunca lê diretamente
+   * a tabela de assinantes; a API valida o token e o status ativo. */
   async function isSubscriber(email) {
-    var c = getClient();
-    if (!c || !email) return false;
+    var session = await getSession();
+    if (!session || !session.access_token) return false;
     try {
-      var r = await c
-        .from("assinantes")
-        .select("status")
-        .eq("email", String(email).toLowerCase())
-        .eq("status", "active")
-        .limit(1);
-      if (r.error) return false;
-      return !!(r.data && r.data.length);
+      var response = await fetch("/api/status-assinatura", {
+        method: "GET",
+        headers: { Authorization: "Bearer " + session.access_token },
+        cache: "no-store"
+      });
+      if (!response.ok) return false;
+      var data = await response.json();
+      return data.active === true &&
+        String(data.email || "").toLowerCase() === String(email || "").toLowerCase();
     } catch (e) {
       return false;
     }

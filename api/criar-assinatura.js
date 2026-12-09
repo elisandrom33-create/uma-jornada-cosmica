@@ -58,7 +58,14 @@ export default async function handler(req, res) {
           transaction_amount: 4.90,
           currency_id: 'BRL'
         },
-        back_url: 'https://umajornadacosmica.com.br/assinatura.html?assinatura=concluida',
+        back_url: 'https://www.umajornadacosmica.com.br/assinatura.html?assinatura=concluida',
+        /* Correção (09/12/2026): o Mercado Pago NÃO permite configurar
+         * webhooks de assinatura no painel ("Suas integrações" não vale
+         * para assinaturas) — a notificação precisa ser indicada aqui, na
+         * criação. Sem `notification_url`, o webhook nunca é chamado e o
+         * assinante nunca é ativado no Supabase. O `?source_news=webhooks`
+         * força o formato assinado (x-signature), que o webhook valida. */
+        notification_url: 'https://www.umajornadacosmica.com.br/api/webhook-assinatura?source_news=webhooks',
         status: 'pending'
       })
     });

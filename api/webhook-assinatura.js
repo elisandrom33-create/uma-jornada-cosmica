@@ -1,3 +1,23 @@
+import crypto from 'node:crypto';
+
+function validarAssinatura(req, secret) {
+  const signature = req.headers['x-signature'];
+  const requestId = req.headers['x-request-id'];
+  const dataId = req.query?.['data.id'];
+  if (!signature || !requestId || !dataId || !secret) return false;
+
+  const parts = Object.fromEntries(signature.split(',').map(part => {
+    const [key, ...value] = part.trim().split('=');
+    return [key, value.join('=')];
+  }));
+  if (!parts.ts || !parts.v1 || !/^[a-f0-9]{64}$/i.test(parts.v1)) return false;
+
+  const manifest = 'id:' + String(dataId).toLowerCase() + ';request-id:' + requestId + ';ts:' + parts.ts + ';';
+  const expected = crypto.createHmac('sha256', secret).update(manifest).digest();
+  const received = Buffer.from(parts.v1, 'hex');
+  return received.length === expected.length && crypto.timingSafeEqual(expected, received);
+}
+
 function sendJson(res, status, payload) {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store');
@@ -193,7 +213,17 @@ export default async function handler(req, res) {
     return sendJson(res, 405, { error: 'Método não permitido.' });
   }
 
-  const id = req.query?.id || req.query?.['data.id'] || req.body?.id || req.body?.data?.id;
+  const webhookSecret = process.env.MP_WEBHOOK_SECRET;
+  if (!webhookSecret) {
+    console.error('[webhook-assinatura] MP_WEBHOOK_SECRET ausente; notificação recusada.');
+    return sendJson(res, 503, { error: 'Webhook não configurado com segurança.' });
+  }
+  if (!validarAssinatura(req, webhookSecret)) {
+    console.warn('[webhook-assinatura] Notificação recusada: assinatura inválida.');
+    return sendJson(res, 401, { error: 'Assinatura do webhook inválida.' });
+  }
+
+  const id = req.query?.['data.id'] || req.query?.id || req.body?.id || req.body?.data?.id;
   const topic = req.query?.topic || req.body?.topic || '';
   const type = req.body?.type || '';
 

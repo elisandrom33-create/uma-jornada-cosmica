@@ -1,3 +1,23 @@
+import crypto from 'node:crypto';
+
+function validarAssinatura(req, secret) {
+  const signature = req.headers['x-signature'];
+  const requestId = req.headers['x-request-id'];
+  const dataId = req.query?.['data.id'];
+  if (!signature || !requestId || !dataId || !secret) return false;
+
+  const parts = Object.fromEntries(signature.split(',').map(part => {
+    const [key, ...value] = part.trim().split('=');
+    return [key, value.join('=')];
+  }));
+  if (!parts.ts || !parts.v1 || !/^[a-f0-9]{64}$/i.test(parts.v1)) return false;
+
+  const manifest = 'id:' + String(dataId).toLowerCase() + ';request-id:' + requestId + ';ts:' + parts.ts + ';';
+  const expected = crypto.createHmac('sha256', secret).update(manifest).digest();
+  const received = Buffer.from(parts.v1, 'hex');
+  return received.length === expected.length && crypto.timingSafeEqual(expected, received);
+}
+
 function sendJson(res, status, payload) {
   res.setHeader('Content-Type', 'application/json; charset=utf-8');
   res.setHeader('Cache-Control', 'no-store');
@@ -53,11 +73,10 @@ const AUDIOBOOK_DOWNLOAD_URL = 'https://drive.google.com/uc?id=1RlaY4xPASRw53CDJ
  * esta URL como notificação/webhook da conta vendedora:
  *   https://umajornadacosmica.com.br/api/webhook-assinatura
  *
- * SUPABASE (passo posterior): definir no Vercel as variáveis
- *   SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY (chave secreta, só no
- *   servidor — nunca no frontend) e criar a tabela `assinantes`
- *   (email único, status, preapproval_id). Sem essas variáveis, o
- *   webhook só registra o evento no log e responde 200. */
+ * O handler usa SUPABASE_URL e SUPABASE_SERVICE_ROLE_KEY no servidor
+ * quando ambas estão disponíveis. Se estiverem ausentes, registra o
+ * evento no log, mas não persiste o status do assinante. A chave
+ * service_role nunca deve ser exposta no frontend. */
 
 const KLAVIYO_API_URL = 'https://a.klaviyo.com/api/events';
 const KLAVIYO_METRIC_NAME = 'Assinatura confirmada';
@@ -193,17 +212,31 @@ export default async function handler(req, res) {
     return sendJson(res, 405, { error: 'Método não permitido.' });
   }
 
-  const id = req.query?.id || req.body?.id || req.body?.data?.id;
-  const topic = req.query?.topic || req.body?.topic || req.body?.type;
-  const type = req.body?.type;
+  const webhookSecret = process.env.MP_WEBHOOK_SECRET;
+  if (!webhookSecret) {
+    console.error('[webhook-assinatura] MP_WEBHOOK_SECRET ausente; notificação recusada.');
+    return sendJson(res, 503, { error: 'Webhook não configurado com segurança.' });
+  }
+  if (!validarAssinatura(req, webhookSecret)) {
+    console.warn('[webhook-assinatura] Notificação recusada: assinatura inválida.');
+    return sendJson(res, 401, { error: 'Assinatura do webhook inválida.' });
+  }
+
+  const id = req.query?.['data.id'] || req.query?.id || req.body?.id || req.body?.data?.id;
+  const topic = req.query?.topic || req.body?.topic || '';
+  const type = req.body?.type || '';
 
   if (!id) {
     return sendJson(res, 400, { error: 'Notificação sem id.' });
   }
 
-  // Só nos interessa a assinatura em si; outros tópicos são confirmados e ignorados.
-  if (topic && topic !== 'preapproval' && type !== 'preapproval') {
-    return sendJson(res, 200, { received: true, ignored: true });
+  // O Mercado Pago usa "subscription_preapproval" nas notificações atuais
+  // de assinatura; "preapproval" também é aceito para integrações legadas.
+  // Não tratar o nome atual do evento como tópico desconhecido.
+  const acceptedTopics = new Set(['preapproval', 'subscription_preapproval']);
+  const receivedTopics = [topic, type].filter(Boolean);
+  if (receivedTopics.length && !receivedTopics.some(value => acceptedTopics.has(value))) {
+    return sendJson(res, 200, { received: true, ignored: true, topic, type });
   }
 
   const token = process.env.MP_ACCESS_TOKEN;

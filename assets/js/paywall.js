@@ -1,137 +1,109 @@
 /* Paywall das matérias exclusivas.
- *
- * LIGAÇÃO (na página da matéria, a partir de templates/artigo-base.html):
- *   1. <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
- *   2. <script src="/assets/js/supabase-auth.js" defer></script>
- *   3. <script src="/assets/js/paywall.js" defer></script>
- *   (nada de atributo por matéria: o script consulta data/articles.json,
- *   encontra a matéria pelo caminho da página e lê o campo "exclusivo".)
- *
- * O QUE FAZ:
- * - Matéria exclusiva + visitante NÃO assinante: só o enunciado fica
- *   visível na tela — o título, o resumo (.dek), a imagem de capa e o
- *   primeiro parágrafo do texto. O resto do conteúdo (demais parágrafos,
- *   trechos do livro, áudio, fontes) fica escondido e o cartão de
- *   assinatura aparece logo depois do primeiro parágrafo. Para continuar
- *   a leitura é preciso assinar.
- * - Matéria exclusiva + assinante logado: o artigo aparece inteiro e
- *   NENHUM anúncio de assinatura aparece na página — nem o cartão, nem
- *   a seção "Continue a jornada" (.sub-cta), nem o botão "Assinar" do
- *   cabeçalho.
- * - Matéria gratuita (exclusivo=false ou ausente): nada muda.
- *
- * LIMITE HONESTO: o bloqueio é na tela, no navegador. O texto completo
- * continua no código-fonte da página (todo site estático é assim), então
- * quem souber ler o código-fonte consegue achá-lo. O bloqueio de verdade,
- * que tira o texto do código e só entrega para assinante, é um trabalho
- * futuro, depois do login. Não afirmar que o conteúdo está protegido.
- * Enquanto o login com Google não funciona, nenhum visitante consegue
- * ser reconhecido como assinante — então o bloqueio vale para todo mundo
- * até o login ser ativado. */
+ * O HTML público contém apenas o resumo. O corpo completo e as fontes
+ * são carregados pela API somente após validar sessão Google + assinatura
+ * ativa no servidor. */
 (function () {
-  function showPaywall(article, teaser) {
+  function showPaywall(article, teaser, message) {
     if (!article || document.querySelector(".paywall-card")) return;
     var card = document.createElement("div");
     card.className = "paywall-card";
-    card.innerHTML =
-      '<span class="paywall-badge">Matéria exclusiva</span>' +
-      "<h2>Apoie a jornada</h2>" +
-      "<p>Esta matéria faz parte do programa Exclusivo: uma matéria exclusiva nova todo dia para assinantes. Assine por <strong>R$ 4,90/mês</strong> e apoie o projeto — e leve o livro digital e o audiolivro, grátis.</p>" +
-      '<a class="paywall-cta" href="/assinatura.html">Assinar por R$ 4,90/mês →</a>' +
-      '<p style="margin:14px 0 0"><a href="/assinatura.html" style="color:var(--gold)">Já sou assinante? Entrar com Google</a></p>';
-    /* O cartão entra logo depois do enunciado, onde a leitura para. */
+    var badge = document.createElement("span");
+    badge.className = "paywall-badge";
+    badge.textContent = "Matéria exclusiva";
+    var heading = document.createElement("h2");
+    heading.textContent = "Continue esta jornada";
+    var paragraph = document.createElement("p");
+    paragraph.textContent = message ||
+      "Esta matéria faz parte do conteúdo exclusivo. Assine por R$ 4,90/mês e tenha acesso às matérias exclusivas, ao livro digital e ao audiolivro.";
+    var subscribe = document.createElement("a");
+    subscribe.className = "paywall-cta";
+    subscribe.href = "/assinatura.html";
+    subscribe.textContent = "Assinar por R$ 4,90/mês →";
+    var login = document.createElement("p");
+    login.style.margin = "14px 0 0";
+    var loginLink = document.createElement("a");
+    loginLink.href = "/assinatura.html";
+    loginLink.style.color = "var(--gold)";
+    loginLink.textContent = "Já sou assinante? Entrar com Google";
+    login.append(loginLink);
+    card.append(badge, heading, paragraph, subscribe, login);
     if (teaser && teaser.parentNode) {
       teaser.parentNode.insertBefore(card, teaser.nextSibling);
     } else {
-      article.parentNode.insertBefore(card, article.nextSibling);
+      article.append(card);
     }
   }
 
-  /* Esconde o resto do artigo para quem não é assinante e devolve o
-   * parágrafo do enunciado (o primeiro <p> de .content). O resumo (.dek),
-   * o título e a capa ficam visíveis. */
-  function gateContent(article) {
-    var teaser = null;
-    var content = article.querySelector(".content");
-    if (content) {
-      var children = Array.prototype.slice.call(content.children);
-      for (var i = 0; i < children.length; i++) {
-        if (children[i].tagName === "P") {
-          teaser = children[i];
-          break;
-        }
-      }
-      if (teaser) {
-        var after = false;
-        children.forEach(function (el) {
-          if (el === teaser) {
-            after = true;
-            return;
-          }
-          if (after) el.style.display = "none";
-        });
-      }
-    }
-    /* As fontes fazem parte do conteúdo completo da matéria. */
-    var source = article.querySelector(".source");
-    if (source) source.style.display = "none";
-    return teaser;
-  }
-
-  /* Assinante não vê anúncio de assinatura: some a seção "Continue a
-   * jornada" e o botão "Assinar" do cabeçalho. */
   function hideSubscriptionAds() {
     var sub = document.querySelector(".sub-cta");
     if (sub) sub.style.display = "none";
-    var headerBtns = document.querySelectorAll(
-      'a[href="/assinatura.html"].btn-gold'
-    );
-    headerBtns.forEach(function (a) {
+    document.querySelectorAll('a[href="/assinatura.html"].btn-gold').forEach(function (a) {
       a.style.display = "none";
     });
     document.body.classList.add("is-subscriber");
   }
 
+  async function loadProtectedArticle(slug, session) {
+    var response = await fetch("/api/conteudo-exclusivo?slug=" + encodeURIComponent(slug), {
+      method: "GET",
+      headers: { Authorization: "Bearer " + session.access_token },
+      cache: "no-store"
+    });
+    var data = {};
+    try { data = await response.json(); } catch (e) {}
+    if (!response.ok) throw new Error(data.error || "Não foi possível validar o acesso.");
+    return data;
+  }
+
   async function check() {
     var article = document.querySelector("main article");
-    if (!article) return;
+    var content = article && article.querySelector("[data-protected-content]");
+    if (!article || !content) return;
 
-    /* A matéria é exclusiva? Consulta o catálogo pelo caminho da página. */
-    var isExclusive = false;
+    var slug = content.getAttribute("data-article-slug");
+    if (!slug) return;
+
+    var teaser = content.querySelector("p");
+    var source = article.querySelector("[data-protected-sources]");
+    if (source) source.hidden = true;
+
+    var entry;
     try {
-      var res = await fetch("/data/articles.json");
-      var data = await res.json();
-      var path = window.location.pathname;
-      var entry = (data.articles || []).find(function (a) {
-        return a.path === path;
+      var catalogResponse = await fetch("/data/articles.json", { cache: "no-store" });
+      if (!catalogResponse.ok) throw new Error("Catálogo indisponível");
+      var catalog = await catalogResponse.json();
+      entry = (catalog.articles || []).find(function (item) {
+        return item.slug === slug && item.exclusivo === true;
       });
-      isExclusive = !!(entry && entry.exclusivo === true);
     } catch (e) {
-      isExclusive = false;
+      return;
     }
-    if (!isExclusive) return;
+    if (!entry) return;
 
-    /* O visitante é assinante? Precisa de login ativo (Google) + assinatura
-     * ativa na tabela `assinantes`. Sem login, ninguém é reconhecido. */
-    var isSub = false;
+    var session = null;
     if (window.UJCAuth) {
-      try {
-        var session = await window.UJCAuth.getSession();
-        if (session && session.user && session.user.email) {
-          isSub = await window.UJCAuth.isSubscriber(session.user.email);
-        }
-      } catch (e) {
-        isSub = false;
-      }
+      try { session = await window.UJCAuth.getSession(); } catch (e) {}
     }
 
-    if (isSub) {
-      hideSubscriptionAds();
+    if (!session || !session.access_token) {
+      showPaywall(article, teaser);
       return;
     }
 
-    var teaser = gateContent(article);
-    showPaywall(article, teaser);
+    try {
+      var protectedContent = await loadProtectedArticle(slug, session);
+      content.innerHTML = protectedContent.content_html;
+      if (source) {
+        source.innerHTML = protectedContent.sources_html || "";
+        source.hidden = false;
+      }
+      hideSubscriptionAds();
+      var card = document.querySelector(".paywall-card");
+      if (card) card.remove();
+    } catch (error) {
+      showPaywall(article, teaser, error.message || "Não foi possível confirmar sua assinatura. Entre novamente ou verifique o pagamento.");
+      if (source) source.hidden = true;
+    }
   }
 
   if (document.readyState === "loading") {

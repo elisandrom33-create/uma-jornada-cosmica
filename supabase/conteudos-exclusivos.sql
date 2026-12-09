@@ -12,3 +12,10 @@ create table if not exists public.conteudos_exclusivos (
 alter table public.conteudos_exclusivos enable row level security;
 revoke all on table public.conteudos_exclusivos from anon, authenticated;
 grant all on table public.conteudos_exclusivos to service_role;
+
+
+-- O navegador não consulta mais a tabela de assinantes diretamente.
+-- A verificação é feita pelas APIs do servidor com a service_role.
+alter table public.assinantes enable row level security;
+revoke all on table public.assinantes from public, anon, authenticated;
+grant all on table public.assinantes to service_role;

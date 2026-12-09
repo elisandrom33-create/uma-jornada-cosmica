@@ -13,7 +13,6 @@ link canonical -> feed RSS devolvendo vídeos com o author do canal):
   Kurzgesagt – In a Nutshell         UCsXVk37bltHxD1rDPwtNM8Q
   Veritasium                         UCHnyfMqiRRG1u-2MsSQLbXA
   BBC Earth                          UCwmZiChSryoWQCZMIQezgTg
-  Timeline – World History Docs      UC88lvyJe7aHZmcvzvubDFRg
 
 Seleção: vídeos dos últimos 14 dias, ordenados por data (mais recente
 primeiro), no máximo 2 por canal na primeira passada (diversidade) e
@@ -51,7 +50,6 @@ CHANNELS = [
     ("Kurzgesagt – In a Nutshell", "UCsXVk37bltHxD1rDPwtNM8Q"),
     ("Veritasium", "UCHnyfMqiRRG1u-2MsSQLbXA"),
     ("BBC Earth", "UCwmZiChSryoWQCZMIQezgTg"),
-    ("Timeline – World History Documentaries", "UC88lvyJe7aHZmcvzvubDFRg"),
 ]
 
 WINDOW_DAYS = 14
@@ -113,7 +111,7 @@ def render_snippet(videos):
       <h2>Vídeos</h2>
     </div>
   </div>
-  <p class="kicker">Os vídeos mais recentes dos canais de ciência e história que acompanhamos — NASA, ESA, Harvard, Kurzgesagt, Veritasium, BBC Earth e Timeline.</p>
+  <p class="kicker">Os vídeos mais recentes dos canais de ciência e história que acompanhamos — NASA, ESA, Harvard, Kurzgesagt, Veritasium e BBC Earth.</p>
   <div class="video-list">
 {body}
   </div>

@@ -92,6 +92,14 @@ header.site.scrolled{box-shadow:0 8px 24px rgba(5,8,18,.08)}
 header.site .wrap{max-width:1240px}
 .masthead{display:flex;align-items:center;gap:16px;padding:16px 0}
 .brand-logo{width:52px;height:52px;border-radius:50%;object-fit:cover;flex:0 0 auto;border:2px solid var(--gold-soft);background:var(--navy)}
+/* Disco do logo com a espiral ampliada: na imagem original a espiral
+   ocupa só ~60% do quadro e some em tamanho normal. O zoom de 1.6x
+   preenche o disco; o wrapper recorta o excesso. */
+.logo-disc{width:52px;height:52px;border-radius:50%;overflow:hidden;flex:0 0 auto;border:2px solid var(--gold-soft);background:var(--navy);display:block;box-shadow:0 0 18px rgba(201,162,39,.28)}
+.logo-disc img,.masthead .logo-disc img,.fbrand .logo-disc img{width:100%;height:100%;object-fit:cover;transform:scale(1.6);border:0;border-radius:0}
+.logo-disc-sm{width:44px;height:44px}
+.logo-disc-md{width:56px;height:56px}
+.logo-disc-lg{width:96px;height:96px}
 .brand{display:flex;flex-direction:column;line-height:1.1}
 .brand span{font-family:var(--font-d);font-size:clamp(20px,2.6vw,26px);font-weight:700}
 .brand em{font-style:normal;color:var(--gold-d)}
@@ -164,14 +172,20 @@ main .hero:not(#destaque) .lead{color:var(--ink2)}
 .hero-banner{width:100%;border-radius:var(--radius);border:1px solid var(--line);background:var(--navy3);margin-top:24px}
 .hero-banner img{width:100%;height:auto;border-radius:var(--radius);aspect-ratio:16/9;object-fit:cover;background:var(--navy3)}
 .hero-credit{font-size:12px;color:var(--ink2);margin-top:8px}
-.page-shell{padding:48px 0 72px}
+.page-shell{padding:48px 20px 72px}
+.page-shell .hero{max-width:var(--max);margin-left:auto;margin-right:auto}
+.page-shell .excerpt,.page-shell .faq{max-width:var(--max-read);margin-left:auto;margin-right:auto}
+.page-shell .journey,.page-shell .portfolio{max-width:var(--max);margin-left:auto;margin-right:auto}
 .page-shell .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;background:none;color:var(--ink);padding:0;overflow:visible}
 .page-shell .hero h1{color:var(--ink);font-size:clamp(30px,4vw,44px)}
 .page-shell .hero .dek{color:var(--ink2)}
 .hero-cover{margin:0}
 .hero-book-photo{width:100%;border-radius:var(--radius-lg);border:1px solid var(--line);background:var(--navy3);object-fit:cover;aspect-ratio:16/10;box-shadow:var(--shadow)}
-.hero-price{font-size:20px;font-weight:700;color:var(--ink);margin:16px 0 4px}
+.hero-price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:20px;font-weight:700;color:var(--ink);margin:16px 0 4px}
 .hero-price small{font-size:14px;color:var(--ink2);font-weight:500}
+.hero-price span{font-size:14px;color:var(--ink2);font-weight:500}
+.sub-hero .sub-price{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;justify-content:center}
+.sub-hero .sub-price span{font-size:15px;color:var(--ink2);font-weight:500}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
 
 /* ---------- Cards e grades ---------- */
@@ -230,7 +244,14 @@ main .hero:not(#destaque) .lead{color:var(--ink2)}
 
 /* ---------- História (seção escura) ---------- */
 #historia{background:linear-gradient(180deg,#050812,#0A0F1E);color:#EDF0F8;border-radius:0}
+#historia .section-head h2{color:#FFF}
+#historia .kicker{color:var(--gold)}
 #historia .section-head p{color:#B9C0D6}
+#historia .card-book{color:var(--gold)}
+#historia .card-kicker{color:#C6CEDF}
+#historia .card-date{color:#8F99B4}
+#historia .text-link{color:var(--gold)}
+#historia .tag{background:var(--gold);color:#171106}
 #historia .card{background:#0E1730;border-color:#22305A;color:#EDF0F8}
 #historia .card:hover{border-color:#3A4A7A}
 #historia .card h3{color:#FFF}
@@ -267,7 +288,9 @@ main .hero:not(#destaque) .lead{color:var(--ink2)}
 .livro p{color:#C6CEDF}
 .livro .synopsis{font-family:var(--font-d);font-size:19px;line-height:1.6;color:#E8ECF5}
 .livro .synopsis + .synopsis{margin-top:12px}
-.bookcover{aspect-ratio:3/4.4;background:linear-gradient(160deg,#101830,#050812);border:1px solid var(--gold);border-radius:8px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow)}
+.bookcover{margin:0;background:linear-gradient(160deg,#101830,#050812);border:1px solid var(--gold);border-radius:8px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.bookcover img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.bookcover figcaption{padding:24px 28px 28px;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
 .bookcover .spiral{font-size:56px;text-align:center;color:var(--gold)}
 .bookcover h3{font-family:var(--font-d);font-size:32px;text-align:center;color:#FFF;line-height:1.15}
 .bookcover p{text-align:center;color:#C6CEDF;font-size:14px;margin:0}
@@ -725,7 +748,7 @@ footer{background:var(--navy);color:#C6CEDF;padding:56px 0 32px;margin-top:0}
 .sub-benefits li>span:last-child{font-size:14px;color:var(--ink2)}
 .benefit-icon{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--gold-soft);color:var(--gold-d)}
 .benefit-icon svg{width:22px;height:22px}
-.sub-hero-art{height:120px;border-radius:var(--radius-lg);background:radial-gradient(600px 200px at 80% 0%,#1B2A5E 0%,transparent 60%),linear-gradient(160deg,#101830,#050812);border:1px solid var(--gold);margin-top:24px}
+.sub-hero-art{min-height:120px;border-radius:var(--radius-lg);background:radial-gradient(600px 200px at 80% 0%,#1B2A5E 0%,transparent 60%),linear-gradient(160deg,#101830,#050812);border:1px solid var(--gold);margin-top:24px;display:flex;align-items:center;justify-content:center;padding:20px}
 .plan-price{font-family:var(--font-d);font-size:40px;font-weight:800}
 .plan-price span{font-size:16px;font-weight:600;color:#C6CEDF}
 .sub-note{font-size:14px;color:var(--ink2);max-width:640px;margin:24px auto 0;text-align:center}

@@ -4,12 +4,9 @@
  * vai no código do frontend por design e é protegida pelas regras de
  * acesso (RLS) do banco. NUNCA colocar aqui a chave secreta (service_role).
  *
- * PENDENTE (não é código): o provedor Google ainda precisa ser habilitado
- * no painel do Supabase (Authentication > Providers > Google), com um
- * cliente OAuth do Google; e a tabela `assinantes` (email, status,
- * preapproval_id) ainda precisa ser criada, com política de leitura para
- * o próprio usuário. Enquanto isso, o login mostra "em breve" e a
- * verificação de assinante retorna não-assinante. */
+ * A consulta de assinatura considera ativo somente o registro cujo status
+ * seja "active". A autorização real do conteúdo deve continuar sendo
+ * validada no servidor sempre que o conteúdo deixar de ser estático. */
 (function () {
   var CONFIG = {
     supabaseUrl: "https://nhsldydymzeaegohjyzo.supabase.co",

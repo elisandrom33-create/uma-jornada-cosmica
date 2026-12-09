@@ -31,6 +31,31 @@
   },
   "articles": [
     {
+      "title": "Gaia descobre milhares de exoplanetas em potencial na Via Láctea",
+      "slug": "gaia-milhares-exoplanetas-potenciais",
+      "path": "/descobertas/gaia-milhares-exoplanetas-potenciais.html",
+      "category": "Ciência · Astrobiologia",
+      "summary": "A foto do dia da NASA mostra 963 luzes piscando sobre a Via Láctea — cada uma, um possível exoplaneta encontrado pela missão Gaia, da ESA. Ao todo, são 9.600 planetas em potencial revelados em 5 anos e meio de missão.",
+      "published_at": "2026-12-09",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Gaia Discovers Thousands of Potential Exoplanets",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/aurora_variable_planetary_transits_offset_4K.jpg?w=4096&h=2048&fit=clip",
+      "alt": "Centenas de luzes brilhantes piscando sobre a Via Láctea, cada uma associada a um possível exoplaneta encontrado pela missão Gaia",
+      "caption": "Cada luz que pisca é um possível exoplaneta encontrado pela missão Gaia, da ESA. Crédito: ESA/Gaia/DPAC; agradecimento: Patryk Kropacz e Lukasz Wyrzykowski.",
+      "kicker": "Milhares de mundos possíveis — com a voz do audiolivro.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "ESA/Gaia/DPAC",
+      "exclusivo": true
+    },
+    {
       "title": "A alegoria da caverna: as sombras que confundimos com o mundo",
       "slug": "alegoria-da-caverna",
       "path": "/descobertas/alegoria-da-caverna.html",

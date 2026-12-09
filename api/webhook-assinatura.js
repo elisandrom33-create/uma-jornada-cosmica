@@ -193,17 +193,24 @@ export default async function handler(req, res) {
     return sendJson(res, 405, { error: 'Método não permitido.' });
   }
 
-  const id = req.query?.id || req.body?.id || req.body?.data?.id;
-  const topic = req.query?.topic || req.body?.topic || req.body?.type;
-  const type = req.body?.type;
+  const id = req.query?.id || req.query?.['data.id'] || req.body?.id || req.body?.data?.id;
+  const topic = req.query?.topic || req.body?.topic || '';
+  const type = req.body?.type || '';
 
   if (!id) {
     return sendJson(res, 400, { error: 'Notificação sem id.' });
   }
 
-  // Só nos interessa a assinatura em si; outros tópicos são confirmados e ignorados.
-  if (topic && topic !== 'preapproval' && type !== 'preapproval') {
-    return sendJson(res, 200, { received: true, ignored: true });
+  // O Mercado Pago usa "subscription_preapproval" nas notificações atuais
+  // de assinatura; "preapproval" também é aceito para integrações legadas.
+  // Não tratar o nome atual do evento como tópico desconhecido.
+  const acceptedTopics = new Set(['preapproval', 'subscription_preapproval']);
+  const receivedTopic = topic || type;
+  if (receivedTopic && !acceptedTopics.has(receivedTopic)) {
+    return sendJson(res, 200, { received: true, ignored: true, topic: receivedTopic });
+  }
+  if (topic && type && !acceptedTopics.has(topic) && !acceptedTopics.has(type)) {
+    return sendJson(res, 200, { received: true, ignored: true, topic, type });
   }
 
   const token = process.env.MP_ACCESS_TOKEN;

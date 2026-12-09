@@ -20,14 +20,12 @@
  *   cabeçalho.
  * - Matéria gratuita (exclusivo=false ou ausente): nada muda.
  *
- * LIMITE HONESTO: o bloqueio é na tela, no navegador. O texto completo
- * continua no código-fonte da página (todo site estático é assim), então
- * quem souber ler o código-fonte consegue achá-lo. O bloqueio de verdade,
- * que tira o texto do código e só entrega para assinante, é um trabalho
- * futuro, depois do login. Não afirmar que o conteúdo está protegido.
- * Enquanto o login com Google não funciona, nenhum visitante consegue
- * ser reconhecido como assinante — então o bloqueio vale para todo mundo
- * até o login ser ativado. */
+ * LIMITE HONESTO: o bloqueio é apenas visual, no navegador. O texto
+ * completo continua no código-fonte da página estática e pode ser
+ * encontrado por quem inspecionar o HTML. Portanto, este paywall não é
+ * proteção real do conteúdo. Para proteger de fato, o texto integral
+ * precisa ser entregue por uma rota/API no servidor somente após validar
+ * a sessão e o status ativo da assinatura. */
 (function () {
   function showPaywall(article, teaser) {
     if (!article || document.querySelector(".paywall-card")) return;

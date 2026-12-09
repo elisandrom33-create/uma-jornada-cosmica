@@ -1,0 +1,20 @@
+# Uma Jornada Cósmica — permite todos os robôs, incluindo os de IA
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.umajornadacosmica.com.br/sitemap.xml

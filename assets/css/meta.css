@@ -169,6 +169,7 @@ main .hero:not(#destaque) .lead{color:var(--ink2)}
 .hero-page .hero-tagline{font-size:17px;color:var(--ink2);margin:0 0 20px}
 .hero-icon{font-size:48px;line-height:1}
 .cat-icon{font-size:56px;line-height:1;margin-bottom:8px}
+.cat-icon svg{width:56px;height:56px;display:block;margin:0 auto}
 .hero-banner{width:100%;border-radius:var(--radius);border:1px solid var(--line);background:var(--navy3);margin-top:24px}
 .hero-banner img{width:100%;height:auto;border-radius:var(--radius);aspect-ratio:16/9;object-fit:cover;background:var(--navy3)}
 .hero-credit{font-size:12px;color:var(--ink2);margin-top:8px}

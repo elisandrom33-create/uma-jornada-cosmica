@@ -31,6 +31,30 @@
   },
   "articles": [
     {
+      "title": "A alegoria da caverna: as sombras que confundimos com o mundo",
+      "slug": "alegoria-da-caverna",
+      "path": "/descobertas/alegoria-da-caverna.html",
+      "category": "História",
+      "summary": "Há mais de dois mil anos, Platão imaginou prisioneiros acorrentados numa caverna que tomavam as sombras na parede pela realidade. Na 'República', livro VII, a saída é dolorosa — a luz machuca os olhos — e a volta é pior: quem viu o sol fica cego ao reentrar na escuridão.",
+      "published_at": "2026-12-09",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Perseus Digital Library (Tufts University) — Plato, Republic, Book 7, section 514a",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D514a"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Platon_Cave_Sanraedam_1604.jpg",
+      "alt": "Gravura de Jan Saenredam (1604) da alegoria da caverna de Platão: filósofos debatem numa caverna dividida por um muro, com figurinhas projetando sombras na parede",
+      "caption": "A alegoria da caverna, gravura de Jan Saenredam a partir de Cornelis van Haarlem, 1604. Crédito: Jan Saenredam / Wikimedia Commons (domínio público).",
+      "kicker": "Prisioneiros acorrentados desde a infância tomam as sombras na parede pela realidade — e a luz, quando chega, machuca os olhos.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Platon_Cave_Sanraedam_1604.jpg",
+      "numero_capitulo": 7,
+      "titulo_capitulo": "A caverna",
+      "credit_short": "Jan Saenredam"
+    },
+    {
       "title": "NASA e Itália vão construir a primeira casa da humanidade na Lua",
       "slug": "nasa-italia-modulo-habitacional-base-lunar",
       "path": "/descobertas/nasa-italia-modulo-habitacional-base-lunar.html",

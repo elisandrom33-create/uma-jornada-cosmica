@@ -53,7 +53,7 @@ export async function validarAssinante(req) {
 
     const rows = await subscriberResponse.json();
     if (!Array.isArray(rows) || rows.length === 0) {
-      return { ok: false, status: 403, error: 'Não encontramos uma assinatura ativa para este e-mail.' };
+      return { ok: false, status: 403, error: 'Não encontramos uma assinatura ativa para este e-mail. Entre com o mesmo e-mail usado no pagamento.' };
     }
 
     return { ok: true, user: { id: user.id, email } };

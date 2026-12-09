@@ -59,21 +59,21 @@
     }
   }
 
-  /* Verifica se o e-mail tem assinatura ativa na tabela `assinantes`.
-   * Sem a tabela (ou sem permissão de leitura), retorna false — o
-   * conteúdo exclusivo fica bloqueado até a tabela existir. */
+  /* Consulta o status no servidor. O navegador nunca lê diretamente
+   * a tabela de assinantes; a API valida o token e o status ativo. */
   async function isSubscriber(email) {
-    var c = getClient();
-    if (!c || !email) return false;
+    var session = await getSession();
+    if (!session || !session.access_token) return false;
     try {
-      var r = await c
-        .from("assinantes")
-        .select("status")
-        .eq("email", String(email).toLowerCase())
-        .eq("status", "active")
-        .limit(1);
-      if (r.error) return false;
-      return !!(r.data && r.data.length);
+      var response = await fetch("/api/status-assinatura", {
+        method: "GET",
+        headers: { Authorization: "Bearer " + session.access_token },
+        cache: "no-store"
+      });
+      if (!response.ok) return false;
+      var data = await response.json();
+      return data.active === true &&
+        String(data.email || "").toLowerCase() === String(email || "").toLowerCase();
     } catch (e) {
       return false;
     }

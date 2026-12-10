@@ -33,3 +33,10 @@ O site é estático (HTML/CSS/JavaScript). O catálogo de matérias fica em `dat
 
 ## Reutilização na newsletter
 O catálogo fornece título, resumo, categoria e caminho da matéria para compor futuras edições. O envio automático não é executado pelo site estático: a programação, segmentação e consentimento devem ser configurados no Klaviyo. A newsletter deve selecionar somente matérias publicadas e verificadas.
+
+
+## Atualização automática de Em Pauta
+
+O workflow `.github/workflows/atualizar-em-pauta.yml` executa a coleta RSS diariamente às 08:10 (horário de Brasília). Ele atualiza somente `data/em-pauta.json`, que alimenta a seção Em Pauta do portal. Se não houver pauta nova, mantém o arquivo anterior. Se todos os feeds falharem, a execução termina com erro e não substitui o conteúdo existente.
+
+Essa rotina não publica reportagens completas nem altera o catálogo `data/articles.json`. Matérias autorais continuam exigindo apuração, fontes, revisão editorial, validação e publicação separada.

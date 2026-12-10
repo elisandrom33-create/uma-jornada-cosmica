@@ -36,6 +36,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/meta.css">
   <script src="/assets/js/site.js" defer></script>
+  <script src="/assets/js/checkout-produtos.js" defer></script>
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
   new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -139,6 +140,7 @@
           <span class="portfolio-tag soon">Em breve · 12/12/2026</span>
           <h3>Audiolivro no Spotify</h3>
           <p>O livro completo em áudio, narrado por voz digital Gemini. Lançamento no Spotify em 12/12/2026, por US$ 2,99. O link público ainda não está disponível.</p>
+          <p class="portfolio-links"><a href="#comprar-audiolivro">Ou compre o audiolivro aqui · R$ 9,90 →</a></p>
         </li>
         <li>
           <span class="portfolio-tag">Vídeos publicados</span>
@@ -186,6 +188,10 @@
         <summary>Não recebi o livro. E agora?</summary>
         <p>Escreva para contato@umajornadacosmica.com.br informando o e-mail usado na compra, que a gente resolve.</p>
       </details>
+      <details>
+        <summary>Posso comprar o pacote ou só o audiolivro?</summary>
+        <p>Sim. O pacote com o livro em PDF e o audiolivro completo custa R$ 19,90, e o audiolivro avulso custa R$ 9,90. Nos dois casos o pagamento é por Pix e a entrega chega por e-mail após a confirmação.</p>
+      </details>
     </section>
 
     <section class="checkout-section" id="comprar" aria-labelledby="checkout-title">
@@ -219,6 +225,76 @@
           <label class="field"><span>Código Pix copia e cola</span><textarea id="pix-code" readonly rows="4"></textarea></label>
           <button class="button button-outline button-wide" id="copy-pix" type="button">Copiar código Pix</button>
           <p class="payment-status" id="payment-status" role="status" aria-live="polite">Aguardando confirmação do pagamento…</p>
+          <p class="secure-note">Não feche esta página enquanto aguarda a confirmação. Não é necessário gerar outro Pix.</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="checkout-section" id="pacote" aria-labelledby="pacote-title">
+      <div class="checkout-card">
+        <div class="checkout-heading">
+          <p class="eyebrow">Pacote · Economize R$ 4,90</p>
+          <h2 id="pacote-title">Livro + audiolivro</h2>
+          <p>O livro digital em PDF e o audiolivro completo (5h28m) juntos por R$ 19,90 — R$ 4,90 a menos que comprar separado (R$ 24,80). Informe seus dados para gerar o Pix. Os dois serão enviados ao e-mail informado depois da confirmação do pagamento.</p>
+        </div>
+        <a class="button button-primary button-wide checkout-top-cta" href="#bundle-name">Comprar o pacote · R$ 19,90</a>
+        <ul class="checkout-summary">
+          <li><span class="j-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8L19 8v12.5H6z"/><path d="M13.5 3.5V8H19"/><path d="M9 12h6M9 15.5h6"/></svg></span><strong>Livro digital em PDF</strong><span>Para ler no celular, no tablet ou no computador</span></li>
+          <li><span class="j-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0-3.5 10.8c.7.6 1.1 1.2 1.1 2.2h4.8c0-1 .4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/><path d="M10 19.5h4M10.8 21.5h2.4"/></svg></span><strong>Audiolivro completo · 5h28m</strong><span>Narrado por voz digital Gemini, para ouvir onde quiser</span></li>
+          <li><span class="j-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7.5 8 6 8-6"/></svg></span><strong>Enviados por e-mail</strong><span>Após a confirmação do pagamento via Pix</span></li>
+        </ul>
+        <div class="checkout-price"><span>Pacote · PDF + audiolivro</span><strong>R$ 19,90</strong></div>
+        <form id="purchase-form-bundle" novalidate>
+          <label class="field"><span>Seu nome</span><input id="bundle-name" name="nome" autocomplete="name" maxlength="100" required placeholder="Como podemos chamar você?"></label>
+          <label class="field"><span>Seu e-mail</span><input id="bundle-email" name="email" type="email" autocomplete="email" maxlength="150" required placeholder="voce@exemplo.com"></label>
+          <button class="button button-primary button-wide" id="pay-button-bundle" type="submit">Gerar Pix de R$ 19,90 <span aria-hidden="true">→</span></button>
+          <p class="secure-note">Seus dados são usados para processar a compra e entregar o pacote.</p>
+          <p class="form-message" id="form-message-bundle" role="alert" aria-live="polite"></p>
+        </form>
+        <section class="pix-panel" id="pix-panel-bundle" hidden aria-labelledby="pix-title-bundle">
+          <div class="pix-divider"></div>
+          <p class="eyebrow">Pagamento</p>
+          <h3 id="pix-title-bundle">Seu Pix está pronto</h3>
+          <p class="pix-instruction">Escaneie o QR Code no aplicativo do seu banco ou copie o código Pix.</p>
+          <img id="pix-qr-bundle" class="pix-qr" alt="QR Code para pagamento Pix">
+          <label class="field"><span>Código Pix copia e cola</span><textarea id="pix-code-bundle" readonly rows="4"></textarea></label>
+          <button class="button button-outline button-wide" id="copy-pix-bundle" type="button">Copiar código Pix</button>
+          <p class="payment-status" id="payment-status-bundle" role="status" aria-live="polite">Aguardando confirmação do pagamento…</p>
+          <p class="secure-note">Não feche esta página enquanto aguarda a confirmação. Não é necessário gerar outro Pix.</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="checkout-section" id="comprar-audiolivro" aria-labelledby="audiolivro-title">
+      <div class="checkout-card">
+        <div class="checkout-heading">
+          <p class="eyebrow">Só o áudio</p>
+          <h2 id="audiolivro-title">Audiolivro avulso</h2>
+          <p>O livro completo em áudio, narrado por voz digital Gemini, 5h28m. Informe seus dados para gerar o Pix. O link de download chega por e-mail depois da confirmação do pagamento.</p>
+        </div>
+        <a class="button button-primary button-wide checkout-top-cta" href="#audiolivro-name">Comprar o audiolivro · R$ 9,90</a>
+        <ul class="checkout-summary">
+          <li><span class="j-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0-3.5 10.8c.7.6 1.1 1.2 1.1 2.2h4.8c0-1 .4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/><path d="M10 19.5h4M10.8 21.5h2.4"/></svg></span><strong>Audiolivro completo · 5h28m</strong><span>Narrado por voz digital Gemini, para ouvir onde quiser</span></li>
+          <li><span class="j-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m4 7.5 8 6 8-6"/></svg></span><strong>Enviado por e-mail</strong><span>Após a confirmação do pagamento via Pix</span></li>
+          <li><span class="j-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 4.5 13.5H11l-1 8 8.5-11H12z"/></svg></span><strong>Escuta imediata</strong><span>Baixe e ouça assim que receber o e-mail</span></li>
+        </ul>
+        <div class="checkout-price"><span>Audiolivro · 5h28m</span><strong>R$ 9,90</strong></div>
+        <form id="purchase-form-audiolivro" novalidate>
+          <label class="field"><span>Seu nome</span><input id="audiolivro-name" name="nome" autocomplete="name" maxlength="100" required placeholder="Como podemos chamar você?"></label>
+          <label class="field"><span>Seu e-mail</span><input id="audiolivro-email" name="email" type="email" autocomplete="email" maxlength="150" required placeholder="voce@exemplo.com"></label>
+          <button class="button button-primary button-wide" id="pay-button-audiolivro" type="submit">Gerar Pix de R$ 9,90 <span aria-hidden="true">→</span></button>
+          <p class="secure-note">Seus dados são usados para processar a compra e entregar o audiolivro.</p>
+          <p class="form-message" id="form-message-audiolivro" role="alert" aria-live="polite"></p>
+        </form>
+        <section class="pix-panel" id="pix-panel-audiolivro" hidden aria-labelledby="pix-title-audiolivro">
+          <div class="pix-divider"></div>
+          <p class="eyebrow">Pagamento</p>
+          <h3 id="pix-title-audiolivro">Seu Pix está pronto</h3>
+          <p class="pix-instruction">Escaneie o QR Code no aplicativo do seu banco ou copie o código Pix.</p>
+          <img id="pix-qr-audiolivro" class="pix-qr" alt="QR Code para pagamento Pix">
+          <label class="field"><span>Código Pix copia e cola</span><textarea id="pix-code-audiolivro" readonly rows="4"></textarea></label>
+          <button class="button button-outline button-wide" id="copy-pix-audiolivro" type="button">Copiar código Pix</button>
+          <p class="payment-status" id="payment-status-audiolivro" role="status" aria-live="polite">Aguardando confirmação do pagamento…</p>
           <p class="secure-note">Não feche esta página enquanto aguarda a confirmação. Não é necessário gerar outro Pix.</p>
         </section>
       </div>

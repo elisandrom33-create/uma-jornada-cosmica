@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "A galáxia morta mais jovem já encontrada ainda guarda o combustível das estrelas",
+      "slug": "galaxia-morta-mais-jovem-gas-alma",
+      "path": "/descobertas/galaxia-morta-mais-jovem-gas-alma.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "O ALMA encontrou um grande reservatório de gás ao redor de RUBIES-UDS-QG-z7, uma galáxia que parou de formar estrelas quando o Universo tinha apenas 700 milhões de anos — e o gás pode um dia trazê-la de volta à vida.",
+      "published_at": "2026-12-10",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "ESO — European Southern Observatory — Gas found in youngest 'dead' galaxy deepens cosmic mystery",
+          "url": "https://www.eso.org/public/news/eso2615/"
+        }
+      ],
+      "image": "https://cdn.eso.org/images/screen/eso2615a.jpg",
+      "alt": "A galáxia RUBIES-UDS-QG-z7 e a região ao seu redor, com a nuvem de gás que a envolve",
+      "caption": "A galáxia RUBIES-UDS-QG-z7 e a região ao seu redor. Crédito: ALMA (ESO/NAOJ/NRAO)/F. Valentino et al./NASA/ESA/CSA/J. Dunlop, A. Muzzin et al.",
+      "kicker": "Uma galáxia apagada com a lenha intacta — e a voz do audiolivro.",
+      "image_source_url": "https://www.eso.org/public/news/eso2615/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "ALMA (ESO/NAOJ/NRAO)",
+      "image_license": "ALMA (ESO/NAOJ/NRAO)/F. Valentino et al./NASA/ESA/CSA/J. Dunlop, A. Muzzin et al.",
+      "exclusivo": true
+    },
+    {
       "title": "Rumo ao centro da galáxia: o Roman fotografa 300 milhões de estrelas",
       "slug": "centro-da-galaxia-roman",
       "path": "/descobertas/centro-da-galaxia-roman.html",

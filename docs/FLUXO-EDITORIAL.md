@@ -44,3 +44,8 @@ Essa rotina não publica reportagens completas nem altera o catálogo `data/arti
 ### Limite importante da tradução e da validação automática
 
 Os títulos e resumos em português do coletor são produzidos por um glossário EN->PT. Trata-se de tradução parcial, não de revisão linguística ou editorial. Os campos `title_en` e `summary_en` preservam os textos originais. O workflow confere sintaxe, estrutura do JSON, campos obrigatórios, URLs HTTPS e datas; ele **não** confirma a fidelidade da tradução, a precisão científica da notícia nem realiza revisão por IA ou por uma pessoa. Essa etapa ainda precisa ser implementada antes de chamar o fluxo de redação automática completa.
+
+
+### Tradução e seleção de notícias
+
+O coletor usa o modelo aberto Argos Translate EN->PT-BR, executado localmente no runner do GitHub Actions. O modelo é armazenado em cache para evitar novo download quando o cache está disponível. Isso faz tradução automática, não revisão editorial humana nem validação científica. O coletor descarta itens de entretenimento e resumos que pareçam menus ou texto de navegação; quando o RSS não fornece um resumo útil, tenta extrair a descrição da página original. Imagens RSS são verificadas e, se falharem, o coletor tenta a imagem Open Graph da matéria.

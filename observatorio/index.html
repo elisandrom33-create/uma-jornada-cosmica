@@ -26,7 +26,7 @@
 <main id="conteudo"><section class="obs-hero"><div class="wrap"><span class="obs-kicker">Uma Jornada Cósmica apresenta</span><h1>Observatório Cósmico</h1><p>Não olhe apenas para o universo. Explore-o. Aproxime, percorra e descubra estruturas que desaparecem numa imagem comum — com imagens e dados publicados pelas próprias missões espaciais.</p></div></section>
 <section class="obs-shell" aria-label="Explorador de imagens astronômicas">
 <div class="mission-tabs" role="tablist" aria-label="Escolha uma missão"><button class="mission-tab active" data-tab="roman" role="tab" aria-selected="true">Roman · Deep Zoom</button><button class="mission-tab" data-tab="hubble" role="tab" aria-selected="false">Hubble</button><button class="mission-tab" data-tab="webb" role="tab" aria-selected="false">James Webb</button><button class="mission-tab" data-tab="missions" role="tab" aria-selected="false">Outras missões</button></div>
-<div class="explorer-layout" id="roman-panel"><div class="viewer-panel"><div class="viewer-head"><div class="viewer-heading"><strong id="current-title">Complexo da Nebulosa de Carina</strong><span id="current-subtitle">Nancy Grace Roman · mosaico de bilhões de pixels</span></div><div class="viewer-actions"><button type="button" id="zoom-in">＋ Zoom</button><button type="button" id="zoom-out">－ Zoom</button><button type="button" id="home-view">Visão geral</button><button type="button" id="full-screen">Tela cheia</button></div></div><div id="viewer" aria-label="Visualizador interativo de imagem astronômica em alta resolução"><div style="padding:24px;color:#aab5ca;font-size:13px">Preparando a imagem original em alta resolução…</div></div><div class="viewer-foot"><span id="viewer-status">Carregando mosaico oficial do STScI…</span><a id="official-viewer" href="https://www.versa.stsci.edu/" target="_blank" rel="noopener">Abrir visualizador oficial ↗</a></div></div>
+<div class="explorer-layout" id="roman-panel"><div class="viewer-panel"><div class="viewer-head"><div class="viewer-heading"><strong id="current-title">Complexo da Nebulosa de Carina</strong><span id="current-subtitle">Nancy Grace Roman · mosaico de bilhões de pixels</span></div><div class="viewer-actions"><button type="button" id="full-screen">Tela cheia</button></div></div><div id="viewer" aria-label="Visualizador interativo de imagem astronômica em alta resolução"><div style="padding:24px;color:#aab5ca;font-size:13px">Preparando a imagem original em alta resolução…</div></div><div class="viewer-foot"><span id="viewer-status">Carregando mosaico oficial do STScI…</span><a id="official-viewer" href="https://www.versa.stsci.edu/" target="_blank" rel="noopener">Abrir visualizador oficial ↗</a></div></div>
 <aside class="image-list" aria-label="Imagens do telescópio Roman"><h2>Imagens do Roman</h2>
 <button class="image-choice active" data-image="carina"><strong>Nebulosa de Carina</strong><small>Mosaico de bilhões de pixels · berçário estelar</small></button>
 <button class="image-choice" data-image="abell"><strong>Aglomerado Abell 3128</strong><small>Centenas de milhares de galáxias ao fundo</small></button>
@@ -51,36 +51,61 @@
 </section></main>
 <script>
 (function(){
-var header=document.getElementById('siteHeader');function shadow(){if(header)header.classList.toggle('scrolled',window.scrollY>8)}window.addEventListener('scroll',shadow,{passive:true});shadow();
-document.querySelectorAll('.navlinks a').forEach(function(a){a.addEventListener('click',function(){var t=document.getElementById('nav-toggle');if(t)t.checked=false;});});
-var images={
-carina:{title:'Complexo da Nebulosa de Carina',sub:'Nancy Grace Roman · mosaico de bilhões de pixels',dzi:'https://stsci-opo.org/STScI-01M8T3MQVVB82KNJ2RBHKEM0ND/manifest.dzi',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8T3MQVVB82KNJ2RBHKEM0ND%2Fmanifest.dzi&theme=nasa'},
-lmc:{title:'Grande Nuvem de Magalhães',sub:'Nancy Grace Roman · mosaico com 10 a 15 milhões de estrelas',dzi:'https://stsci-opo.org/STScI-01M84PD57MCHYM3B4JF4878WPS/manifest.dzi',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M84PD57MCHYM3B4JF4878WPS%2Fmanifest.dzi&theme=nasa'},
-fornax:{title:'Galáxia Fornax A',sub:'Nancy Grace Roman · panorama de uma galáxia em transformação',dzi:'https://stsci-opo.org/STScI-01M89HW1PJ88FH3T7X9EATNR95/manifest.dzi',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M89HW1PJ88FH3T7X9EATNR95%2Fmanifest.dzi&theme=nasa'},
-abell:{title:'Aglomerado de galáxias Abell 3128',sub:'Nancy Grace Roman · centenas de milhares de galáxias ao fundo',dzi:'https://stsci-opo.org/STScI-01M8G3A09A2C9YBP30DJNDAQNK/manifest.dzi',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8G3A09A2C9YBP30DJNDAQNK%2Fmanifest.dzi&theme=nasa'},
-milkyway:{title:'Centro da Via Láctea',sub:'Nancy Grace Roman · mosaico de 300 milhões de estrelas',dzi:'https://stsci-opo.org/STScI-01M8S7KHFSSGZG3Y26GBBRKDS8/manifest.dzi',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8S7KHFSSGZG3Y26GBBRKDS8%2Fmanifest.dzi&theme=nasa'},
-orion:{title:'Nebulosa de Órion',sub:'Nancy Grace Roman · mosaico de oito campos de visão',dzi:'https://stsci-opo.org/STScI-01M8PTVR3M16AVNEX6S6D1HV45/manifest.dzi',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8PTVR3M16AVNEX6S6D1HV45%2Fmanifest.dzi&theme=nasa'}
-};
-var viewer=null,active='carina',status=document.getElementById('viewer-status');
-function setStatus(t){if(status)status.textContent=t;}
-function loadImage(key){
- var item=images[key];if(!item)return;active=key;
- document.getElementById('current-title').textContent=item.title;
- document.getElementById('current-subtitle').textContent=item.sub;
- document.getElementById('official-viewer').href=item.official;
- document.querySelectorAll('.image-choice').forEach(function(b){b.classList.toggle('active',b.dataset.image===key);});
- var host=document.getElementById('viewer');
- host.innerHTML='<iframe title="Imagem astronômica em alta resolução — '+item.title.replace(/"/g,'&quot;')+'" src="'+item.official+'" style="display:block;width:100%;height:100%;min-height:360px;border:0;background:#02040a" loading="eager" allow="fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
- viewer=host.querySelector('iframe');
- setStatus('Visualizador oficial do STScI carregado. Use os controles dentro da imagem para aproximar.');
-}
-document.querySelectorAll('.image-choice').forEach(function(b){b.classList.toggle('active',b.dataset.image===key);});
-if(!window.OpenSeadragon){setStatus('Visualizador indisponível. Abra a versão oficial do STScI.');return;}setStatus('Carregando mosaico original do STScI…');if(viewer){viewer.open(item.dzi);return;}
-viewer=OpenSeadragon({id:'viewer',prefixUrl:'https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/',tileSources:item.dzi,showNavigator:true,navigatorPosition:'BOTTOM_RIGHT',showFullPageControl:false,showZoomControl:false,showHomeControl:false,animationTime:.8,blendTime:.15,minZoomImageRatio:.8,maxZoomPixelRatio:2.5,visibilityRatio:1,constrainDuringPan:true,gestureSettingsTouch:{pinchToZoom:true,flickEnabled:true,clickToZoom:false},crossOriginPolicy:'Anonymous'});
-viewer.addHandler('open',function(){setStatus('Imagem original aberta · use os gestos, o mouse ou os controles de zoom.');});viewer.addHandler('open-failed',function(){setStatus('O mosaico não abriu neste navegador. Use “Abrir visualizador oficial” para acessar a imagem no STScI.');});viewer.addHandler('tile-load-failed',function(){setStatus('Alguns fragmentos não carregaram. Verifique a conexão ou abra o visualizador oficial.');});
-}
-document.querySelectorAll('.image-choice').forEach(function(b){b.addEventListener('click',function(){loadImage(b.dataset.image);});});
-document.getElementById('zoom-in').addEventListener('click',function(){if(viewer)viewer.viewport.zoomBy(1.7);});document.getElementById('zoom-out').addEventListener('click',function(){if(viewer)viewer.viewport.zoomBy(.6);});document.getElementById('home-view').addEventListener('click',function(){if(viewer)viewer.viewport.goHome();});document.getElementById('full-screen').addEventListener('click',function(){if(viewer)viewer.setFullScreen(!viewer.isFullPage());});
-document.querySelectorAll('.mission-tab').forEach(function(tab){tab.addEventListener('click',function(){document.querySelectorAll('.mission-tab').forEach(function(t){t.classList.toggle('active',t===tab);t.setAttribute('aria-selected',t===tab?'true':'false');});var key=tab.dataset.tab;document.getElementById('roman-panel').style.display=key==='roman'?'grid':'none';['hubble','webb','missions'].forEach(function(k){document.getElementById(k+'-panel').classList.toggle('active',key===k);});if(key==='roman'&&!viewer)loadImage(active);});});loadImage('carina');
+  var header=document.getElementById('siteHeader');
+  function shadow(){if(header)header.classList.toggle('scrolled',window.scrollY>8);}
+  window.addEventListener('scroll',shadow,{passive:true});shadow();
+  document.querySelectorAll('.navlinks a').forEach(function(a){
+    a.addEventListener('click',function(){var t=document.getElementById('nav-toggle');if(t)t.checked=false;});
+  });
+  var images={
+    carina:{title:'Complexo da Nebulosa de Carina',sub:'Nancy Grace Roman · mosaico de bilhões de pixels',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8T3MQVVB82KNJ2RBHKEM0ND%2Fmanifest.dzi&theme=nasa'},
+    lmc:{title:'Grande Nuvem de Magalhães',sub:'Nancy Grace Roman · mosaico com 10 a 15 milhões de estrelas',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M84PD57MCHYM3B4JF4878WPS%2Fmanifest.dzi&theme=nasa'},
+    fornax:{title:'Galáxia Fornax A',sub:'Nancy Grace Roman · panorama de uma galáxia em transformação',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M89HW1PJ88FH3T7X9EATNR95%2Fmanifest.dzi&theme=nasa'},
+    abell:{title:'Aglomerado de galáxias Abell 3128',sub:'Nancy Grace Roman · centenas de milhares de galáxias ao fundo',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8G3A09A2C9YBP30DJNDAQNK%2Fmanifest.dzi&theme=nasa'},
+    milkyway:{title:'Centro da Via Láctea',sub:'Nancy Grace Roman · mosaico de 300 milhões de estrelas',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8S7KHFSSGZG3Y26GBBRKDS8%2Fmanifest.dzi&theme=nasa'},
+    orion:{title:'Nebulosa de Órion',sub:'Nancy Grace Roman · mosaico de oito campos de visão',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8PTVR3M16AVNEX6S6D1HV45%2Fmanifest.dzi&theme=nasa'}
+  };
+  var status=document.getElementById('viewer-status');
+  var active='carina';
+  function setStatus(t){if(status)status.textContent=t;}
+  function loadImage(key){
+    var item=images[key];if(!item)return;
+    active=key;
+    document.getElementById('current-title').textContent=item.title;
+    document.getElementById('current-subtitle').textContent=item.sub;
+    document.getElementById('official-viewer').href=item.official;
+    document.querySelectorAll('.image-choice').forEach(function(b){b.classList.toggle('active',b.dataset.image===key);});
+    var host=document.getElementById('viewer');
+    host.innerHTML='';
+    var frame=document.createElement('iframe');
+    frame.title='Imagem astronômica em alta resolução — '+item.title;
+    frame.src=item.official;
+    frame.style.cssText='display:block;width:100%;height:100%;min-height:360px;border:0;background:#02040a';
+    frame.setAttribute('allow','fullscreen');
+    frame.setAttribute('allowfullscreen','');
+    frame.setAttribute('loading','eager');
+    frame.addEventListener('load',function(){setStatus('Visualizador oficial aberto. A imagem pode levar alguns instantes para carregar.');});
+    frame.addEventListener('error',function(){setStatus('Não foi possível carregar aqui. Use “Abrir visualizador oficial” para abrir a imagem diretamente.');});
+    host.appendChild(frame);
+    setStatus('Conectando ao visualizador oficial do STScI…');
+  }
+  document.querySelectorAll('.image-choice').forEach(function(b){
+    b.addEventListener('click',function(){loadImage(b.dataset.image);});
+  });
+  var full=document.getElementById('full-screen');
+  if(full)full.addEventListener('click',function(){
+    var frame=document.querySelector('#viewer iframe');
+    if(frame&&frame.requestFullscreen)frame.requestFullscreen().catch(function(){});
+  });
+  document.querySelectorAll('.mission-tab').forEach(function(tab){
+    tab.addEventListener('click',function(){
+      document.querySelectorAll('.mission-tab').forEach(function(t){t.classList.toggle('active',t===tab);t.setAttribute('aria-selected',t===tab?'true':'false');});
+      var key=tab.dataset.tab;
+      document.getElementById('roman-panel').style.display=key==='roman'?'grid':'none';
+      ['hubble','webb','missions'].forEach(function(k){document.getElementById(k+'-panel').classList.toggle('active',key===k);});
+      if(key==='roman'&&!document.querySelector('#viewer iframe'))loadImage(active);
+    });
+  });
+  loadImage('carina');
 })();
 </script></body></html>

@@ -40,3 +40,7 @@ O catálogo fornece título, resumo, categoria e caminho da matéria para compor
 O workflow `.github/workflows/atualizar-em-pauta.yml` executa a coleta RSS diariamente às 08:10 (horário de Brasília). Ele atualiza somente `data/em-pauta.json`, que alimenta a seção Em Pauta do portal. Se não houver pauta nova, mantém o arquivo anterior. Se todos os feeds falharem, a execução termina com erro e não substitui o conteúdo existente.
 
 Essa rotina não publica reportagens completas nem altera o catálogo `data/articles.json`. Matérias autorais continuam exigindo apuração, fontes, revisão editorial, validação e publicação separada.
+
+### Limite importante da tradução e da validação automática
+
+Os títulos e resumos em português do coletor são produzidos por um glossário EN->PT. Trata-se de tradução parcial, não de revisão linguística ou editorial. Os campos `title_en` e `summary_en` preservam os textos originais. O workflow confere sintaxe, estrutura do JSON, campos obrigatórios, URLs HTTPS e datas; ele **não** confirma a fidelidade da tradução, a precisão científica da notícia nem realiza revisão por IA ou por uma pessoa. Essa etapa ainda precisa ser implementada antes de chamar o fluxo de redação automática completa.

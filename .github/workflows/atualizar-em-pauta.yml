@@ -37,6 +37,31 @@ jobs:
       - name: Coletar pauta diária
         if: github.event_name != 'pull_request'
         run: python bin/fetch_em_pauta.py
+      - name: Validar estrutura do JSON publicado
+        if: github.event_name != 'pull_request'
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime
+          from pathlib import Path
+
+          path = Path("data/em-pauta.json")
+          data = json.loads(path.read_text(encoding="utf-8"))
+          items = data.get("items")
+          if not isinstance(items, list) or not items:
+              raise SystemExit("ERRO: data/em-pauta.json não contém itens.")
+          if len(items) > 5:
+              raise SystemExit("ERRO: a pauta excede o limite de 5 itens.")
+          required = ("title", "title_en", "summary", "summary_en", "source", "source_url", "published_at")
+          for index, item in enumerate(items, 1):
+              missing = [key for key in required if not str(item.get(key, "")).strip()]
+              if missing:
+                  raise SystemExit(f"ERRO: item {index} sem campos: {', '.join(missing)}")
+              if not item["source_url"].startswith("https://"):
+                  raise SystemExit(f"ERRO: URL insegura no item {index}.")
+              datetime.fromisoformat(item["published_at"].replace("Z", "+00:00"))
+          print(f"JSON válido: {len(items)} notícia(s), campos obrigatórios e datas conferidos.")
+          PY
       - name: Salvar atualização no GitHub
         if: github.event_name != 'pull_request'
         run: |

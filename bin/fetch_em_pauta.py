@@ -144,8 +144,8 @@ def article_metadata(page_url):
 
     def meta_value(key):
         patterns = [
-            rf'<meta[^>]+(?:name|property)=["\\']{re.escape(key)}["\\'][^>]+content=["\\']([^"\\']+)',
-            rf'<meta[^>]+content=["\\']([^"\\']+)["\\'][^>]+(?:name|property)=["\\']{re.escape(key)}["\\']',
+            rf"""<meta[^>]+(?:name|property)=["']{re.escape(key)}["'][^>]+content=["']([^"']+)""",
+            rf"""<meta[^>]+content=["']([^"']+)["'][^>]+(?:name|property)=["']{re.escape(key)}["']""",
         ]
         for pattern in patterns:
             match = re.search(pattern, page_html, re.I)
@@ -162,14 +162,14 @@ def article_metadata(page_url):
 
     if not description or not is_usable_summary(clean_text(description)):
         article_match = re.search(
-            r"<(?:article|main)\\b[^>]*>(.*?)</(?:article|main)>",
+            r"<(?:article|main)\b[^>]*>(.*?)</(?:article|main)>",
             page_html, re.I | re.S,
         )
         region = article_match.group(1) if article_match else page_html
-        paragraphs = re.findall(r"<p\\b[^>]*>(.*?)</p>", region, re.I | re.S)
+        paragraphs = re.findall(r"<p\b[^>]*>(.*?)</p>", region, re.I | re.S)
         for paragraph in paragraphs:
             candidate = clean_text(paragraph)
-            candidate = re.sub(r"^Explanation:\\s*", "", candidate, flags=re.I)
+            candidate = re.sub(r"^Explanation:\s*", "", candidate, flags=re.I)
             if is_usable_summary(candidate):
                 description = candidate
                 break

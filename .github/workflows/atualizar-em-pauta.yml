@@ -25,6 +25,9 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+    env:
+      # Os textos são curtos; evita instalar Stanza/PyTorch apenas para segmentação.
+      ARGOS_CHUNK_TYPE: NONE
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
@@ -44,7 +47,7 @@ jobs:
           # Instala somente dependências necessárias à inferência; evita puxar
           # PyTorch/CUDA e componentes de treinamento usados por dependências opcionais.
           python -m pip install --disable-pip-version-check --no-deps argostranslate==1.11.0
-          python -m pip install --disable-pip-version-check "ctranslate2>=4,<5" "sentencepiece>=0.2,<0.3" "sacremoses>=0.0.53,<0.2" packaging requests regex
+          python -m pip install --disable-pip-version-check "ctranslate2>=4,<5" "sentencepiece>=0.2,<0.3" "sacremoses>=0.0.53,<0.2" minisbd packaging requests regex
           python - <<'PY'
           import argostranslate.package
           import argostranslate.translate

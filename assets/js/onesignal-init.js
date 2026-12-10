@@ -21,7 +21,7 @@
  * SDK, não registra service worker, não pede permissão e não escreve
  * erro no console. É seguro deixar o arquivo no site vazio.
  */
-var ONESIGNAL_APP_ID = ""; // <-- colar o App ID do OneSignal aqui
+var ONESIGNAL_APP_ID = "c987277b-bf32-4654-a7f1-ce47fe3c266d"; // App ID público do OneSignal
 
 (function () {
   "use strict";

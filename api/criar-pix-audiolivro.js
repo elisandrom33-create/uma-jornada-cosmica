@@ -44,7 +44,7 @@ export default async function handler(req, res) {
         description: 'Uma Jornada Cósmica - audiolivro',
         payment_method_id: 'pix',
         external_reference: orderId,
-        notification_url: 'https://www.umajornadacosmica.com.br/api/webhook-audiolivro?source_news=webhooks',
+        notification_url: 'https://www.umajornadacosmica.com.br/api/webhook-pagamento?produto=audiolivro&source_news=webhooks',
         payer: { email, first_name: nome.slice(0, 80) },
         metadata: { produto: 'audiolivro', nome, email, versao: '1' }
       })

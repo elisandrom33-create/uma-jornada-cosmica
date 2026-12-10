@@ -44,7 +44,7 @@ export default async function handler(req, res) {
         description: 'Uma Jornada Cósmica - livro digital PDF + audiolivro',
         payment_method_id: 'pix',
         external_reference: orderId,
-        notification_url: 'https://www.umajornadacosmica.com.br/api/webhook-bundle?source_news=webhooks',
+        notification_url: 'https://www.umajornadacosmica.com.br/api/webhook-pagamento?produto=bundle&source_news=webhooks',
         payer: { email, first_name: nome.slice(0, 80) },
         metadata: { produto: 'bundle_livro_audiolivro', nome, email, versao: '1' }
       })

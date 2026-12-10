@@ -1,6 +1,11 @@
 name: Atualizar Em Pauta
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "bin/fetch_em_pauta.py"
+      - ".github/workflows/atualizar-em-pauta.yml"
   schedule:
     - cron: "10 11 * * *" # 08:10 no horário de Brasília
   workflow_dispatch:
@@ -20,6 +25,9 @@ concurrency:
 jobs:
   atualizar:
     runs-on: ubuntu-latest
+    env:
+      # Os textos são curtos; evita instalar Stanza/PyTorch apenas para segmentação.
+      ARGOS_CHUNK_TYPE: NONE
     steps:
       - name: Baixar repositório
         uses: actions/checkout@v4
@@ -29,6 +37,41 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Restaurar modelo de tradução local
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/argos-translate/packages
+          key: argos-en-pb-v1
+      - name: Instalar tradutor offline
+        run: |
+          # Instala PyTorch CPU antes do Argos para evitar os enormes pacotes CUDA.
+          python -m pip install --disable-pip-version-check torch --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check argostranslate==1.11.0
+          python - <<'PY'
+          import argostranslate.package
+          import argostranslate.translate
+
+          installed = argostranslate.translate.get_installed_languages()
+          has_pair = any(
+              language.code == "en"
+              and any(target.code == "pb" for target in language.get_translation_languages())
+              for language in installed
+          )
+          if not has_pair:
+              argostranslate.package.update_package_index()
+              package = next(
+                  item for item in argostranslate.package.get_available_packages()
+                  if item.from_code == "en" and item.to_code == "pb"
+              )
+              argostranslate.package.install_from_path(package.download())
+          sample = argostranslate.translate.translate(
+              "Scientists discover a new planet around a distant star.",
+              "en", "pb"
+          )
+          print("Teste de tradução EN->PT-BR:", sample)
+          if not sample or sample.strip().lower() == "scientists discover a new planet around a distant star.":
+              raise SystemExit("Modelo EN->PT-BR não traduziu a frase de teste.")
+          PY
       - name: Validar sintaxe
         run: python -m py_compile bin/fetch_em_pauta.py
       - name: Simular coleta no pull request

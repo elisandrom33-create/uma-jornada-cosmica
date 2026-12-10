@@ -41,7 +41,7 @@ jobs:
           key: argos-en-pb-v1
       - name: Instalar tradutor offline
         run: |
-          python -m pip install --disable-pip-version-check argostranslate==1.11.1
+          python -m pip install --disable-pip-version-check argostranslate==1.11.0
           python - <<'PY'
           import argostranslate.package
           import argostranslate.translate

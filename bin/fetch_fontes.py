@@ -264,6 +264,66 @@ def first_sentences(text, max_chars=280, n=2):
     return out
 
 
+def load_top3_pilares():
+    """Lê data/desempenho-pilares.json (gerado por bin/pauta_desempenho.py)
+    e devolve a lista top3_pilares. Vazio ou ausente -> [] (nada muda)."""
+    path = BASE / "data" / "desempenho-pilares.json"
+    try:
+        top3 = json.loads(path.read_text(encoding="utf-8")).get("top3_pilares") or []
+        return [int(p) for p in top3]
+    except Exception:
+        return []
+
+
+# Palpite de pilar por expressões regulares no título/descrição — SÓ para
+# ordenar candidatos (FASE 2). Nunca vira o "pilar" da matéria: quem
+# escreve a matéria atribui o pilar e bin/publish_article.py valida.
+# Regex com fronteira de palavra onde o termo curto causaria falso
+# positivo por substring ("star" em "start-ups", "gene" em "general",
+# "cell" em "excellent", "tempo" em "contemporary").
+PALPITE_PILAR = [
+    (8, [r"galáx\w*|galax\w*", r"exoplanet\w*", r"estrela\w*", r"\bstars?\b",
+         r"nebul\w*", r"telesc\w*", r"\bnasa\b", r"\besa\b", r"astronaut\w*",
+         r"missão espacial", r"universo", r"universe", r"astrobiolog\w*",
+         r"buraco negro", r"black holes?\b", r"via láctea", r"milky way",
+         r"\bcosmos\b", r"cósmic\w*", r"cosmic",
+         r"meteor\w*|chuva de meteoros|fireball\w*"]),
+    (6, [r"\bdna\b", r"evoluç\w*|evolution\w*",
+         r"\bgenes?\b|genétic\w*|genetic\w*|genom\w*",
+         r"micróbio\w*|microbe\w*", r"bactéria\w*|bacteria\w*",
+         r"origem da vida", r"origin of life", r"\blife\b|\bvida\b",
+         r"proteín\w*|protein\w*", r"célula\w*|\bcells?\b"]),
+    (3, [r"arqueolog\w*|archaeolog\w*", r"suméria|sumer\w*", r"egito|egypt\w*",
+         r"civilização antiga", r"\bancient\b", r"ruínas|\bruins\b",
+         r"fóssil\w*|fossil\w*", r"escavação|excavation"]),
+    (7, [r"oceano\w*|ocean\w*", r"clima|climate", r"natureza|\bnature\b",
+         r"\bmar\b", r"floresta\w*|forest\w*", r"planeta terra", r"coral\w*",
+         r"\bgelo\b|\bice\b", r"aquecimento global"]),
+    (1, [r"consciência|consciousness", r"\bmente\b|\bmind\b",
+         r"cérebro\w*|\bbrain\b", r"percepção|perception",
+         r"sonho\w*|\bdreams?\b", r"memória\w*|\bmemory\b"]),
+    (2, [r"física|\bphysics\b", r"quântic\w*|quantum",
+         r"matemátic\w*|mathematic\w*", r"relatividade|relativity",
+         r"espaço-tempo|spacetime", r"\btempo\b", r"partícul\w*|particle\w*",
+         r"número\w*|\bnumbers?\b"]),
+    (4, [r"mitolog\w*|mytholog\w*", r"\bmitos?\b|\bmyths?\b",
+         r"crença\w*|\bbeliefs?\b", r"filosofia|\bphilosophy\b",
+         r"religião|\breligion\b", r"\bdeus\w*|\bgods?\b"]),
+    (5, [r"tecnolog\w*|technolog\w*",
+         r"inteligência artificial|artificial intelligence",
+         r"robô\w*|robot\w*", r"computador\w*|computer\w*", r"\binternet\b",
+         r"\bsoftware\b", r"algoritmo\w*|algorithm\w*", r"\bchips?\b"]),
+]
+
+
+def palpite_pilar(title, description):
+    texto = f"{title} {description}".lower()
+    for pilar, padroes in PALPITE_PILAR:
+        if any(re.search(p, texto) for p in padroes):
+            return pilar
+    return None
+
+
 def main():
     dry = "--dry-run" in sys.argv
     now = datetime.now(timezone.utc)
@@ -293,7 +353,22 @@ def main():
         return s
 
     weight = {name: i for i, (name, _) in enumerate(FEEDS)}
-    fresh.sort(key=lambda i: (score(i), -weight.get(i["source"], 99)), reverse=True)
+    # Regra de pauta por desempenho (FASE 2): entre candidatos
+    # igualmente frescos (mesma janela de 6h), os pilares do top 3 do
+    # ranking (data/desempenho-pilares.json) ganham prioridade; empate
+    # -> frescor. Top 3 vazio ou arquivo ausente: nada muda.
+    top3 = load_top3_pilares()
+    if top3:
+        print(f"  pauta por desempenho: top3 pilares {top3}", file=sys.stderr)
+
+    def bucket6h(it):
+        return int(it["published_at"].timestamp()) // (6 * 3600)
+
+    def chave_ordem(it):
+        em_top3 = 1 if (palpite_pilar(it["title"], it["description"]) in top3) else 0
+        return (bucket6h(it), em_top3, score(it), -weight.get(it["source"], 99))
+
+    fresh.sort(key=chave_ordem, reverse=True)
     chosen = fresh[:MAX_ITEMS]
     out_items = []
     for it in chosen:

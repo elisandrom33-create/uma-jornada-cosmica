@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Chuva de meteoros Geminidas atinge o pico neste fim de semana",
+      "slug": "chuva-de-meteoros-geminidas-2026",
+      "path": "/descobertas/chuva-de-meteoros-geminidas-2026.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "A chuva de meteoros Geminidas, uma das mais confiáveis do ano no Hemisfério Norte, atinge o pico na noite de domingo, 13 de dezembro, com até 120 estrelas cadentes por hora em condições ideais — e a sua origem é um asteroide incomum, não um cometa.",
+      "published_at": "2026-12-09",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine — The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
+          "url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/"
+        }
+      ],
+      "image": "https://th-thumbnailer.cdn-si-edu.com/twaWQH5SeDyP7o3Zr9xvjNx8PPQ=/1026x684/filters:focal(888x558:889x559)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c1/66/c166ac7e-0169-4dd1-b127-96bcc3b4c060/parkcitymeteor.webp",
+      "alt": "Um meteoro risca o céu noturno",
+      "caption": "Um meteoro risca o céu noturno. Crédito: NASA / Bill Dunford.",
+      "kicker": "Até 120 meteoros por hora — e a voz do audiolivro.",
+      "image_source_url": "https://www.smithsonianmag.com/smart-news/the-geminid-meteor-shower-peaks-this-weekend-heres-how-to-watch-the-dazzling-display-of-shooting-stars-180990008/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "NASA / Bill Dunford",
+      "image_license": "NASA / Bill Dunford, via Smithsonian Magazine"
+    },
+    {
       "title": "Como um micróbio do solo se defende em um ambiente cheio de toxinas",
       "slug": "microbio-do-solo-defesa-contra-toxinas",
       "path": "/descobertas/microbio-do-solo-defesa-contra-toxinas.html",

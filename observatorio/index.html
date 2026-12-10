@@ -61,8 +61,20 @@ abell:{title:'Aglomerado de galáxias Abell 3128',sub:'Nancy Grace Roman · cent
 milkyway:{title:'Centro da Via Láctea',sub:'Nancy Grace Roman · mosaico de 300 milhões de estrelas',dzi:'https://stsci-opo.org/STScI-01M8S7KHFSSGZG3Y26GBBRKDS8/manifest.dzi',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8S7KHFSSGZG3Y26GBBRKDS8%2Fmanifest.dzi&theme=nasa'},
 orion:{title:'Nebulosa de Órion',sub:'Nancy Grace Roman · mosaico de oito campos de visão',dzi:'https://stsci-opo.org/STScI-01M8PTVR3M16AVNEX6S6D1HV45/manifest.dzi',official:'https://www.versa.stsci.edu/deepzoomimage?sourceUrl=https%3A%2F%2Fstsci-opo.org%2FSTScI-01M8PTVR3M16AVNEX6S6D1HV45%2Fmanifest.dzi&theme=nasa'}
 };
-var viewer=null,active='carina',status=document.getElementById('viewer-status');function setStatus(t){if(status)status.textContent=t;}
-function loadImage(key){var item=images[key];if(!item)return;active=key;document.getElementById('current-title').textContent=item.title;document.getElementById('current-subtitle').textContent=item.sub;document.getElementById('official-viewer').href=item.official;document.querySelectorAll('.image-choice').forEach(function(b){b.classList.toggle('active',b.dataset.image===key);});
+var viewer=null,active='carina',status=document.getElementById('viewer-status');
+function setStatus(t){if(status)status.textContent=t;}
+function loadImage(key){
+ var item=images[key];if(!item)return;active=key;
+ document.getElementById('current-title').textContent=item.title;
+ document.getElementById('current-subtitle').textContent=item.sub;
+ document.getElementById('official-viewer').href=item.official;
+ document.querySelectorAll('.image-choice').forEach(function(b){b.classList.toggle('active',b.dataset.image===key);});
+ var host=document.getElementById('viewer');
+ host.innerHTML='<iframe title="Imagem astronômica em alta resolução — '+item.title.replace(/"/g,'&quot;')+'" src="'+item.official+'" style="display:block;width:100%;height:100%;min-height:360px;border:0;background:#02040a" loading="eager" allow="fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>';
+ viewer=host.querySelector('iframe');
+ setStatus('Visualizador oficial do STScI carregado. Use os controles dentro da imagem para aproximar.');
+}
+document.querySelectorAll('.image-choice').forEach(function(b){b.classList.toggle('active',b.dataset.image===key);});
 if(!window.OpenSeadragon){setStatus('Visualizador indisponível. Abra a versão oficial do STScI.');return;}setStatus('Carregando mosaico original do STScI…');if(viewer){viewer.open(item.dzi);return;}
 viewer=OpenSeadragon({id:'viewer',prefixUrl:'https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/',tileSources:item.dzi,showNavigator:true,navigatorPosition:'BOTTOM_RIGHT',showFullPageControl:false,showZoomControl:false,showHomeControl:false,animationTime:.8,blendTime:.15,minZoomImageRatio:.8,maxZoomPixelRatio:2.5,visibilityRatio:1,constrainDuringPan:true,gestureSettingsTouch:{pinchToZoom:true,flickEnabled:true,clickToZoom:false},crossOriginPolicy:'Anonymous'});
 viewer.addHandler('open',function(){setStatus('Imagem original aberta · use os gestos, o mouse ou os controles de zoom.');});viewer.addHandler('open-failed',function(){setStatus('O mosaico não abriu neste navegador. Use “Abrir visualizador oficial” para acessar a imagem no STScI.');});viewer.addHandler('tile-load-failed',function(){setStatus('Alguns fragmentos não carregaram. Verifique a conexão ou abra o visualizador oficial.');});

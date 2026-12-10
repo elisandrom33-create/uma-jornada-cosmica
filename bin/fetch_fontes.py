@@ -42,9 +42,17 @@ SITE_DATA = BASE / "site" / "data"
 
 # SOMENTE feeds aprovados em PIPELINE.md §1 (verificação ao vivo 09/12/2026).
 FEEDS = [
-    ("Harvard Gazette", "https://news.harvard.edu/gazette/feed/"),
+    ("ESO Top News", "http://feeds.feedburner.com/EsoTopNews"),
+    ("NOIRLab", "https://noirlab.edu/public/news/feed/"),
+    ("Nature", "https://www.nature.com/nature.rss"),
+    ("Science", "https://www.science.org/rss/news_current.xml"),
     ("MIT News", "https://news.mit.edu/rss/feed"),
+    ("Scientific American", "https://www.scientificamerican.com/platform/syndication/rss/"),
+    ("Smithsonian Magazine", "https://www.smithsonianmag.com/rss/latest_articles/"),
+    ("Harvard Gazette", "https://news.harvard.edu/gazette/feed/"),
     ("Cambridge", "https://www.cam.ac.uk/news/feed"),
+    ("NOAA", "https://www.noaa.gov/rss.xml"),
+    ("Jornal da Unicamp", "https://www.jornal.unicamp.br/feed/"),
 ]
 
 WINDOW_HOURS = 48
@@ -115,6 +123,22 @@ def _atom_text(entry, tag):
     return clean_text(el.text) if el is not None and el.text else ""
 
 
+def parse_date(raw):
+    """ISO-8601 tolerante: Science devolve dc:date com quebras de linha
+    (\"2026-12-09\\nT01:25:00\\nZ\"); sem limpar, fromisoformat rejeita e
+    o item é descartado. Remove todo o espaço em branco interno."""
+    s = "".join((raw or "").split())
+    if not s:
+        return None
+    try:
+        dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
+    except Exception:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
 def parse_feed(name, url):
     try:
         body, _, _ = fetch_url(url)
@@ -139,18 +163,36 @@ def parse_feed(name, url):
                     break
             guid = _atom_text(en, "id") or link
             pub_raw = _atom_text(en, "published") or _atom_text(en, "updated")
-            try:
-                pub = datetime.fromisoformat(pub_raw.replace("Z", "+00:00"))
-                if pub.tzinfo is None:
-                    pub = pub.replace(tzinfo=timezone.utc)
-            except Exception:
+            pub = parse_date(pub_raw)
+            if pub is None:
                 continue
             desc = _atom_text(en, "summary")
             if not title or not link:
                 continue
             items.append({"source": name, "title": title, "link": link, "guid": guid,
                           "published_at": pub, "description": desc, "image_feed": None})
-    else:  # RSS
+    elif tag == "RDF":  # RSS 1.0 (Nature, Science): itens com namespace
+        rns = "http://purl.org/rss/1.0/"
+        dcns = "http://purl.org/dc/elements/1.1/"
+
+        def r1(el, t, nsuri=rns):
+            v = el.findtext(f"{{{nsuri}}}{t}", "")
+            return clean_text(v) if v else ""
+
+        for it in root.findall(f"{{{rns}}}item"):
+            title = r1(it, "title")
+            link = r1(it, "link")
+            guid = link
+            pub_raw = r1(it, "date", dcns)
+            pub = parse_date(pub_raw)
+            if pub is None:
+                continue
+            desc = r1(it, "description")
+            if not title or not link:
+                continue
+            items.append({"source": name, "title": title, "link": link, "guid": guid,
+                          "published_at": pub, "description": desc, "image_feed": None})
+    else:  # RSS 2.0
         for it in root.iter("item"):
             title = clean_text(it.findtext("title", ""))
             link = (it.findtext("link", "") or "").strip()
@@ -250,8 +292,8 @@ def main():
             s -= timedelta(hours=12)
         return s
 
-    weight = {"Harvard Gazette": 0, "MIT News": 1, "Cambridge": 2}
-    fresh.sort(key=lambda i: (score(i), -weight.get(i["source"], 9)), reverse=True)
+    weight = {name: i for i, (name, _) in enumerate(FEEDS)}
+    fresh.sort(key=lambda i: (score(i), -weight.get(i["source"], 99)), reverse=True)
     chosen = fresh[:MAX_ITEMS]
     out_items = []
     for it in chosen:

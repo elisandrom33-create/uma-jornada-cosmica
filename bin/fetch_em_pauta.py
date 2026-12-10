@@ -56,8 +56,21 @@ MAX_PER_SOURCE = 2
 # Padrões de itens de preenchimento (não são notícia quente).
 SKIP_TITLE = re.compile(r"on this day|puzzler|quiz| crossword", re.I)
 
-# Imagens genéricas (logotipos, placeholders) — não são imagem da notícia.
-LOGO_RE = re.compile(r"meatball|logo|placeholder|default|no-image|blank", re.I)
+# Imagens genéricas (logotipos, placeholders) — só no NOME do arquivo, não
+# na URL inteira: "default" no caminho é o diretório padrão do Drupal
+# (ex.: news.mit.edu/sites/default/files/...) e não indica placeholder.
+# (Correção FASE 1, 09/12/2026: o filtro antigo rejeitava qualquer URL com
+# "default", o que barrava todas as imagens do MIT News.)
+GENERIC_IMG = re.compile(r"meatball|logo|placeholder|no-image|blank|^default([._-]|$)", re.I)
+
+
+def is_generic_image(url):
+    try:
+        from urllib.parse import unquote, urlparse
+        name = unquote(urlparse(url or "").path.rsplit("/", 1)[-1]).lower()
+    except Exception:
+        return True
+    return bool(GENERIC_IMG.search(name))
 
 # Ajuste de "quente": descobertas ganham bônus, compras/contratos perdem.
 HOT_BONUS = re.compile(r"reveal|discover|unveil|first|solv|find|new structur|breakthrough", re.I)
@@ -173,7 +186,7 @@ def fetch_url(url, timeout=30):
 
 
 def head_ok_image(url, timeout=20):
-    if LOGO_RE.search(url or ""):
+    if is_generic_image(url):
         return False
     try:
         req = urllib.request.Request(url, headers=UA, method="HEAD")

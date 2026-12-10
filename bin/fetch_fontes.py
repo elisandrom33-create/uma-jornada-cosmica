@@ -1,0 +1,297 @@
+#!/usr/bin/env python3
+"""Fontes expandidas — instituições científicas e universidades para o portal
+Uma Jornada Cósmica (FASE 1).
+
+Uso:
+  fetch_fontes.py [--dry-run]
+
+Lê SOMENTE os feeds aprovados em PIPELINE.md §1 (verificados ao vivo com
+HTTP 200 + XML válido + itens com título/link/data). Lista os itens frescos
+(48h) ainda não usados, com título, link, data, fonte, descrição e imagem
+quando houver, em ordem de interesse. Não publica nada: a escolha e a
+matéria ficam com o ciclo diário (bin/publish_article.py).
+
+Saída: JSON de candidatos no stdout + grava fontes-candidatos.json ao lado
+de bin/ + registra a execução em logs/execucoes.jsonl (runlog).
+
+Regras obrigatórias (PIPELINE.md):
+- Nunca inventar notícia, fato, número ou data: tudo vem do feed/fonte.
+- Nunca adicionar um feed aqui sem verificação ao vivo (HTTP 200 + XML
+  válido + itens). Feeds mortos/bloqueados ficam em PIPELINE.md §1 como
+  NÃO usar, nunca nesta lista.
+- Imagem só entra se responder HTTP 200 e Content-Type image/*.
+- Não toca em checkout, preços, sinopse ou textos do livro.
+"""
+import email.utils
+import html as htmlmod
+import json
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from runlog import append as log_append
+
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
+
+BASE = Path(__file__).resolve().parent.parent  # ~/workspace/auto-conteudo
+SITE_DATA = BASE / "site" / "data"
+
+# SOMENTE feeds aprovados em PIPELINE.md §1 (verificação ao vivo 09/12/2026).
+FEEDS = [
+    ("Harvard Gazette", "https://news.harvard.edu/gazette/feed/"),
+    ("MIT News", "https://news.mit.edu/rss/feed"),
+    ("Cambridge", "https://www.cam.ac.uk/news/feed"),
+]
+
+WINDOW_HOURS = 48
+MAX_ITEMS = 10
+
+SKIP_TITLE = re.compile(r"on this day|puzzler|quiz| crossword|job|vacancy|vacancies", re.I)
+HOT_BONUS = re.compile(r"reveal|discover|unveil|first|solv|find|new structur|breakthrough", re.I)
+COLD_PENALTY = re.compile(r"selects.*vendor|awards? contract|procurement", re.I)
+
+# Imagens genéricas (logotipos, placeholders) — só no NOME do arquivo, não
+# na URL inteira: "default" no caminho é o diretório padrão do Drupal
+# (ex.: news.mit.edu/sites/default/files/...) e não indica placeholder.
+GENERIC_IMG = re.compile(r"meatball|logo|placeholder|no-image|blank|^default([._-]|$)", re.I)
+
+
+def is_generic_image(url):
+    try:
+        from urllib.parse import unquote, urlparse
+        name = unquote(urlparse(url or "").path.rsplit("/", 1)[-1]).lower()
+    except Exception:
+        return True
+    return bool(GENERIC_IMG.search(name))
+
+
+def clean_text(raw):
+    txt = htmlmod.unescape(raw or "")
+    txt = re.sub(r"<[^>]+>", " ", txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
+    return txt
+
+
+def fetch_url(url, timeout=30):
+    req = urllib.request.Request(url, headers=UA)
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read(), r.headers.get("Content-Type", ""), r.status
+
+
+def head_ok_image(url, timeout=20):
+    if is_generic_image(url):
+        return False
+    try:
+        req = urllib.request.Request(url, headers=UA, method="HEAD")
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return r.status == 200 and (r.headers.get("Content-Type", "") or "").startswith("image/")
+    except Exception:
+        try:
+            req = urllib.request.Request(url, headers={**UA, "Range": "bytes=0-1023"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.status in (200, 206) and (r.headers.get("Content-Type", "") or "").startswith("image/")
+        except Exception:
+            return False
+
+
+def og_image(page_url):
+    try:
+        body, _, _ = fetch_url(page_url)
+        html = body.decode("utf-8", "ignore")
+        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html)
+        if not m:
+            m = re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', html)
+        return m.group(1) if m else None
+    except Exception:
+        return None
+
+
+def _atom_text(entry, tag):
+    el = entry.find(f"{{http://www.w3.org/2005/Atom}}{tag}")
+    return clean_text(el.text) if el is not None and el.text else ""
+
+
+def parse_feed(name, url):
+    try:
+        body, _, _ = fetch_url(url)
+    except Exception as e:
+        print(f"  [aviso] feed {name} falhou: {e}", file=sys.stderr)
+        return [], {"nome": name, "status": "falha", "itens": 0, "erro": str(e)}
+    try:
+        root = ET.fromstring(body)
+    except Exception as e:
+        print(f"  [aviso] feed {name} não é XML válido: {e}", file=sys.stderr)
+        return [], {"nome": name, "status": "xml-invalido", "itens": 0, "erro": str(e)}
+    ns = {"media": "http://search.yahoo.com/mrss/"}
+    items = []
+    tag = root.tag.split("}")[-1]
+    if tag == "feed":  # Atom
+        for en in root.findall("{http://www.w3.org/2005/Atom}entry"):
+            title = _atom_text(en, "title")
+            link = ""
+            for l in en.findall("{http://www.w3.org/2005/Atom}link"):
+                if l.get("rel") in (None, "alternate") and l.get("href"):
+                    link = l.get("href")
+                    break
+            guid = _atom_text(en, "id") or link
+            pub_raw = _atom_text(en, "published") or _atom_text(en, "updated")
+            try:
+                pub = datetime.fromisoformat(pub_raw.replace("Z", "+00:00"))
+                if pub.tzinfo is None:
+                    pub = pub.replace(tzinfo=timezone.utc)
+            except Exception:
+                continue
+            desc = _atom_text(en, "summary")
+            if not title or not link:
+                continue
+            items.append({"source": name, "title": title, "link": link, "guid": guid,
+                          "published_at": pub, "description": desc, "image_feed": None})
+    else:  # RSS
+        for it in root.iter("item"):
+            title = clean_text(it.findtext("title", ""))
+            link = (it.findtext("link", "") or "").strip()
+            guid = clean_text(it.findtext("guid", "") or link)
+            pub_raw = (it.findtext("pubDate", "") or "").strip()
+            try:
+                pub = email.utils.parsedate_to_datetime(pub_raw)
+                if pub.tzinfo is None:
+                    pub = pub.replace(tzinfo=timezone.utc)
+            except Exception:
+                continue
+            desc = clean_text(it.findtext("description", ""))
+            if not title or not link:
+                continue
+            img = None
+            for m in it.findall("media:content", ns):
+                u = m.get("url")
+                if u and (m.get("medium") in (None, "image") or (m.get("type") or "").startswith("image/")):
+                    img = u
+                    break
+            if not img:
+                for m in it.findall("media:thumbnail", ns):
+                    if m.get("url"):
+                        img = m.get("url")
+                        break
+            if not img:
+                enc = it.find("enclosure")
+                if enc is not None and (enc.get("type") or "").startswith("image/"):
+                    img = enc.get("url")
+            items.append({"source": name, "title": title, "link": link, "guid": guid,
+                          "published_at": pub, "description": desc, "image_feed": img})
+    print(f"  feed {name}: {len(items)} itens", file=sys.stderr)
+    return items, {"nome": name, "status": "ok", "itens": len(items)}
+
+
+def load_used_ids():
+    used = set()
+    used_path = SITE_DATA / "used-sources.json"
+    if used_path.exists():
+        try:
+            for it in json.loads(used_path.read_text(encoding="utf-8")).get("items", []):
+                if it.get("id"):
+                    used.add(it["id"])
+        except Exception as e:
+            print(f"  [aviso] used-sources.json ilegível: {e}", file=sys.stderr)
+    art_path = SITE_DATA / "articles.json"
+    if art_path.exists():
+        try:
+            for a in json.loads(art_path.read_text(encoding="utf-8")).get("articles", []):
+                for k in ("source_url", "url", "link", "guid"):
+                    if a.get(k):
+                        used.add(a[k])
+                if a.get("title"):
+                    used.add("title:" + a["title"].strip().lower())
+        except Exception as e:
+            print(f"  [aviso] articles.json ilegível: {e}", file=sys.stderr)
+    return used
+
+
+def first_sentences(text, max_chars=280, n=2):
+    parts = re.split(r"(?<=[.!?])\s+", text)
+    out = ""
+    for p in parts[:n]:
+        out = (out + " " + p).strip() if out else p
+        if len(out) >= 160:
+            break
+    if len(out) > max_chars:
+        out = out[: max_chars - 1].rsplit(" ", 1)[0] + "…"
+    return out
+
+
+def main():
+    dry = "--dry-run" in sys.argv
+    now = datetime.now(timezone.utc)
+    cutoff = now - timedelta(hours=WINDOW_HOURS)
+    print(f"Fontes expandidas — execução {now.strftime('%Y-%m-%d %H:%M UTC')} (janela {WINDOW_HOURS}h)", file=sys.stderr)
+    used = load_used_ids()
+    print(f"  dedupe: {len(used)} ids conhecidos", file=sys.stderr)
+    all_items, fontes_log, erros = [], [], []
+    for name, url in FEEDS:
+        items, info = parse_feed(name, url)
+        fontes_log.append(info)
+        if info["status"] != "ok":
+            erros.append(f"{name}: {info.get('erro', info['status'])}")
+        all_items.extend(items)
+    fresh = [i for i in all_items if i["published_at"] >= cutoff]
+    fresh = [i for i in fresh if not SKIP_TITLE.search(i["title"])]
+    fresh = [i for i in fresh if i["link"] not in used and i["guid"] not in used
+             and ("title:" + i["title"].strip().lower()) not in used]
+    print(f"  candidatos frescos e inéditos: {len(fresh)}", file=sys.stderr)
+
+    def score(it):
+        s = it["published_at"]
+        if HOT_BONUS.search(it["title"]):
+            s += timedelta(hours=4)
+        if COLD_PENALTY.search(it["title"]):
+            s -= timedelta(hours=12)
+        return s
+
+    weight = {"Harvard Gazette": 0, "MIT News": 1, "Cambridge": 2}
+    fresh.sort(key=lambda i: (score(i), -weight.get(i["source"], 9)), reverse=True)
+    chosen = fresh[:MAX_ITEMS]
+    out_items = []
+    for it in chosen:
+        summary = first_sentences(it["description"]) if it["description"] else it["title"]
+        img = it.get("image_feed")
+        if img and not head_ok_image(img):
+            print(f"  [aviso] imagem do feed rejeitada ({it['source']}): {img}", file=sys.stderr)
+            img = og_image(it["link"])
+            if img and not head_ok_image(img):
+                print(f"  [aviso] og:image rejeitada ({it['source']}): {img}", file=sys.stderr)
+                img = None
+        if not img:
+            img = og_image(it["link"])
+            if img and not head_ok_image(img):
+                img = None
+        out_items.append({
+            "title": it["title"],
+            "summary": summary,
+            "source": it["source"],
+            "source_url": it["link"],
+            "guid": it["guid"],
+            "published_at": it["published_at"].astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "image": img,
+        })
+    payload = {"updated": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "items": out_items}
+    if not dry:
+        dest = BASE / "fontes-candidatos.json"
+        dest.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"  gravado: {dest}", file=sys.stderr)
+    log_append(ciclo="fontes-expandidas", fontes=fontes_log,
+               escolhido=(out_items[0] if out_items else None),
+               motivo=(None if out_items else "sem item fresco e inédito nas fontes expandidas"),
+               erros=erros)
+    print(json.dumps(payload, ensure_ascii=False, indent=2))
+    if not out_items:
+        print("SEM CANDIDATO NOVO: nenhum item fresco e inédito nas fontes expandidas.", file=sys.stderr)
+        return 2
+    print(f"OK — {len(out_items)} candidato(s) nas fontes expandidas.", file=sys.stderr)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

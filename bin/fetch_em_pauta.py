@@ -17,11 +17,12 @@ Regras obrigatórias (PIPELINE.md):
 - Imagem só entra se responder HTTP 200 e Content-Type image/*.
 - Não toca em checkout, preços, sinopse ou textos do livro.
 
-Resumo em pt-BR: o script traduz a descrição da fonte com um glossário
-curado EN->PT (frases mais longas primeiro). A tradução automática é um
-rascunho: o cron diário instrui o agente executor a conferir cada resumo
-e título contra a descrição original da fonte (campo summary_en) e
-corrigir antes do push. Nunca publicar sem essa conferência.
+Resumo em pt-BR: o script aplica um glossário curado EN->PT. Isso é uma
+tradução automática parcial, não uma revisão editorial nem uma tradução
+completa garantida. Os campos title_en e summary_en preservam o original
+para conferência. O workflow valida a estrutura dos dados, mas não dispõe
+de um agente de revisão linguística; não afirmar que existe revisão humana
+ou por IA nesta rotina.
 """
 import email.utils
 import html as htmlmod
@@ -73,9 +74,9 @@ HOT_BONUS = re.compile(r"reveal|discover|unveil|first|solv|find|new structur|bre
 COLD_PENALTY = re.compile(r"selects.*vendor|awards? contract|procurement", re.I)
 
 # ---------------------------------------------------------------------------
-# Tradução EN -> PT por glossário (rascunho; conferência humana no cron).
-# Frases mais longas primeiro; o que não está no glossário fica em inglês
-# para o agente executor corrigir — nunca inventar tradução.
+# Tradução EN -> PT por glossário curado.
+# É uma tradução parcial e não equivale a revisão editorial. Os campos
+# *_en preservam o texto original para conferência posterior.
 # ---------------------------------------------------------------------------
 GLOSSARY = [
     ("solar system", "Sistema Solar"), ("Solar System", "Sistema Solar"),

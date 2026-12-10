@@ -1,0 +1,312 @@
+{
+  "gerado_em": "2026-12-10T00:08:09-03:00",
+  "site": "https://www.umajornadacosmica.com.br",
+  "materias": {
+    "total": 23,
+    "gratuitas": 21,
+    "exclusivas": 2,
+    "hoje": 0,
+    "por_pilar": {
+      "1": {
+        "nome": "Mente, consciência e percepção",
+        "total": 2
+      },
+      "2": {
+        "nome": "Espaço, tempo, física e matemática",
+        "total": 1
+      },
+      "3": {
+        "nome": "Civilizações antigas e arqueologia",
+        "total": 3
+      },
+      "4": {
+        "nome": "Mitologias, crenças e pensamento crítico",
+        "total": 3
+      },
+      "5": {
+        "nome": "Tecnologia e humanidade",
+        "total": 1
+      },
+      "6": {
+        "nome": "DNA, evolução e origem da vida",
+        "total": 2
+      },
+      "7": {
+        "nome": "Oceanos, natureza e planeta",
+        "total": 2
+      },
+      "8": {
+        "nome": "Universo, astrobiologia e exploração espacial",
+        "total": 9
+      }
+    },
+    "fonte": "site/data/articles.json",
+    "automacoes": [
+      {
+        "id": "auto-conteudo-em-pauta",
+        "nome": "Em Pauta — notícias quentes",
+        "tipo": "daily",
+        "hora": "07:30",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T07:30:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "auto-conteudo-videos",
+        "nome": "Vídeos — atualização diária",
+        "tipo": "daily",
+        "hora": "07:45",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T07:45:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "auto-conteudo-diario",
+        "nome": "Matéria gratuita diária",
+        "tipo": "daily",
+        "hora": "08:21",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T08:21:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "auto-conteudo-historia",
+        "nome": "Matéria de História (3x/semana)",
+        "tipo": "weekly",
+        "hora": "10:41",
+        "data": null,
+        "dias": [
+          0,
+          2,
+          4
+        ],
+        "proxima_execucao": "2026-12-11T10:41:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "auto-conteudo-exclusivo-diario",
+        "nome": "Matéria exclusiva diária",
+        "tipo": "daily",
+        "hora": "12:00",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T12:00:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "auto-conteudo-email-exclusivo",
+        "nome": "E-mail do exclusivo para assinantes",
+        "tipo": "daily",
+        "hora": "12:30",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T12:30:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "primeiro-assinante-real",
+        "nome": "Vigília — primeiro assinante real",
+        "tipo": "daily",
+        "hora": "13:46",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T13:46:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "newsletter-diaria",
+        "nome": "Resumo diário por e-mail (newsletter)",
+        "tipo": "daily",
+        "hora": "18:00",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T18:00:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "aquisicao-diaria",
+        "nome": "Aquisição diária (registro)",
+        "tipo": "daily",
+        "hora": "18:39",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T18:39:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "receita-diaria",
+        "nome": "Receita diária (registro)",
+        "tipo": "daily",
+        "hora": "19:48",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T19:48:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "painel-diario",
+        "nome": "Painel — atualização diária (este painel)",
+        "tipo": "daily",
+        "hora": "20:00",
+        "data": null,
+        "dias": null,
+        "proxima_execucao": "2026-12-10T20:00:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "followup-patrocinadores-2026-12-12",
+        "nome": "Follow-up de patrocinadores (Uranum, TD Cosmos, MAST, SkyDark)",
+        "tipo": "runonce",
+        "hora": "10:00",
+        "data": "2026-12-12",
+        "dias": null,
+        "proxima_execucao": "2026-12-12T10:00:00-03:00",
+        "status_cron": "ativo"
+      },
+      {
+        "id": "sorteio-audiolivro-2026-12-12",
+        "nome": "Sorteio do audiolivro (lançamento Spotify)",
+        "tipo": "runonce",
+        "hora": "18:00",
+        "data": "2026-12-12",
+        "dias": null,
+        "proxima_execucao": "2026-12-12T18:00:00-03:00",
+        "status_cron": "ativo"
+      }
+    ]
+  },
+  "assinantes": {
+    "ativos_supabase": 0,
+    "lista_gratuita_T8MAJh": 1,
+    "segmento_assinantes_T68c9C": 1
+  },
+  "vendas_receita": {
+    "livro": 3,
+    "pacote": 0,
+    "audiolivro": 0,
+    "precos": {
+      "livro": 14.9,
+      "pacote": 19.9,
+      "audiolivro": 9.9,
+      "assinatura_mensal": 4.9
+    },
+    "receita": {
+      "livro": 44.7,
+      "pacote": 0.0,
+      "audiolivro": 0.0,
+      "assinaturas_mensal": 0.0,
+      "total": 44.7
+    },
+    "assinantes_ativos": 0
+  },
+  "desempenho": {
+    "curtidas_total": 0,
+    "comentarios_total": 0,
+    "ranking": [],
+    "tem_dados": false,
+    "ga4": {
+      "status": "pendente de credencial",
+      "visitas": null
+    }
+  },
+  "saude": {
+    "ultimas_execucoes": [
+      {
+        "ts": "2026-12-10T02:20:20Z",
+        "ciclo": "newsletter-diaria",
+        "status": "ok",
+        "slug": "chuva-de-meteoros-geminidas-2026,microbio-do-solo-defesa-contra-toxinas,alegoria-da-caverna,nasa-italia-modulo-habitacional-base-lunar",
+        "titulo": "Resumo diário — 2026-12-09",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:59:37Z",
+        "ciclo": "aquisicao-diaria",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Aquisição 2026-12-09: 5 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:54:26Z",
+        "ciclo": "publicacao",
+        "status": "ok",
+        "slug": "chuva-de-meteoros-geminidas-2026",
+        "titulo": "Chuva de meteoros Geminidas atinge o pico neste fim de semana",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:54:15Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "chuva-de-meteoros-geminidas-2026",
+        "titulo": "Chuva de meteoros Geminidas atinge o pico neste fim de semana",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:40:25Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:39:59Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:39:38Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:38:38Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:38:20Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-10T01:21:31Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Napoleon Carried This Gilded Saber Into the Pivotal Battle of Marengo in 1800. It's Now Poised to Leave His Family's Possession for the First Time Ever",
+        "motivo": null,
+        "erros": []
+      }
+    ],
+    "crons_ativos": 13,
+    "crons_total": 13
+  },
+  "erros": {}
+}

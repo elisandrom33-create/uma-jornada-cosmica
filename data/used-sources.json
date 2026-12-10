@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "items": [
     {
       "source": "nasa-news-release",
@@ -91,6 +91,13 @@
       "title": "The Geminid Meteor Shower Peaks This Weekend. Here's How to Watch the Dazzling Display of Shooting Stars",
       "used_at": "2026-12-09",
       "slug": "chuva-de-meteoros-geminidas-2026"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "title": "Toward the Galactic Center with Roman",
+      "used_at": "2026-12-10",
+      "slug": "centro-da-galaxia-roman"
     }
   ]
 }

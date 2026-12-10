@@ -17,12 +17,9 @@ Regras obrigatórias (PIPELINE.md):
 - Imagem só entra se responder HTTP 200 e Content-Type image/*.
 - Não toca em checkout, preços, sinopse ou textos do livro.
 
-Resumo em pt-BR: o script aplica um glossário curado EN->PT. Isso é uma
-tradução automática parcial, não uma revisão editorial nem uma tradução
-completa garantida. Os campos title_en e summary_en preservam o original
-para conferência. O workflow valida a estrutura dos dados, mas não dispõe
-de um agente de revisão linguística; não afirmar que existe revisão humana
-ou por IA nesta rotina.
+Resumo em pt-BR: o script usa tradução automática local EN->PT-BR (Argos
+Translate). Isso não equivale a revisão editorial nem validação científica.
+Os campos title_en e summary_en preservam o original para conferência.
 """
 import email.utils
 import html as htmlmod
@@ -68,6 +65,22 @@ BAD_SUMMARY = re.compile(
     r"random apod generator|discover the cosmos! each day",
     re.I,
 )
+
+# Imagens genéricas (logos, placeholders e imagens vazias). Avalia apenas
+# o nome do arquivo, não a URL inteira: "default" pode ser diretório padrão.
+GENERIC_IMG = re.compile(
+    r"meatball|logo|placeholder|no-image|blank|^default([._-]|$)",
+    re.I,
+)
+
+
+def is_generic_image(url):
+    try:
+        from urllib.parse import unquote, urlparse
+        filename = unquote(urlparse(url or "").path.rsplit("/", 1)[-1]).lower()
+    except Exception:
+        return True
+    return bool(GENERIC_IMG.search(filename))
 
 # Ajuste de "quente": descobertas ganham bônus, compras/contratos perdem.
 HOT_BONUS = re.compile(r"reveal|discover|unveil|first|solv|find|new structur|breakthrough", re.I)

@@ -5,12 +5,9 @@ Uma Jornada Cósmica.
 Uso:
   fetch_em_pauta.py [--dry-run]
 
-Busca os feeds RSS verificados (NASA news-release, ESA, ScienceDaily,
-Space.com), escolhe de 3 a 5 itens mais quentes das últimas 48h, faz dedupe
-contra data/used-sources.json, data/articles.json e o em-pauta.json anterior
-(por guid/link) e grava data/em-pauta.json em:
-  - ~/workspace/redesign-meta/staging/data/em-pauta.json
-  - ~/workspace/auto-conteudo/site/data/em-pauta.json  (espelho)
+Busca feeds RSS verificados (NASA, ESA, ScienceDaily e Space.com), seleciona
+3 a 5 itens recentes, remove duplicatas contra data/articles.json e o arquivo
+anterior, valida imagens e grava somente data/em-pauta.json neste repositório.
 
 Regras obrigatórias (PIPELINE.md):
 - Nunca inventar notícia, fato, número ou data: tudo vem do feed/fonte.
@@ -37,9 +34,8 @@ from pathlib import Path
 
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 
-BASE = Path(__file__).resolve().parent.parent  # ~/workspace/auto-conteudo
-STAGING = Path.home() / "workspace" / "redesign-meta" / "staging"
-SITE_DATA = BASE / "site" / "data"
+BASE = Path(__file__).resolve().parent.parent
+SITE_DATA = BASE / "data"
 
 FEEDS = [
     ("NASA", "https://www.nasa.gov/news-release/feed/"),
@@ -287,7 +283,7 @@ def load_used_ids():
         except Exception as e:
             print(f"  [aviso] articles.json ilegível: {e}", file=sys.stderr)
     # O em-pauta anterior também é lista de usados (não repetir pauta).
-    for p in (STAGING / "data" / "em-pauta.json", SITE_DATA / "em-pauta.json"):
+    for p in (SITE_DATA / "em-pauta.json",):
         if p.exists():
             try:
                 for it in json.loads(p.read_text(encoding="utf-8")).get("items", []):
@@ -310,6 +306,9 @@ def main():
     all_items = []
     for name, url in FEEDS:
         all_items.extend(parse_feed(name, url))
+    if not all_items:
+        print("ERRO: todos os feeds falharam ou retornaram vazios; JSON anterior mantido.", file=sys.stderr)
+        return 1
     fresh = [i for i in all_items if i["published_at"] >= cutoff]
     fresh = [i for i in fresh if not SKIP_TITLE.search(i["title"])]
     fresh = [i for i in fresh if i["link"] not in used and i["guid"] not in used
@@ -338,7 +337,7 @@ def main():
         per_source[it["source"]] = per_source.get(it["source"], 0) + 1
     if not chosen:
         print("SEM PAUTA NOVA HOJE: nenhum item fresco e inédito. JSON anterior mantido.")
-        return 2
+        return 0
     if len(chosen) < MIN_ITEMS:
         print(f"  [aviso] só {len(chosen)} item(ns) forte(s) — mostrando o melhor disponível.")
     out_items = []
@@ -367,10 +366,10 @@ def main():
     if dry:
         print(json.dumps(payload, ensure_ascii=False, indent=2))
         return 0
-    for dest in (STAGING / "data" / "em-pauta.json", SITE_DATA / "em-pauta.json"):
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(f"  gravado: {dest}")
+    dest = SITE_DATA / "em-pauta.json"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"  gravado: {dest}")
     print(f"OK — {len(out_items)} item(ns) em pauta:")
     for it in out_items:
         print(f"  - [{it['source']}] {it['title']}")

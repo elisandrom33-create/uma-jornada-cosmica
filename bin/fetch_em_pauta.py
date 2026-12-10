@@ -50,108 +50,43 @@ MIN_ITEMS = 3
 MAX_ITEMS = 5
 MAX_PER_SOURCE = 2
 
-# Padrões de itens de preenchimento (não são notícia quente).
-SKIP_TITLE = re.compile(r"on this day|puzzler|quiz| crossword", re.I)
-
-# Imagens genéricas (logotipos, placeholders) — só no NOME do arquivo, não
-# na URL inteira: "default" no caminho é o diretório padrão do Drupal
-# (ex.: news.mit.edu/sites/default/files/...) e não indica placeholder.
-# (Correção FASE 1, 09/12/2026: o filtro antigo rejeitava qualquer URL com
-# "default", o que barrava todas as imagens do MIT News.)
-GENERIC_IMG = re.compile(r"meatball|logo|placeholder|no-image|blank|^default([._-]|$)", re.I)
-
-
-def is_generic_image(url):
-    try:
-        from urllib.parse import unquote, urlparse
-        name = unquote(urlparse(url or "").path.rsplit("/", 1)[-1]).lower()
-    except Exception:
-        return True
-    return bool(GENERIC_IMG.search(name))
+# Itens incompatíveis com a linha editorial do portal.
+SKIP_TITLE = re.compile(
+    r"on this day|puzzler|quiz|crossword|trailer|movie|film|tv show|"
+    r"streaming|hollywood|spaceballs|godzilla|celebrity|box office|"
+    r"video game|gaming|actor|actress",
+    re.I,
+)
+SKIP_PATH = re.compile(
+    r"/(entertainment|space-movies-shows|tv|streaming|video-games?)(/|$)",
+    re.I,
+)
+BAD_SUMMARY = re.compile(
+    r"archive submissions index|today.s apod archive|"
+    r"follow us|share this|subscribe to|sign up for|"
+    r"read more|click here|latest videos from|"
+    r"random apod generator|discover the cosmos! each day",
+    re.I,
+)
 
 # Ajuste de "quente": descobertas ganham bônus, compras/contratos perdem.
 HOT_BONUS = re.compile(r"reveal|discover|unveil|first|solv|find|new structur|breakthrough", re.I)
 COLD_PENALTY = re.compile(r"selects.*vendor|awards? contract|procurement", re.I)
 
 # ---------------------------------------------------------------------------
-# Tradução EN -> PT por glossário curado.
-# É uma tradução parcial e não equivale a revisão editorial. Os campos
-# *_en preservam o texto original para conferência posterior.
+# Tradução automática local EN -> português brasileiro (Argos Translate).
+# O modelo roda no GitHub Actions, sem API paga ou chave externa.
 # ---------------------------------------------------------------------------
-GLOSSARY = [
-    ("solar system", "Sistema Solar"), ("Solar System", "Sistema Solar"),
-    ("space telescope", "telescópio espacial"),
-    ("black hole", "buraco negro"), ("black holes", "buracos negros"),
-    ("alien life", "vida alienígena"), ("dark matter", "matéria escura"),
-    ("Milky Way", "Via Láctea"), ("outer space", "espaço sideral"),
-    ("space station", "estação espacial"), ("International Space Station", "Estação Espacial Internacional"),
-    ("climate change", "mudança climática"),
-    ("artificial intelligence", "inteligência artificial"),
-    ("ice age", "era do gelo"), ("deep space", "espaço profundo"),
-    ("new study", "novo estudo"), ("new research", "nova pesquisa"),
-    ("researchers", "pesquisadores"), ("researcher", "pesquisador"),
-    ("scientists", "cientistas"), ("scientist", "cientista"),
-    ("astronomers", "astrônomos"), ("astronomer", "astrônomo"),
-    ("discovery", "descoberta"), ("discoveries", "descobertas"),
-    ("discovered", "descoberto"), ("discover", "descobrir"),
-    ("reveals", "revela"), ("reveal", "revelam"), ("revealed", "revelou"),
-    ("shows", "mostra"), ("show", "mostram"), ("found", "encontrado"),
-    ("first images", "primeiras imagens"), ("first image", "primeira imagem"),
-    ("images", "imagens"), ("image", "imagem"), ("photos", "fotos"),
-    ("telescope", "telescópio"), ("telescopes", "telescópios"),
-    ("spacecraft", "espaçonave"), ("space", "espaço"),
-    ("mission", "missão"), ("missions", "missões"),
-    ("launch", "lançamento"), ("launched", "lançado"),
-    ("orbit", "órbita"), ("orbital", "orbital"),
-    ("galaxy", "galáxia"), ("galaxies", "galáxias"),
-    ("stars", "estrelas"), ("star", "estrela"),
-    ("planet", "planeta"), ("planets", "planetas"),
-    ("exoplanet", "exoplaneta"), ("exoplanets", "exoplanetas"),
-    ("asteroid", "asteroide"), ("asteroids", "asteroides"),
-    ("comet", "cometa"), ("meteor", "meteoro"),
-    ("Sun", "Sol"), ("Moon", "Lua"), ("Earth", "Terra"),
-    ("Mars", "Marte"), ("Venus", "Vênus"), ("Jupiter", "Júpiter"),
-    ("Saturn", "Saturno"), ("Neptune", "Netuno"), ("Uranus", "Urano"),
-    ("moon", "lua"), ("moons", "luas"),
-    ("ocean", "oceano"), ("oceans", "oceanos"),
-    ("life", "vida"), ("living", "vivo"),
-    ("water", "água"), ("ice", "gelo"), ("rock", "rocha"),
-    ("surface", "superfície"), ("atmosphere", "atmosfera"),
-    ("universe", "universo"), ("cosmos", "cosmos"),
-    ("light", "luz"), ("years", "anos"), ("year", "ano"),
-    ("months", "meses"), ("month", "mês"), ("days", "dias"), ("day", "dia"),
-    ("billion", "bilhão"), ("million", "milhão"),
-    ("more than", "mais de"), ("less than", "menos de"),
-    ("could", "poderia"), ("may", "pode"), ("might", "pode"),
-    ("new", "novo"), ("old", "antigo"), ("big", "grande"),
-    ("small", "pequeno"), ("large", "grande"), ("tiny", "minúsculo"),
-    ("hot", "quente"), ("cold", "frio"),
-    ("contains", "contém"), ("contain", "contêm"),
-    ("helps", "ajuda"), ("help", "ajudar"),
-    ("study", "estudo"), ("studies", "estudos"),
-    ("data", "dados"), ("evidence", "evidências"),
-    ("theory", "teoria"), ("model", "modelo"),
-    ("history", "história"), ("ancient", "antigo"),
-    ("human", "humano"), ("humans", "humanos"),
-    ("brain", "cérebro"), ("body", "corpo"),
-    ("energy", "energia"), ("power", "energia"),
-    ("time", "tempo"), ("times", "vezes"),
-    ("earth", "Terra"), ("sun", "Sol"), ("moon", "Lua"),
-]
-
-
 def translate(text):
-    """Tradução por glossário, frase mais longa primeiro. Mantém o resto."""
-    out = text
-    for en, pt in sorted(GLOSSARY, key=lambda p: -len(p[0])):
-        # Substitui só palavras/frases inteiras, preservando maiúscula inicial.
-        def repl(m, pt=pt):
-            w = m.group(0)
-            if w[:1].isupper():
-                return pt[:1].upper() + pt[1:]
-            return pt
-        out = re.sub(r"\b" + re.escape(en) + r"\b", repl, out, flags=re.I)
-    return out
+    if not text:
+        return text
+    try:
+        import argostranslate.translate
+        translated = argostranslate.translate.translate(text, "en", "pb").strip()
+        return translated or text
+    except Exception as exc:
+        print(f"  [aviso] tradução local indisponível; mantendo original: {exc}", file=sys.stderr)
+        return text
 
 
 def clean_text(raw):
@@ -199,16 +134,56 @@ def head_ok_image(url, timeout=20):
             return False
 
 
-def og_image(page_url):
+def article_metadata(page_url):
+    """Extrai descrição e imagem da página original, sem depender do texto do menu."""
     try:
         body, _, _ = fetch_url(page_url)
-        html = body.decode("utf-8", "ignore")
-        m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html)
-        if not m:
-            m = re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', html)
-        return m.group(1) if m else None
+        page_html = body.decode("utf-8", "ignore")
     except Exception:
+        return {"description": None, "image": None}
+
+    def meta_value(key):
+        patterns = [
+            rf'<meta[^>]+(?:name|property)=["\\']{re.escape(key)}["\\'][^>]+content=["\\']([^"\\']+)',
+            rf'<meta[^>]+content=["\\']([^"\\']+)["\\'][^>]+(?:name|property)=["\\']{re.escape(key)}["\\']',
+        ]
+        for pattern in patterns:
+            match = re.search(pattern, page_html, re.I)
+            if match:
+                return htmlmod.unescape(match.group(1)).strip()
         return None
+
+    description = (
+        meta_value("og:description")
+        or meta_value("description")
+        or meta_value("twitter:description")
+    )
+    image = meta_value("og:image") or meta_value("twitter:image")
+
+    if not description or not is_usable_summary(clean_text(description)):
+        article_match = re.search(
+            r"<(?:article|main)\\b[^>]*>(.*?)</(?:article|main)>",
+            page_html, re.I | re.S,
+        )
+        region = article_match.group(1) if article_match else page_html
+        paragraphs = re.findall(r"<p\\b[^>]*>(.*?)</p>", region, re.I | re.S)
+        for paragraph in paragraphs:
+            candidate = clean_text(paragraph)
+            candidate = re.sub(r"^Explanation:\\s*", "", candidate, flags=re.I)
+            if is_usable_summary(candidate):
+                description = candidate
+                break
+
+    return {"description": description, "image": image}
+
+
+def is_usable_summary(value):
+    value = clean_text(value or "")
+    return (
+        len(value) >= 80
+        and not BAD_SUMMARY.search(value)
+        and len(value.split()) >= 12
+    )
 
 
 def parse_feed(name, url):
@@ -314,6 +289,11 @@ def main():
     fresh = [i for i in fresh if not SKIP_TITLE.search(i["title"])]
     fresh = [i for i in fresh if i["link"] not in used and i["guid"] not in used
              and ("title:" + i["title"].strip().lower()) not in used]
+    fresh = [
+        item for item in fresh
+        if not SKIP_TITLE.search(item["title"])
+        and not SKIP_PATH.search(item["link"])
+    ]
     print(f"  candidatos frescos e inéditos: {len(fresh)}")
     # Ranking: mais recente primeiro, com ajuste de "quente" (descoberta
     # sobe, compra/contrato desce); desempate por fonte (NASA/ESA primeiro).
@@ -328,6 +308,21 @@ def main():
         return s
 
     fresh.sort(key=lambda i: (score(i), -weight.get(i["source"], 9)), reverse=True)
+
+    # Examina candidatos fortes e corrige descrições RSS que são menus,
+    # slogans ou texto de navegação, consultando a matéria original.
+    usable = []
+    for item in fresh[:20]:
+        if not is_usable_summary(item["description"]):
+            metadata = article_metadata(item["link"])
+            if metadata["description"]:
+                item["description"] = clean_text(metadata["description"])
+            item["page_image"] = metadata["image"]
+        if is_usable_summary(item["description"]):
+            usable.append(item)
+        else:
+            print(f"  [aviso] resumo descartado por baixa qualidade: {item['title']}")
+    fresh = usable
     chosen, per_source = [], {}
     for it in fresh:
         if len(chosen) >= MAX_ITEMS:
@@ -344,12 +339,17 @@ def main():
     out_items = []
     for it in chosen:
         summary_en = first_sentences(it["description"]) if it["description"] else it["title"]
-        img = it.get("image_feed")
-        if not img:
-            img = og_image(it["link"])
+        img = it.get("image_feed") or it.get("page_image")
         if img and not head_ok_image(img):
-            print(f"  [aviso] imagem rejeitada ({it['source']}): {img}")
+            print(f"  [aviso] imagem RSS rejeitada ({it['source']}): {img}")
             img = None
+        if not img:
+            metadata = article_metadata(it["link"])
+            candidate_image = metadata["image"]
+            if candidate_image and head_ok_image(candidate_image):
+                img = candidate_image
+            elif candidate_image:
+                print(f"  [aviso] imagem OG rejeitada ({it['source']}): {candidate_image}")
         out_items.append({
             "title": translate(it["title"]),
             "title_en": it["title"],

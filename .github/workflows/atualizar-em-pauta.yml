@@ -41,7 +41,10 @@ jobs:
           key: argos-en-pb-v1
       - name: Instalar tradutor offline
         run: |
-          python -m pip install --disable-pip-version-check argostranslate==1.11.0
+          # Instala somente dependências necessárias à inferência; evita puxar
+          # PyTorch/CUDA e componentes de treinamento usados por dependências opcionais.
+          python -m pip install --disable-pip-version-check --no-deps argostranslate==1.11.0
+          python -m pip install --disable-pip-version-check "ctranslate2>=4,<5" "sentencepiece>=0.2,<0.3" "sacremoses>=0.0.53,<0.2" packaging requests regex
           python - <<'PY'
           import argostranslate.package
           import argostranslate.translate

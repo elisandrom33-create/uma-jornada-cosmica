@@ -1,20 +1,30 @@
 {
-  "updated": "2026-12-11T04:20:16Z",
+  "updated": "2026-12-11T10:27:36Z",
   "items": [
     {
-      "title": "Mais de 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "title_en": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "summary": "After a recent count, NASA is proud to report that mais de 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with cientistas on those project teams.",
-      "summary_en": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams.",
+      "title": "Galáxias na Fornalha",
+      "title_en": "APOD: 2026 December 11 – Galaxies in the Furnace",
+      "summary": "A galáxia lenticular gigante NGC 1316, a cerca de 60 milhões de anos-luz na constelação da Fornalha, foi registrada em detalhe pelo Telescópio Espacial Nancy Grace Roman; astrônomos suspeitam de uma colisão com a vizinha menor NGC 1317.",
+      "summary_en": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-      "published_at": "2026-12-10T22:55:00Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=1024&h=576&fit=clip"
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "published_at": "2026-12-11T05:05:00Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=1024&h=676&fit=clip"
     },
     {
-      "title": "'Spaceballs: The Novo One': 20 movie references and callbacks we spotted in the hilarious novo trailer",
+      "title": "Ciclones gêmeos, giros opostos",
+      "title_en": "Twin Cyclones, Opposite Spin",
+      "summary": "Separados pelo equador, os ciclones tropicais Kaani e Bertrand giraram sobre o Oceano Índico como imagens quase espelhadas.",
+      "summary_en": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+      "published_at": "2026-12-11T05:00:00Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_th.jpg?w=720&h=480&fit=clip"
+    },
+    {
+      "title": "'Spaceballs: O Novo': 20 referências e citações que encontramos no hilário novo trailer",
       "title_en": "'Spaceballs: The New One': 20 movie references and callbacks we spotted in the hilarious new trailer",
-      "summary": "The sequel to the 1987 sci-fi spoof has \"Dune\", \"Avatar\", the \"Estrela Wars\" sequels, and more in its sights.",
+      "summary": "A sequência da paródia de ficção científica de 1987 tem 'Duna', 'Avatar', as sequências de 'Star Wars' e muito mais na mira.",
       "summary_en": "The sequel to the 1987 sci-fi spoof has \"Dune\", \"Avatar\", the \"Star Wars\" sequels, and more in its sights.",
       "source": "Space.com",
       "source_url": "https://www.space.com/entertainment/space-movies-shows/spaceballs-the-new-one-20-movie-references-and-callbacks-we-spotted-in-the-hilarious-new-trailer",
@@ -22,9 +32,9 @@
       "image": "https://cdn.mos.cms.futurecdn.net/mihyByFfMQXAmTTfpA6poS-1920-80.jpg"
     },
     {
-      "title": "The mystery of a distant 'dead' galáxia deepens as its cause of death is called into question",
+      "title": "O mistério de uma distante galáxia 'morta' se aprofunda enquanto a causa de sua morte é questionada",
       "title_en": "The mystery of a distant 'dead' galaxy deepens as its cause of death is called into question",
-      "summary": "Astrônomos have descoberto that a distant galáxia \"died\" long before its tempo, ceasing estrela birth while abundant building blocks for growth remained.",
+      "summary": "Astrônomos descobriram que uma galáxia distante 'morreu' muito antes da hora, deixando de formar estrelas enquanto ainda restavam abundantes blocos de construção para o crescimento.",
       "summary_en": "Astronomers have discovered that a distant galaxy \"died\" long before its time, ceasing star birth while abundant building blocks for growth remained.",
       "source": "Space.com",
       "source_url": "https://www.space.com/astronomy/galaxies/the-mystery-of-a-distant-dead-galaxy-deepens-as-its-cause-of-death-is-called-into-question",
@@ -32,24 +42,14 @@
       "image": "https://cdn.mos.cms.futurecdn.net/4RZsexBMCmheS8VNsdppGd-1920-80.png"
     },
     {
-      "title": "Astrônomos descobrir the first known “disappearing planeta”",
+      "title": "Astrônomos descobrem o primeiro 'planeta que desaparece' conhecido",
       "title_en": "Astronomers discover the first known “disappearing planet”",
-      "summary": "Astrônomos have descoberto the first known “disappearing planeta,” a giant, scorching world whose órbita is being dramatically tilted by the gravity of an unseen neighbor.",
+      "summary": "Astrônomos descobriram o primeiro 'planeta que desaparece' conhecido, um mundo gigante e escaldante cuja órbita está sendo dramaticamente inclinada pela gravidade de um vizinho invisível.",
       "summary_en": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor.",
       "source": "ScienceDaily",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
       "published_at": "2026-12-10T12:52:44Z",
       "image": "https://www.sciencedaily.com/images/1920/hot-jupiter-disappearing-planet.webp"
-    },
-    {
-      "title": "NASA’s Estação espacial Research Advances Future Lua, Marte Infrastructure",
-      "title_en": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "summary": "Getting humanos to the Lua and Marte is one challenge. Staying there is another, requiring novo ways to build habitats, manufacture materials, and repair equipment far from Terra.",
-      "summary_en": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "published_at": "2026-12-10T16:30:00Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg"
     }
   ]
 }

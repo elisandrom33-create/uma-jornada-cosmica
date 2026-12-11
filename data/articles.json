@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "Hera vê Dimorphos alinhado a Didymos: dois asteroides que parecem um só",
+      "slug": "hera-didymos-dimorphos-alinhados",
+      "path": "/descobertas/hera-didymos-dimorphos-alinhados.html",
+      "category": "Astronomia",
+      "pilar": 6,
+      "pilar_nome": "DNA, evolução e origem da vida",
+      "summary": "Nas imagens mais recentes da missão Hera, da ESA, a lua Dimorphos, de 151 m, aparece como um monte sobre o asteroide Didymos, de 730 m — mas, na verdade, os dois estão a um quilômetro de distância um do outro no espaço.",
+      "published_at": "2026-12-11",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "ESA — Agência Espacial Europeia — Hera's asteroids glimpsed in alignment",
+          "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment"
+        }
+      ],
+      "image": "https://media.esa.int/global/public/common/misc/2026/12/403063/image-thumb__403063__social_share/b.6699d181.jpg",
+      "alt": "Dimorphos, a pequena lua, diante do asteroide Didymos, na imagem da missão Hera",
+      "caption": "Dimorphos, a lua de 151 m de diâmetro, diante de Didymos, de 730 m, na imagem da câmera da missão Hera, da ESA. Crédito: ESA.",
+      "kicker": "Dimorphos diante de Didymos, com a imagem da Hera e a voz do audiolivro.",
+      "image_source_url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-s-asteroids-glimpsed-in-alignment",
+      "numero_capitulo": 15,
+      "titulo_capitulo": "A longa estrada da evolução",
+      "credit_short": "ESA",
+      "image_license": "ESA",
+      "exclusivo": true
+    },
+    {
       "title": "Chichén Itzá: a serpente de luz que desce a pirâmide no equinócio",
       "slug": "chichen-itza-a-serpente-de-luz-do-equinocio",
       "path": "/descobertas/chichen-itza-a-serpente-de-luz-do-equinocio.html",

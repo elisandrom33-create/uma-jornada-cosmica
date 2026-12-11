@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-10T20:15:21-03:00",
+  "gerado_em": "2026-12-11T20:15:26-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 25,
-    "gratuitas": 22,
-    "exclusivas": 3,
-    "hoje": 2,
+    "total": 28,
+    "gratuitas": 24,
+    "exclusivas": 4,
+    "hoje": 3,
     "por_pilar": {
       "1": {
         "nome": "Mente, consciência e percepção",
@@ -17,7 +17,7 @@
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
-        "total": 3
+        "total": 4
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
@@ -29,7 +29,7 @@
       },
       "6": {
         "nome": "DNA, evolução e origem da vida",
-        "total": 2
+        "total": 3
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
@@ -37,7 +37,7 @@
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 11
+        "total": 12
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T07:30:00-03:00",
+        "proxima_execucao": "2026-12-12T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T07:45:00-03:00",
+        "proxima_execucao": "2026-12-12T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T08:21:00-03:00",
+        "proxima_execucao": "2026-12-12T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -83,7 +83,7 @@
           2,
           4
         ],
-        "proxima_execucao": "2026-12-11T10:41:00-03:00",
+        "proxima_execucao": "2026-12-14T10:41:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T12:00:00-03:00",
+        "proxima_execucao": "2026-12-12T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T12:30:00-03:00",
+        "proxima_execucao": "2026-12-12T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T13:46:00-03:00",
+        "proxima_execucao": "2026-12-12T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T18:00:00-03:00",
+        "proxima_execucao": "2026-12-12T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T18:39:00-03:00",
+        "proxima_execucao": "2026-12-12T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T19:48:00-03:00",
+        "proxima_execucao": "2026-12-12T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-11T20:00:00-03:00",
+        "proxima_execucao": "2026-12-12T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,92 +215,98 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-10T21:40:43Z",
+        "ts": "2026-12-11T21:39:28Z",
         "ciclo": "aquisicao-diaria",
         "status": "ok",
         "slug": null,
-        "titulo": "Aquisição 2026-12-10: 2 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "titulo": "Aquisição 2026-12-11: 3 matéria(s) hoje; lista gratuita 1, assinantes 1",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-10T21:39:32Z",
-        "ciclo": "aquisicao-diaria",
+        "ts": "2026-12-11T21:24:57Z",
+        "ciclo": "newsletter-diaria",
+        "status": "erro",
+        "slug": "chichen-itza-a-serpente-de-luz-do-equinocio, galaxias-na-fornalha",
+        "titulo": "Resumo diário — 2026-12-11",
+        "motivo": "enviado; send_campaign via CLI expirou (timeout 300s) após aprovação, mas job criado no servidor com status queued (verificado 2x); mesmo comportamento de 09/12",
+        "erros": [
+          "TimeoutExpired send_campaign (subprocess 300s)"
+        ]
+      },
+      {
+        "ts": "2026-12-11T15:53:44Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "hera-didymos-dimorphos-alinhados",
+        "titulo": "Hera vê Dimorphos alinhado a Didymos: dois asteroides que parecem um só",
+        "motivo": null,
+        "erros": [
+          "instagram: media_fbid 17966166078253947, lido de volta, sem shortcode na resposta; facebook: https://facebook.com/100068542459739/posts/pfbid09vEPJyaC48KyTkiKro792zQX1MF83SJBSZC3XeJSiLciLLgJHSWQpFkRHp6obTYPl/; threads: https://www.threads.com/@uma_jornada_cosmica/post/Dg0GC0ijtkW (conta @uma_jornada_cosmica, decisão de 10/12 — corpo do cron ainda cita @teafirmaguri); onesignal: HTTP 200, All included players are not subscribed (0 inscritos)"
+        ]
+      },
+      {
+        "ts": "2026-12-11T15:53:44Z",
+        "ciclo": "exclusivo",
+        "status": "erro",
+        "slug": "hera-didymos-dimorphos-alinhados",
+        "titulo": "Hera vê Dimorphos alinhado a Didymos: dois asteroides que parecem um só",
+        "motivo": null,
+        "erros": [
+          "APOD 10/12 (centro da galáxia) já usada pela gratuita de 10/12 — descartada no dedupe; fonte da gratuita de hoje (APOD 11/12) evitada; Threads publish-post expirou após 300s mas o post foi confirmado ao vivo (sem republicar); Facebook: 1ª tentativa interrompida por reinício do serviço sem publicar — confirmada ausência e republicado; push OneSignal HTTP 200 sem inscritos (0 assinantes)"
+        ]
+      },
+      {
+        "ts": "2026-12-11T15:02:24Z",
+        "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": "Aquisição 2026-12-10: 2 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "titulo": "Two Cambridge-led hubs win more than £28m in funding to develop and commercialise secure, resilient networks for the UK",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-10T15:36:17Z",
-        "ciclo": "publicacao",
+        "ts": "2026-12-11T13:47:38Z",
+        "ciclo": "historia",
         "status": "ok",
-        "slug": "galaxia-morta-mais-jovem-gas-alma",
-        "titulo": "A galáxia morta mais jovem já encontrada ainda guarda o combustível das estrelas",
+        "slug": "chichen-itza-a-serpente-de-luz-do-equinocio",
+        "titulo": "Chichén Itzá: a serpente de luz que desce a pirâmide no equinócio",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-10T15:36:03Z",
+        "ts": "2026-12-11T11:33:00Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "galaxia-morta-mais-jovem-gas-alma",
-        "titulo": "A galáxia morta mais jovem já encontrada ainda guarda o combustível das estrelas",
+        "slug": "galaxias-na-fornalha",
+        "titulo": "Galáxias na Fornalha: o Roman fotografa NGC 1316 em colisão com sua vizinha",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-10T15:02:55Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "Venus May Have Once Been Able to Host Life—but Only for a Brief Time Early in Its History, Computer Simulations Suggest",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-10T15:02:33Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "Venus May Have Once Been Able to Host Life—but Only for a Brief Time Early in Its History, Computer Simulations Suggest",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-10T12:33:10Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "centro-da-galaxia-roman",
-        "titulo": "Rumo ao centro da galáxia: o Roman fotografa 300 milhões de estrelas",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-10T12:33:10Z",
+        "ts": "2026-12-11T11:33:00Z",
         "ciclo": "publicacao",
         "status": "ok",
-        "slug": "centro-da-galaxia-roman",
-        "titulo": "Rumo ao centro da galáxia: o Roman fotografa 300 milhões de estrelas",
+        "slug": "galaxias-na-fornalha",
+        "titulo": "Galáxias na Fornalha: o Roman fotografa NGC 1316 em colisão com sua vizinha",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-10T11:22:18Z",
+        "ts": "2026-12-11T11:22:20Z",
         "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+        "titulo": "Zachary Mason’s Fabrications uses short stories to explore the inner lives of advanced artificial intelligence",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-10T03:10:39Z",
+        "ts": "2026-12-10T23:19:25Z",
         "ciclo": "painel-diario",
         "status": "ok",
         "slug": null,
-        "titulo": "Painel 2026-12-10: 23 matérias; 0 assinantes ativos; listas 1/1; livro 3, pacote 0, audiolivro 0; receita R$ 44,70; engajamento zero",
+        "titulo": "Painel 2026-12-10 20:15: 25 matérias (2 hoje); 0 assinantes ativos; listas 1/1; livro 3, pacote 0, audiolivro 0; receita R$ 44,70; engajamento zero",
         "motivo": null,
         "erros": []
       }

@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Galáxias na Fornalha: o Roman fotografa NGC 1316 em colisão com sua vizinha",
+      "slug": "galaxias-na-fornalha",
+      "path": "/descobertas/galaxias-na-fornalha.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "A foto do dia da NASA mostra a galáxia lenticular gigante NGC 1316, a cerca de 60 milhões de anos-luz, na constelação da Fornalha: a imagem do telescópio espacial Roman revela correntes de estrelas em laços e conchas, sinal de que a gigante está colidindo com a vizinha menor NGC 1317 — e de que ela própria já nasceu de uma fusão no passado distante.",
+      "published_at": "2026-12-11",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Galaxies in the Furnace",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg",
+      "alt": "Duas galáxias em fusão na imagem do telescópio espacial Nancy Grace Roman",
+      "caption": "NGC 1316, galáxia lenticular gigante na constelação da Fornalha, na imagem do telescópio espacial Nancy Grace Roman. Crédito: NASA, STScI, Caltech/IPAC; processamento: A. Pagan (STScI), J. DePasquale (STScI), R. Hurt (Caltech/IPAC), D. Fadda (STScI), M. Rizzo (NASA-GSFC).",
+      "kicker": "A colisão de NGC 1316, com a imagem do Roman e a voz do audiolivro.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "NASA, STScI, Caltech/IPAC",
+      "image_license": "NASA, STScI, Caltech/IPAC"
+    },
     {
       "title": "A galáxia morta mais jovem já encontrada ainda guarda o combustível das estrelas",
       "slug": "galaxia-morta-mais-jovem-gas-alma",

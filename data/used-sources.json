@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
     {
       "source": "nasa-news-release",
@@ -105,6 +105,13 @@
       "title": "Gas found in youngest 'dead' galaxy deepens cosmic mystery",
       "used_at": "2026-12-10",
       "slug": "galaxia-morta-mais-jovem-gas-alma"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
+      "title": "Galaxies in the Furnace",
+      "used_at": "2026-12-11",
+      "slug": "galaxias-na-fornalha"
     }
   ]
 }

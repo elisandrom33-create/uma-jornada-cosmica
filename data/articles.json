@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Chichén Itzá: a serpente de luz que desce a pirâmide no equinócio",
+      "slug": "chichen-itza-a-serpente-de-luz-do-equinocio",
+      "path": "/descobertas/chichen-itza-a-serpente-de-luz-do-equinocio.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Na península de Yucatán, no México, a pirâmide de El Castillo foi construída para que, nos equinócios de março e setembro, o sol desenhasse uma serpente descendo sua escadaria norte — um relógio de pedra que funciona há cerca de mil anos.",
+      "published_at": "2026-12-11",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "UNESCO World Heritage Centre — Pre-Hispanic City of Chichen-Itza",
+          "url": "https://whc.unesco.org/en/list/483/"
+        }
+      ],
+      "image": "https://live.staticflickr.com/8745/17223024915_79e8064c51_b.jpg",
+      "alt": "A pirâmide de El Castillo em Chichén Itzá, no México, sob o céu azul",
+      "caption": "El Castillo, a pirâmide de Kukulkan, em Chichén Itzá. Crédito: Arch_Sam, CC BY 2.0, via Openverse.",
+      "kicker": "Duas vezes por ano, o sol poente desenha uma serpente de luz e sombra na escadaria da pirâmide — e a multidão assiste em silêncio.",
+      "image_source_url": "https://www.flickr.com/photos/132084522@N05/17223024915",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "Arch_Sam",
+      "image_license": "CC BY 2.0 — Arch_Sam via Openverse"
+    },
+    {
       "title": "Galáxias na Fornalha: o Roman fotografa NGC 1316 em colisão com sua vizinha",
       "slug": "galaxias-na-fornalha",
       "path": "/descobertas/galaxias-na-fornalha.html",

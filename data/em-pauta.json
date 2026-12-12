@@ -1,10 +1,20 @@
 {
-  "updated": "2026-12-12T04:06:55Z",
+  "updated": "2026-12-12T10:27:17Z",
   "items": [
     {
-      "title": "Aircraft Motion – Newton’s first law",
+      "title": "APOD: A progênie de Faetonte",
+      "title_en": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "summary": "Com base em sua órbita bem medida, o asteroide 3200 Faetonte é reconhecido como a fonte da chuva de meteoros Geminídeas. Nesta foto, seu movimento rápido deixou um rastro curto contra as estrelas, enquanto os meteoros de sua 'progênie' cruzaram a cena — registro feito perto do pico da chuva, em 13 de dezembro de 2017.",
+      "summary_en": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "source": "NASA",
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "published_at": "2026-12-12T05:05:00Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1024&h=694&fit=clip"
+    },
+    {
+      "title": "Movimento de aeronaves — a primeira lei de Newton",
       "title_en": "Aircraft Motion – Newton’s first law",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686.",
+      "summary": "Isaac Newton apresentou suas três leis do movimento no 'Principia Mathematica Philosophiae Naturalis', em 1686.",
       "summary_en": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686.",
       "source": "NASA",
       "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
@@ -12,9 +22,9 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg"
     },
     {
-      "title": "Too frio for meteors? How to make your camera watch the Geminid meteoro shower for you",
+      "title": "Muito frio para meteoros? Como fazer sua câmera observar a chuva de meteoros Geminídeas por você",
       "title_en": "Too cold for meteors? How to make your camera watch the Geminid meteor shower for you",
-      "summary": "The Geminid meteoro shower peaks overnight on Dec. 13–14.",
+      "summary": "A chuva de meteoros Geminídeas atinge o pico na noite de 13 para 14 de dezembro.",
       "summary_en": "The Geminid meteor shower peaks overnight on Dec. 13–14.",
       "source": "Space.com",
       "source_url": "https://www.space.com/stargazing/too-cold-for-meteors-how-to-make-your-camera-watch-the-geminid-meteor-shower-for-you",
@@ -22,19 +32,9 @@
       "image": "https://cdn.mos.cms.futurecdn.net/cbzitVC499hBtmTmU56JiC-1920-80.jpg"
     },
     {
-      "title": "Historical Wind Tunnel Gallery",
-      "title_en": "Historical Wind Tunnel Gallery",
-      "summary": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
-      "summary_en": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
-      "source": "NASA",
-      "source_url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "published_at": "2026-12-11T19:22:28Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg"
-    },
-    {
-      "title": "Hannukah in espaço! NASA astronaut spins a dreidel aboard the Estação Espacial Internacional (video)",
+      "title": "Hanukkah no espaço! Astronauta da NASA gira um dreidel a bordo da Estação Espacial Internacional (vídeo)",
       "title_en": "Hannukah in space! NASA astronaut spins a dreidel aboard the International Space Station (video)",
-      "summary": "Happy Hanukkah!",
+      "summary": "Um astronauta da NASA girou um dreidel a bordo da Estação Espacial Internacional. Feliz Hanukkah!",
       "summary_en": "Happy Hanukkah!",
       "source": "Space.com",
       "source_url": "https://www.space.com/space-exploration/human-spaceflight/hannukah-in-space-nasa-astronaut-spins-a-dreidel-aboard-the-international-space-station-video",
@@ -42,9 +42,9 @@
       "image": "https://cdn.mos.cms.futurecdn.net/KH9o3WvqRGCXcJjgHvVJS3-1920-80.jpg"
     },
     {
-      "title": "Cannabis pode be ruining your sleep without you even realizing it",
+      "title": "A cannabis pode estar prejudicando seu sono sem você perceber",
       "title_en": "Cannabis may be ruining your sleep without you even realizing it",
-      "summary": "Cannabis pode be doing more harm than good for sleep, according to a decades-long estudo that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
+      "summary": "A cannabis pode estar fazendo mais mal do que bem para o sono, segundo um estudo de décadas que associou o uso de maconha a um sono mais fragmentado e menos eficiente. Surpreendentemente, os usuários geralmente não perceberam a queda na qualidade do sono detectada por monitores vestíveis.",
       "summary_en": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
       "source": "ScienceDaily",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",

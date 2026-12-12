@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "A vida misteriosa sob o gelo polar: micróbios resistem ao escuro, ao frio e ao sal",
+      "slug": "vida-misteriosa-sob-o-gelo-polar",
+      "path": "/descobertas/vida-misteriosa-sob-o-gelo-polar.html",
+      "category": "Ciência · Astrobiologia",
+      "pilar": 6,
+      "pilar_nome": "DNA, evolução e origem da vida",
+      "summary": "À primeira vista, a superfície congelada do oceano Ártico parece um deserto vazio. Por dentro, o gelo marinho é um labirinto poroso de canais de salmoura líquida onde bactérias, algas e vírus suportam frio extremo, sal alto e meses de escuridão total — e ajudam os astrobiólogos a pensar onde a vida pode existir nas luas geladas de Júpiter e Saturno.",
+      "published_at": "2026-12-12",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — Meet the mysterious life lurking under the polar ice caps",
+          "url": "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/"
+        }
+      ],
+      "image": "https://static.scientificamerican.com/dam/asset/b23d3293-7d1d-483b-86f3-7b0a91c1975b/Brine-Channel-Knowable.jpg?m=1797022847.707&w=801",
+      "alt": "Parte inferior de um núcleo natural de gelo marinho, mostrando um canal de salmoura, a porção do gelo habitada por micróbios",
+      "caption": "Parte inferior de um núcleo natural de gelo marinho, mostrando um canal de salmoura, a porção do gelo habitada por micróbios. Crédito: Ken Golden",
+      "kicker": "Vida sem luz, no gelo — e a voz do audiolivro.",
+      "image_source_url": "https://www.scientificamerican.com/article/meet-the-mysterious-life-lurking-under-the-polar-ice-caps/",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "Ken Golden",
+      "image_license": "Ken Golden / Knowable Magazine",
+      "exclusivo": true
+    },
+    {
       "title": "Observatório Rubin é inaugurado no Chile: dez anos fotografando o céu do sul",
       "slug": "observatorio-rubin-inaugurado",
       "path": "/descobertas/observatorio-rubin-inaugurado.html",

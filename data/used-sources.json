@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "items": [
     {
       "source": "nasa-news-release",
@@ -126,6 +126,13 @@
       "title": "Hera's asteroids glimpsed in alignment",
       "used_at": "2026-12-11",
       "slug": "hera-didymos-dimorphos-alinhados"
+    },
+    {
+      "source": "noirlab",
+      "id": "https://noirlab.edu/public/news/noirlab2631/",
+      "title": "DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+      "used_at": "2026-12-12",
+      "slug": "observatorio-rubin-inaugurado"
     }
   ]
 }

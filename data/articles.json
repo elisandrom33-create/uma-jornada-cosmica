@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Observatório Rubin é inaugurado no Chile: dez anos fotografando o céu do sul",
+      "slug": "observatorio-rubin-inaugurado",
+      "path": "/descobertas/observatorio-rubin-inaugurado.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "O Observatório Vera C. Rubin foi oficialmente inaugurado em 11 de dezembro de 2026, no Cerro Pachón, no Chile. Com um telescópio de 8,4 metros e a maior câmera digital já construída, ele vai fotografar o céu do sul por dez anos — e já descobriu quase 50 mil asteroides novos.",
+      "published_at": "2026-12-12",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NOIRLab — Observatório Vera C. Rubin — DOE and NSF Mark Inauguration of Vera C. Rubin Observatory in Chile",
+          "url": "https://noirlab.edu/public/news/noirlab2631/"
+        }
+      ],
+      "image": "https://storage.noirlab.edu/media/archives/images/screen/noirlab2631o.jpg",
+      "alt": "Visualização das descobertas de asteroides do Observatório Rubin: milhares de pontos azuis marcam os asteroides do Sistema Solar diante da faixa da Via Láctea",
+      "caption": "Visualização das descobertas de asteroides do Observatório Rubin até 8 de dezembro de 2026: quase 50 mil asteroides novos, incluindo milhares de objetos transnetunianos e troianos de Júpiter. Crédito: NSF–DOE Rubin Observatory / NOIRLab.",
+      "kicker": "Inaugurado no Cerro Pachón, o Rubin já descobriu quase 50 mil asteroides — e o trecho do capítulo 17, narrado no audiolivro.",
+      "image_source_url": "https://noirlab.edu/public/news/noirlab2631/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "NOIRLab",
+      "image_license": "NSF–DOE Rubin Observatory / NOIRLab"
+    },
     {
       "title": "Hera vê Dimorphos alinhado a Didymos: dois asteroides que parecem um só",
       "slug": "hera-didymos-dimorphos-alinhados",

@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-11T20:15:26-03:00",
+  "gerado_em": "2026-12-12T20:15:22-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 28,
-    "gratuitas": 24,
-    "exclusivas": 4,
-    "hoje": 3,
+    "total": 30,
+    "gratuitas": 25,
+    "exclusivas": 5,
+    "hoje": 2,
     "por_pilar": {
       "1": {
         "nome": "Mente, consciência e percepção",
@@ -29,7 +29,7 @@
       },
       "6": {
         "nome": "DNA, evolução e origem da vida",
-        "total": 3
+        "total": 4
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
@@ -37,7 +37,7 @@
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 12
+        "total": 13
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T07:30:00-03:00",
+        "proxima_execucao": "2026-12-13T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T07:45:00-03:00",
+        "proxima_execucao": "2026-12-13T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T08:21:00-03:00",
+        "proxima_execucao": "2026-12-13T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T12:00:00-03:00",
+        "proxima_execucao": "2026-12-13T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T12:30:00-03:00",
+        "proxima_execucao": "2026-12-13T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T13:46:00-03:00",
+        "proxima_execucao": "2026-12-13T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T18:00:00-03:00",
+        "proxima_execucao": "2026-12-13T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T18:39:00-03:00",
+        "proxima_execucao": "2026-12-13T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T19:48:00-03:00",
+        "proxima_execucao": "2026-12-13T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-12T20:00:00-03:00",
+        "proxima_execucao": "2026-12-13T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -163,7 +163,7 @@
         "hora": "10:00",
         "data": "2026-12-12",
         "dias": null,
-        "proxima_execucao": "2026-12-12T10:00:00-03:00",
+        "proxima_execucao": null,
         "status_cron": "ativo"
       },
       {
@@ -173,7 +173,7 @@
         "hora": "18:00",
         "data": "2026-12-12",
         "dias": null,
-        "proxima_execucao": "2026-12-12T18:00:00-03:00",
+        "proxima_execucao": null,
         "status_cron": "ativo"
       }
     ]
@@ -215,98 +215,100 @@
   "saude": {
     "ultimas_execucoes": [
       {
+        "ts": "2026-12-12T21:39:23Z",
+        "ciclo": "aquisicao-diaria",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Aquisição 2026-12-12: 2 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-12T21:01:46Z",
+        "ciclo": "newsletter-diaria",
+        "status": "ok",
+        "slug": "observatorio-rubin-inaugurado",
+        "titulo": "Resumo diário — 2026-12-12",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-12T15:38:11Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "vida-misteriosa-sob-o-gelo-polar",
+        "titulo": "A vida misteriosa sob o gelo polar: micróbios resistem ao escuro, ao frio e ao sal",
+        "motivo": null,
+        "erros": [
+          "facebook: create expirou após 300s; post confirmado ao vivo por listagem (post_id 1488195436808524, 12:36 -03, Público) — sem republicar; link pfbid não retornado pela leitura, registrado o link numérico do post"
+        ]
+      },
+      {
+        "ts": "2026-12-12T15:38:11Z",
+        "ciclo": "exclusivo",
+        "status": "erro",
+        "slug": "vida-misteriosa-sob-o-gelo-polar",
+        "titulo": "A vida misteriosa sob o gelo polar: micróbios resistem ao escuro, ao frio e ao sal",
+        "motivo": null,
+        "erros": [
+          "APOD 12/12 (Phaethon/Geminidas) descartado: tema Geminidas já publicado em 09/12; ESA BepiColombo (10/12) sem trecho no livro (Mercúrio não aparece); ESA Hera 11/12 já usada pela exclusiva de 11/12; Facebook create expirou após 300s mas o post foi confirmado ao vivo (sem republicar); Threads publicado em @uma_jornada_cosmica (decisão de 10/12 — corpo do cron ainda cita @teafirmaguri)"
+        ]
+      },
+      {
+        "ts": "2026-12-12T15:02:10Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Meet the mysterious life lurking under the polar ice caps",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-12T15:01:49Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Meet the mysterious life lurking under the polar ice caps",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-12T11:29:58Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "observatorio-rubin-inaugurado",
+        "titulo": "Observatório Rubin é inaugurado no Chile: dez anos fotografando o céu do sul",
+        "motivo": null,
+        "erros": [
+          "Threads publicado em @uma_jornada_cosmica (decisão de 10/12 — corpo do cron ainda cita @teafirmaguri)"
+        ]
+      },
+      {
+        "ts": "2026-12-12T11:25:12Z",
+        "ciclo": "diario",
+        "status": "erro",
+        "slug": "observatorio-rubin-inaugurado",
+        "titulo": "Observatório Rubin é inaugurado no Chile: dez anos fotografando o céu do sul",
+        "motivo": "commit 1265842ea5ece2521f33fb2290dfb6b03e755f4e",
+        "erros": [
+          "APOD 12/12 (Phaethon/Geminidas) descartado: tema Geminidas já publicado em 09/12; NASA news-release sem release grande hoje (só páginas STEM de aeronáutica)"
+        ]
+      },
+      {
+        "ts": "2026-12-12T11:22:28Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Shower epiphanies are real. Neuroscience explains why they happen",
+        "motivo": null,
+        "erros": []
+      },
+      {
         "ts": "2026-12-11T21:39:28Z",
         "ciclo": "aquisicao-diaria",
         "status": "ok",
         "slug": null,
         "titulo": "Aquisição 2026-12-11: 3 matéria(s) hoje; lista gratuita 1, assinantes 1",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-11T21:24:57Z",
-        "ciclo": "newsletter-diaria",
-        "status": "erro",
-        "slug": "chichen-itza-a-serpente-de-luz-do-equinocio, galaxias-na-fornalha",
-        "titulo": "Resumo diário — 2026-12-11",
-        "motivo": "enviado; send_campaign via CLI expirou (timeout 300s) após aprovação, mas job criado no servidor com status queued (verificado 2x); mesmo comportamento de 09/12",
-        "erros": [
-          "TimeoutExpired send_campaign (subprocess 300s)"
-        ]
-      },
-      {
-        "ts": "2026-12-11T15:53:44Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "hera-didymos-dimorphos-alinhados",
-        "titulo": "Hera vê Dimorphos alinhado a Didymos: dois asteroides que parecem um só",
-        "motivo": null,
-        "erros": [
-          "instagram: media_fbid 17966166078253947, lido de volta, sem shortcode na resposta; facebook: https://facebook.com/100068542459739/posts/pfbid09vEPJyaC48KyTkiKro792zQX1MF83SJBSZC3XeJSiLciLLgJHSWQpFkRHp6obTYPl/; threads: https://www.threads.com/@uma_jornada_cosmica/post/Dg0GC0ijtkW (conta @uma_jornada_cosmica, decisão de 10/12 — corpo do cron ainda cita @teafirmaguri); onesignal: HTTP 200, All included players are not subscribed (0 inscritos)"
-        ]
-      },
-      {
-        "ts": "2026-12-11T15:53:44Z",
-        "ciclo": "exclusivo",
-        "status": "erro",
-        "slug": "hera-didymos-dimorphos-alinhados",
-        "titulo": "Hera vê Dimorphos alinhado a Didymos: dois asteroides que parecem um só",
-        "motivo": null,
-        "erros": [
-          "APOD 10/12 (centro da galáxia) já usada pela gratuita de 10/12 — descartada no dedupe; fonte da gratuita de hoje (APOD 11/12) evitada; Threads publish-post expirou após 300s mas o post foi confirmado ao vivo (sem republicar); Facebook: 1ª tentativa interrompida por reinício do serviço sem publicar — confirmada ausência e republicado; push OneSignal HTTP 200 sem inscritos (0 assinantes)"
-        ]
-      },
-      {
-        "ts": "2026-12-11T15:02:24Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "Two Cambridge-led hubs win more than £28m in funding to develop and commercialise secure, resilient networks for the UK",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-11T13:47:38Z",
-        "ciclo": "historia",
-        "status": "ok",
-        "slug": "chichen-itza-a-serpente-de-luz-do-equinocio",
-        "titulo": "Chichén Itzá: a serpente de luz que desce a pirâmide no equinócio",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-11T11:33:00Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "galaxias-na-fornalha",
-        "titulo": "Galáxias na Fornalha: o Roman fotografa NGC 1316 em colisão com sua vizinha",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-11T11:33:00Z",
-        "ciclo": "publicacao",
-        "status": "ok",
-        "slug": "galaxias-na-fornalha",
-        "titulo": "Galáxias na Fornalha: o Roman fotografa NGC 1316 em colisão com sua vizinha",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-11T11:22:20Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "Zachary Mason’s Fabrications uses short stories to explore the inner lives of advanced artificial intelligence",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-10T23:19:25Z",
-        "ciclo": "painel-diario",
-        "status": "ok",
-        "slug": null,
-        "titulo": "Painel 2026-12-10 20:15: 25 matérias (2 hoje); 0 assinantes ativos; listas 1/1; livro 3, pacote 0, audiolivro 0; receita R$ 44,70; engajamento zero",
         "motivo": null,
         "erros": []
       }

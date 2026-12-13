@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-12T20:15:22-03:00",
+  "gerado_em": "2026-12-13T20:15:35-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 30,
-    "gratuitas": 25,
-    "exclusivas": 5,
+    "total": 32,
+    "gratuitas": 26,
+    "exclusivas": 6,
     "hoje": 2,
     "por_pilar": {
       "1": {
@@ -13,7 +13,7 @@
       },
       "2": {
         "nome": "Espaço, tempo, física e matemática",
-        "total": 1
+        "total": 2
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
@@ -37,7 +37,7 @@
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 13
+        "total": 14
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T07:30:00-03:00",
+        "proxima_execucao": "2026-12-14T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T07:45:00-03:00",
+        "proxima_execucao": "2026-12-14T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T08:21:00-03:00",
+        "proxima_execucao": "2026-12-14T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T12:00:00-03:00",
+        "proxima_execucao": "2026-12-14T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T12:30:00-03:00",
+        "proxima_execucao": "2026-12-14T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T13:46:00-03:00",
+        "proxima_execucao": "2026-12-14T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T18:00:00-03:00",
+        "proxima_execucao": "2026-12-14T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T18:39:00-03:00",
+        "proxima_execucao": "2026-12-14T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T19:48:00-03:00",
+        "proxima_execucao": "2026-12-14T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-13T20:00:00-03:00",
+        "proxima_execucao": "2026-12-14T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,100 +215,95 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-12T21:39:23Z",
+        "ts": "2026-12-13T21:39:19Z",
         "ciclo": "aquisicao-diaria",
         "status": "ok",
         "slug": null,
-        "titulo": "Aquisição 2026-12-12: 2 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "titulo": "Aquisição 2026-12-13: 2 matéria(s) hoje; lista gratuita 1, assinantes 1",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-12T21:01:46Z",
+        "ts": "2026-12-13T21:01:48Z",
         "ciclo": "newsletter-diaria",
         "status": "ok",
-        "slug": "observatorio-rubin-inaugurado",
-        "titulo": "Resumo diário — 2026-12-12",
+        "slug": "geminidas-sobre-telescopios-magic",
+        "titulo": "Resumo diário — 2026-12-13",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-12T15:38:11Z",
+        "ts": "2026-12-13T15:58:16Z",
         "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "vida-misteriosa-sob-o-gelo-polar",
-        "titulo": "A vida misteriosa sob o gelo polar: micróbios resistem ao escuro, ao frio e ao sal",
+        "status": "ok",
+        "slug": "guerra-da-matematica-provas-de-ia",
+        "titulo": "Guerra da matemática: OpenAI publica provas de IA e contesta afirmações da Anthropic",
         "motivo": null,
-        "erros": [
-          "facebook: create expirou após 300s; post confirmado ao vivo por listagem (post_id 1488195436808524, 12:36 -03, Público) — sem republicar; link pfbid não retornado pela leitura, registrado o link numérico do post"
-        ]
+        "erros": []
       },
       {
-        "ts": "2026-12-12T15:38:11Z",
-        "ciclo": "exclusivo",
-        "status": "erro",
-        "slug": "vida-misteriosa-sob-o-gelo-polar",
-        "titulo": "A vida misteriosa sob o gelo polar: micróbios resistem ao escuro, ao frio e ao sal",
+        "ts": "2026-12-13T15:58:13Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "guerra-da-matematica-provas-de-ia",
+        "titulo": "Guerra da matemática: OpenAI publica provas de IA e contesta afirmações da Anthropic",
         "motivo": null,
-        "erros": [
-          "APOD 12/12 (Phaethon/Geminidas) descartado: tema Geminidas já publicado em 09/12; ESA BepiColombo (10/12) sem trecho no livro (Mercúrio não aparece); ESA Hera 11/12 já usada pela exclusiva de 11/12; Facebook create expirou após 300s mas o post foi confirmado ao vivo (sem republicar); Threads publicado em @uma_jornada_cosmica (decisão de 10/12 — corpo do cron ainda cita @teafirmaguri)"
-        ]
+        "erros": []
       },
       {
-        "ts": "2026-12-12T15:02:10Z",
+        "ts": "2026-12-13T15:33:08Z",
+        "ciclo": "publicacao",
+        "status": "ok",
+        "slug": "guerra-da-matematica-provas-de-ia",
+        "titulo": "Guerra da matemática: OpenAI publica provas de IA e contesta afirmações da Anthropic",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-13T15:02:11Z",
         "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": "Meet the mysterious life lurking under the polar ice caps",
+        "titulo": "Math war erupts as OpenAI undercuts Anthropic proof claims",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-12T15:01:49Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "Meet the mysterious life lurking under the polar ice caps",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-12T11:29:58Z",
+        "ts": "2026-12-13T12:03:37Z",
         "ciclo": "compartilhamento",
         "status": "erro",
-        "slug": "observatorio-rubin-inaugurado",
-        "titulo": "Observatório Rubin é inaugurado no Chile: dez anos fotografando o céu do sul",
+        "slug": "geminidas-sobre-telescopios-magic",
+        "titulo": "Geminidas sobre os telescópios MAGIC: meteoros riscam o céu de La Palma",
         "motivo": null,
         "erros": [
+          "facebook: primeira tentativa com a imagem original de 6000 px / 8,1 MB falhou ('image exceeds decoding limits'); republicado com versão reduzida para 1600 px — sem republicar a matéria",
           "Threads publicado em @uma_jornada_cosmica (decisão de 10/12 — corpo do cron ainda cita @teafirmaguri)"
         ]
       },
       {
-        "ts": "2026-12-12T11:25:12Z",
-        "ciclo": "diario",
-        "status": "erro",
-        "slug": "observatorio-rubin-inaugurado",
-        "titulo": "Observatório Rubin é inaugurado no Chile: dez anos fotografando o céu do sul",
-        "motivo": "commit 1265842ea5ece2521f33fb2290dfb6b03e755f4e",
-        "erros": [
-          "APOD 12/12 (Phaethon/Geminidas) descartado: tema Geminidas já publicado em 09/12; NASA news-release sem release grande hoje (só páginas STEM de aeronáutica)"
-        ]
-      },
-      {
-        "ts": "2026-12-12T11:22:28Z",
-        "ciclo": "fontes-expandidas",
+        "ts": "2026-12-13T12:03:37Z",
+        "ciclo": "publicacao",
         "status": "ok",
-        "slug": null,
-        "titulo": "Shower epiphanies are real. Neuroscience explains why they happen",
+        "slug": "geminidas-sobre-telescopios-magic",
+        "titulo": "Geminidas sobre os telescópios MAGIC: meteoros riscam o céu de La Palma",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-11T21:39:28Z",
-        "ciclo": "aquisicao-diaria",
+        "ts": "2026-12-13T11:59:21Z",
+        "ciclo": "em-pauta",
         "status": "ok",
         "slug": null,
-        "titulo": "Aquisição 2026-12-11: 3 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "titulo": null,
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-13T11:22:37Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "Math war erupts as OpenAI undercuts Anthropic proof claims",
         "motivo": null,
         "erros": []
       }

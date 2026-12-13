@@ -147,6 +147,13 @@
       "title": "Geminid Meteors over MAGIC Telescopes",
       "used_at": "2026-12-13",
       "slug": "geminidas-sobre-telescopios-magic"
+    },
+    {
+      "source": "scientific-american",
+      "id": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+      "used_at": "2026-12-13",
+      "slug": "guerra-da-matematica-provas-de-ia"
     }
   ]
 }

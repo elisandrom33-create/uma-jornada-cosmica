@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "Guerra da matemática: OpenAI publica provas de IA e contesta afirmações da Anthropic",
+      "slug": "guerra-da-matematica-provas-de-ia",
+      "path": "/descobertas/guerra-da-matematica-provas-de-ia.html",
+      "category": "Tecnologia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "Cinco dias depois de um matemático da Anthropic afirmar ter resolvido grandes problemas abertos sem mostrar as provas, a OpenAI publicou demonstrações geradas por IA que cobrem vários dos mesmos problemas — algumas já verificadas por matemáticos externos, outras com erros.",
+      "published_at": "2026-12-13",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — Math war erupts as OpenAI undercuts Anthropic proof claims",
+          "url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/"
+        }
+      ],
+      "image": "https://static.scientificamerican.com/dam/asset/6f1ec1b5-f62a-47dc-885a-7e63e791fffb/Circle-math.jpeg?m=1797120607.969&w=1200",
+      "alt": "Padrão circular fractal em dourado e azul sobre fundo escuro",
+      "caption": "Ilustração da Scientific American para a disputa entre OpenAI e Anthropic por provas matemáticas geradas por IA. Crédito: Scientific American.",
+      "kicker": "Provas geradas por IA — e a voz do audiolivro.",
+      "image_source_url": "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "numero_capitulo": 20,
+      "titulo_capitulo": "Números, padrões e o que não muda",
+      "credit_short": "Scientific American",
+      "image_license": "Scientific American",
+      "exclusivo": true
+    },
+    {
       "title": "Geminidas sobre os telescópios MAGIC: meteoros riscam o céu de La Palma",
       "slug": "geminidas-sobre-telescopios-magic",
       "path": "/descobertas/geminidas-sobre-telescopios-magic.html",

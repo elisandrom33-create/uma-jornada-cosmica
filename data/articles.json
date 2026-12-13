@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Geminidas sobre os telescópios MAGIC: meteoros riscam o céu de La Palma",
+      "slug": "geminidas-sobre-telescopios-magic",
+      "path": "/descobertas/geminidas-sobre-telescopios-magic.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "A foto do dia da NASA reúne os meteoros das Geminidas — poeira do asteroide 3200 Faetonte — sobre os telescópios MAGIC e LST-1, em La Palma, que caçam clarões ainda mais breves: os dos raios gama. A chuva está ativa nesta semana, com pico na noite de 13 para 14 de dezembro.",
+      "published_at": "2026-12-13",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Geminid Meteors over MAGIC Telescopes",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
+      "alt": "Meteoros das Geminidas riscam o céu noturno sobre as antenas dos telescópios MAGIC e LST-1, em La Palma, com a faixa da Via Láctea ao fundo",
+      "caption": "Meteoros das Geminidas sobre os telescópios MAGIC e LST-1, na ilha de La Palma, na Espanha. Crédito: Marcin Rosadziński.",
+      "kicker": "As Geminidas no pico — e a voz do audiolivro.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "Marcin Rosadziński",
+      "image_license": "Marcin Rosadziński — APOD/NASA"
+    },
     {
       "title": "A vida misteriosa sob o gelo polar: micróbios resistem ao escuro, ao frio e ao sal",
       "slug": "vida-misteriosa-sob-o-gelo-polar",

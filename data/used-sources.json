@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {
       "source": "nasa-news-release",
@@ -140,6 +140,13 @@
       "title": "Meet the mysterious life lurking under the polar ice caps",
       "used_at": "2026-12-12",
       "slug": "vida-misteriosa-sob-o-gelo-polar"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+      "title": "Geminid Meteors over MAGIC Telescopes",
+      "used_at": "2026-12-13",
+      "slug": "geminidas-sobre-telescopios-magic"
     }
   ]
 }

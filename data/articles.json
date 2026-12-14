@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Asas da nebulosa da Gaivota: duas asas, duas gerações de supernovas",
+      "slug": "asas-da-nebulosa-da-gaivota",
+      "path": "/descobertas/asas-da-nebulosa-da-gaivota.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "A foto do dia da NASA mostra a nebulosa da Gaivota com dois pares de asas: as amarelas, mais famosas, nascidas de uma colisão que forma estrelas, e um par vermelho bem mais amplo, do brilho do hidrogênio, provavelmente erguido por supernovas de milhões de anos atrás.",
+      "published_at": "2026-12-14",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Wings of the Seagull Nebula",
+          "url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
+      "alt": "Nebulosa da Gaivota em exposição profunda e ampla: asas amarelas na parte superior e asas vermelhas muito mais extensas ao redor, com a nebulosa azul do Capacete de Thor no canto inferior direito",
+      "caption": "A nebulosa da Gaivota (Sh2-296) em exposição profunda e ampla, com o par de asas vermelhas do hidrogênio e, no canto inferior direito, em azul, a nebulosa do Capacete de Thor (NGC 2359). Crédito: Yaguang Wan.",
+      "kicker": "Duas asas, duas gerações de supernovas — e a voz do audiolivro.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "Yaguang Wan",
+      "image_license": "Yaguang Wan — APOD/NASA"
+    },
     {
       "title": "Guerra da matemática: OpenAI publica provas de IA e contesta afirmações da Anthropic",
       "slug": "guerra-da-matematica-provas-de-ia",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "items": [
     {
       "source": "nasa-news-release",
@@ -154,6 +154,13 @@
       "title": "Math war erupts as OpenAI undercuts Anthropic proof claims",
       "used_at": "2026-12-13",
       "slug": "guerra-da-matematica-provas-de-ia"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "title": "Wings of the Seagull Nebula",
+      "used_at": "2026-12-14",
+      "slug": "asas-da-nebulosa-da-gaivota"
     }
   ]
 }

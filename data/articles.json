@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "Mar quente na Califórnia: El Niño empilha calor e quebra recordes na costa",
+      "slug": "mar-quente-california-el-nino",
+      "path": "/descobertas/mar-quente-california-el-nino.html",
+      "category": "Oceanos",
+      "pilar": 7,
+      "pilar_nome": "Oceanos, natureza e planeta",
+      "summary": "A chegada de um El Niño fortalecido, somada a uma onda de calor marinha monitorada desde dezembro de 2025, empurrou as temperaturas da superfície do mar a recordes no outono de 2026 — e aqueceu a coluna d'água inteira.",
+      "published_at": "2026-12-14",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA Earth Observatory — Record Heat in California’s Coastal Waters",
+          "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/record-heat-in-california%E2%80%99s-coastal-waters/marineheatwave_mur_20261209.jpg",
+      "alt": "Mapa de anomalias de temperatura da superfície do mar em 9 de dezembro de 2026, com as áreas em vermelho mais escuro mais de 9 graus Fahrenheit (5 graus Celsius) acima da média ao longo da costa da Califórnia",
+      "caption": "Anomalias de temperatura da superfície do mar em 9 de dezembro de 2026, a partir de dados do projeto MUR (Multiscale Ultrahigh Resolution). Crédito: NASA Earth Observatory, imagem de Lauren Dauphin.",
+      "kicker": "Calor recorde na superfície, aquecimento em profundidade — e a voz do audiolivro.",
+      "image_source_url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "NASA Earth Observatory",
+      "image_license": "NASA Earth Observatory — projeto MUR (Multiscale Ultrahigh Resolution Sea Surface Temperature)",
+      "exclusivo": true
+    },
+    {
       "title": "Os maias e o zero: a conchinha que aprendeu a contar o nada",
       "slug": "maias-e-o-zero",
       "path": "/descobertas/maias-e-o-zero.html",

@@ -168,6 +168,13 @@
       "title": "Zero",
       "used_at": "2026-12-14",
       "slug": "maias-e-o-zero"
+    },
+    {
+      "source": "nasa-news-release",
+      "id": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "title": "Record Heat in California’s Coastal Waters",
+      "used_at": "2026-12-14",
+      "slug": "mar-quente-california-el-nino"
     }
   ]
 }

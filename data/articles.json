@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Os maias e o zero: a conchinha que aprendeu a contar o nada",
+      "slug": "maias-e-o-zero",
+      "path": "/descobertas/maias-e-o-zero.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Os maias desenvolveram por conta própria um sistema posicional com um símbolo para o zero — uma concha desenhada nas inscrições de calendário, provavelmente entre os séculos IV e V. A ideia de que a ausência também conta, que Téo vê numa tábua em Chichén Itzá.",
+      "published_at": "2026-12-14",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Encyclopaedia Britannica — Zero",
+          "url": "https://www.britannica.com/science/zero-mathematics"
+        }
+      ],
+      "image": "https://live.staticflickr.com/760/33048969432_7a358b5a2e_b.jpg",
+      "alt": "Página do Códice de Dresden, manuscrito maia com tabelas de calendário e glifos",
+      "caption": "O Códice de Dresden, manuscrito maia de tabelas calendáricas. Crédito: Chris Protopapas, domínio público (PDM), via Openverse.",
+      "kicker": "No fim da fileira de pontos e barras, uma conchinha desenhada com cuidado — e a ideia de que a ausência também conta.",
+      "image_source_url": "https://www.flickr.com/photos/7448869@N03/33048969432",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "Chris Protopapas",
+      "image_license": "Domínio público (PDM) — Chris Protopapas via Openverse"
+    },
+    {
       "title": "Asas da nebulosa da Gaivota: duas asas, duas gerações de supernovas",
       "slug": "asas-da-nebulosa-da-gaivota",
       "path": "/descobertas/asas-da-nebulosa-da-gaivota.html",

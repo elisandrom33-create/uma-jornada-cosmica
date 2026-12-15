@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-13T20:15:35-03:00",
+  "gerado_em": "2026-12-14T20:15:19-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 32,
-    "gratuitas": 26,
-    "exclusivas": 6,
-    "hoje": 2,
+    "total": 35,
+    "gratuitas": 28,
+    "exclusivas": 7,
+    "hoje": 3,
     "por_pilar": {
       "1": {
         "nome": "Mente, consciência e percepção",
@@ -17,7 +17,7 @@
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
-        "total": 4
+        "total": 5
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
@@ -33,11 +33,11 @@
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
-        "total": 2
+        "total": 3
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 14
+        "total": 15
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T07:30:00-03:00",
+        "proxima_execucao": "2026-12-15T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T07:45:00-03:00",
+        "proxima_execucao": "2026-12-15T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T08:21:00-03:00",
+        "proxima_execucao": "2026-12-15T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -83,7 +83,7 @@
           2,
           4
         ],
-        "proxima_execucao": "2026-12-14T10:41:00-03:00",
+        "proxima_execucao": "2026-12-16T10:41:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T12:00:00-03:00",
+        "proxima_execucao": "2026-12-15T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T12:30:00-03:00",
+        "proxima_execucao": "2026-12-15T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T13:46:00-03:00",
+        "proxima_execucao": "2026-12-15T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T18:00:00-03:00",
+        "proxima_execucao": "2026-12-15T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T18:39:00-03:00",
+        "proxima_execucao": "2026-12-15T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T19:48:00-03:00",
+        "proxima_execucao": "2026-12-15T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-14T20:00:00-03:00",
+        "proxima_execucao": "2026-12-15T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,95 +215,95 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-13T21:39:19Z",
+        "ts": "2026-12-14T21:39:25Z",
         "ciclo": "aquisicao-diaria",
         "status": "ok",
         "slug": null,
-        "titulo": "Aquisição 2026-12-13: 2 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "titulo": "Aquisição 2026-12-14: 3 matéria(s) hoje; lista gratuita 1, assinantes 1",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-13T21:01:48Z",
+        "ts": "2026-12-14T21:37:12Z",
         "ciclo": "newsletter-diaria",
-        "status": "ok",
-        "slug": "geminidas-sobre-telescopios-magic",
-        "titulo": "Resumo diário — 2026-12-13",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-13T15:58:16Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "guerra-da-matematica-provas-de-ia",
-        "titulo": "Guerra da matemática: OpenAI publica provas de IA e contesta afirmações da Anthropic",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-13T15:58:13Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "guerra-da-matematica-provas-de-ia",
-        "titulo": "Guerra da matemática: OpenAI publica provas de IA e contesta afirmações da Anthropic",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-13T15:33:08Z",
-        "ciclo": "publicacao",
-        "status": "ok",
-        "slug": "guerra-da-matematica-provas-de-ia",
-        "titulo": "Guerra da matemática: OpenAI publica provas de IA e contesta afirmações da Anthropic",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-13T15:02:11Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "Math war erupts as OpenAI undercuts Anthropic proof claims",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-13T12:03:37Z",
-        "ciclo": "compartilhamento",
         "status": "erro",
-        "slug": "geminidas-sobre-telescopios-magic",
-        "titulo": "Geminidas sobre os telescópios MAGIC: meteoros riscam o céu de La Palma",
-        "motivo": null,
+        "slug": "maias-e-o-zero, asas-da-nebulosa-da-gaivota",
+        "titulo": "Resumo diário — 2026-12-14",
+        "motivo": "Parou no passo de envio: send_campaign aguarda aprovação do usuário (cartão pendente desde 2026-12-14T21:01:19Z); sessão do script encerrou antes da conclusão e nenhum runlog foi gravado pelo script. Rascunho criado e verificado (audiência só lista gratuita T8MAJh, excluídos vazios); estimativa de destinatários devolveu 404 na releitura. NÃO reexecutar o script (duplicaria template/campanha) — aprovar o cartão pendente ou enviar o rascunho 01M9V5PWHDKWMSRZG8EKM4AJCV pela UI do Klaviyo.",
         "erros": [
-          "facebook: primeira tentativa com a imagem original de 6000 px / 8,1 MB falhou ('image exceeds decoding limits'); republicado com versão reduzida para 1600 px — sem republicar a matéria",
-          "Threads publicado em @uma_jornada_cosmica (decisão de 10/12 — corpo do cron ainda cita @teafirmaguri)"
+          "send_campaign aguardando aprovação pendente",
+          "get_campaign_recipient_estimation 404 (no results)"
         ]
       },
       {
-        "ts": "2026-12-13T12:03:37Z",
-        "ciclo": "publicacao",
+        "ts": "2026-12-14T15:19:48Z",
+        "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "geminidas-sobre-telescopios-magic",
-        "titulo": "Geminidas sobre os telescópios MAGIC: meteoros riscam o céu de La Palma",
+        "slug": "mar-quente-california-el-nino",
+        "titulo": "Mar quente na Califórnia: El Niño empilha calor e quebra recordes na costa",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-13T11:59:21Z",
-        "ciclo": "em-pauta",
+        "ts": "2026-12-14T15:19:48Z",
+        "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": null,
-        "titulo": null,
+        "slug": "mar-quente-california-el-nino",
+        "titulo": "Mar quente na Califórnia: El Niño empilha calor e quebra recordes na costa",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-13T11:22:37Z",
+        "ts": "2026-12-14T15:19:48Z",
+        "ciclo": "exclusivo",
+        "status": "ok",
+        "slug": "mar-quente-california-el-nino",
+        "titulo": "Mar quente na Califórnia: El Niño empilha calor e quebra recordes na costa",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-14T15:02:26Z",
         "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": "Math war erupts as OpenAI undercuts Anthropic proof claims",
+        "titulo": "Shirley Jackson Wrote Some of the Most Disturbing, Beloved Tales of the 20th Century. The Only Recording of Her Voice That Still Exists Is a Reading of Two Chilling Short Stories",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-14T13:45:15Z",
+        "ciclo": "historia",
+        "status": "ok",
+        "slug": "maias-e-o-zero",
+        "titulo": "Os maias e o zero: a conchinha que aprendeu a contar o nada",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-14T12:15:23Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "asas-da-nebulosa-da-gaivota",
+        "titulo": "Asas da nebulosa da Gaivota: duas asas, duas gerações de supernovas",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-14T12:15:23Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "asas-da-nebulosa-da-gaivota",
+        "titulo": "Asas da nebulosa da Gaivota: duas asas, duas gerações de supernovas",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-14T12:15:23Z",
+        "ciclo": "diario",
+        "status": "ok",
+        "slug": "asas-da-nebulosa-da-gaivota",
+        "titulo": "Wings of the Seagull Nebula",
         "motivo": null,
         "erros": []
       }

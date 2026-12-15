@@ -182,6 +182,13 @@
       "title": "Filaments on the Rotating Sun",
       "used_at": "2026-12-15",
       "slug": "filamentos-no-sol-em-rotacao"
+    },
+    {
+      "source": "nasa-news-release",
+      "id": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "used_at": "2026-12-15",
+      "slug": "lado-escuro-formacao-de-estrelas-hubble"
     }
   ]
 }

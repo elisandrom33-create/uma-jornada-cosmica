@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "O lado escuro da formação de estrelas: o Hubble vê berçários escondidos na poeira",
+      "slug": "lado-escuro-formacao-de-estrelas-hubble",
+      "path": "/descobertas/lado-escuro-formacao-de-estrelas-hubble.html",
+      "category": "Astronomia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "O Hubble mostra a Nebulosa do Saco de Carvão do Norte, na constelação do Cisne: uma nebulosa de absorção visível pela ausência de luz, onde pequenos glóbulos densos de gás e poeira — os frEGGs — guardam estrelas jovens em formação, revelados pela radiação ultravioleta de estrelas massivas vizinhas.",
+      "published_at": "2026-12-15",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Hubble — Hubble Reveals the Darker Side of Star Formation",
+          "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/nebulae/absorption/Hubble_NorthernCoalsack_potm2612a.jpg?w=2048&h=2048&fit=clip",
+      "alt": "Nebulosa escura de poeira na constelação do Cisne, com duas estrelas brilhantes e pequenos glóbulos de gás e poeira ao redor, revelados pela radiação ultravioleta.",
+      "caption": "A Nebulosa do Saco de Carvão do Norte, uma nebulosa de absorção visível não por emitir luz, mas pela ausência dela. Crédito: NASA, ESA/Hubble e R. Sahai.",
+      "kicker": "Berçários de estrelas escondidos na poeira escura — e a voz do audiolivro na origem do carbono.",
+      "image_source_url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
+      "numero_capitulo": 13,
+      "titulo_capitulo": "Dentro do átomo",
+      "credit_short": "NASA, ESA/Hubble e R. Sahai",
+      "image_license": "NASA, ESA/Hubble e R. Sahai",
+      "exclusivo": true
+    },
+    {
       "title": "Filamentos no Sol em rotação: por que o astro parece uma bola de tênis felpuda",
       "slug": "filamentos-no-sol-em-rotacao",
       "path": "/descobertas/filamentos-no-sol-em-rotacao.html",

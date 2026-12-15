@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-14T20:15:19-03:00",
+  "gerado_em": "2026-12-15T20:15:27-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 35,
-    "gratuitas": 28,
-    "exclusivas": 7,
-    "hoje": 3,
+    "total": 37,
+    "gratuitas": 29,
+    "exclusivas": 8,
+    "hoje": 2,
     "por_pilar": {
       "1": {
         "nome": "Mente, consciência e percepção",
@@ -13,7 +13,7 @@
       },
       "2": {
         "nome": "Espaço, tempo, física e matemática",
-        "total": 2
+        "total": 3
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
@@ -37,7 +37,7 @@
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 15
+        "total": 16
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T07:30:00-03:00",
+        "proxima_execucao": "2026-12-16T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T07:45:00-03:00",
+        "proxima_execucao": "2026-12-16T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T08:21:00-03:00",
+        "proxima_execucao": "2026-12-16T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T12:00:00-03:00",
+        "proxima_execucao": "2026-12-16T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T12:30:00-03:00",
+        "proxima_execucao": "2026-12-16T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T13:46:00-03:00",
+        "proxima_execucao": "2026-12-16T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T18:00:00-03:00",
+        "proxima_execucao": "2026-12-16T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T18:39:00-03:00",
+        "proxima_execucao": "2026-12-16T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T19:48:00-03:00",
+        "proxima_execucao": "2026-12-16T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-15T20:00:00-03:00",
+        "proxima_execucao": "2026-12-16T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,95 +215,98 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-14T21:39:25Z",
+        "ts": "2026-12-15T21:39:27Z",
         "ciclo": "aquisicao-diaria",
         "status": "ok",
         "slug": null,
-        "titulo": "Aquisição 2026-12-14: 3 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "titulo": "Aquisição 2026-12-15: 2 matéria(s) hoje; lista gratuita 1, assinantes 1",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-14T21:37:12Z",
+        "ts": "2026-12-15T21:36:52Z",
         "ciclo": "newsletter-diaria",
         "status": "erro",
-        "slug": "maias-e-o-zero, asas-da-nebulosa-da-gaivota",
-        "titulo": "Resumo diário — 2026-12-14",
-        "motivo": "Parou no passo de envio: send_campaign aguarda aprovação do usuário (cartão pendente desde 2026-12-14T21:01:19Z); sessão do script encerrou antes da conclusão e nenhum runlog foi gravado pelo script. Rascunho criado e verificado (audiência só lista gratuita T8MAJh, excluídos vazios); estimativa de destinatários devolveu 404 na releitura. NÃO reexecutar o script (duplicaria template/campanha) — aprovar o cartão pendente ou enviar o rascunho 01M9V5PWHDKWMSRZG8EKM4AJCV pela UI do Klaviyo.",
+        "slug": "filamentos-no-sol-em-rotacao",
+        "titulo": "Resumo diário — 2026-12-15",
+        "motivo": "Parou no passo de envio: send_campaign aguarda aprovação do usuário (cartão pendente connector-attempt-73b6c258d1392e7c27693710b8bb63fae348d7e1291e890acc9562922d20ceaf, desde 2026-12-15T21:01:22Z); sessão do script encerrou antes da conclusão e nenhum runlog foi gravado pelo script. Rascunho criado e verificado (audiência só lista gratuita T8MAJh, excluídos vazios). NÃO reexecutar o script (duplicaria template/campanha) — aprovar o cartão pendente ou enviar o rascunho 01M9XR3MGAC08ABZA5BTT8GCCF pela UI do Klaviyo. Mesmo padrão de 14/12.",
         "erros": [
-          "send_campaign aguardando aprovação pendente",
-          "get_campaign_recipient_estimation 404 (no results)"
+          "send_campaign aguardando aprovação pendente"
         ]
       },
       {
-        "ts": "2026-12-14T15:19:48Z",
+        "ts": "2026-12-15T15:11:02Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "mar-quente-california-el-nino",
-        "titulo": "Mar quente na Califórnia: El Niño empilha calor e quebra recordes na costa",
+        "slug": "lado-escuro-formacao-de-estrelas-hubble",
+        "titulo": "O lado escuro da formação de estrelas: o Hubble vê berçários escondidos na poeira",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-14T15:19:48Z",
+        "ts": "2026-12-15T15:11:02Z",
         "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "mar-quente-california-el-nino",
-        "titulo": "Mar quente na Califórnia: El Niño empilha calor e quebra recordes na costa",
+        "status": "erro",
+        "slug": "lado-escuro-formacao-de-estrelas-hubble",
+        "titulo": "O lado escuro da formação de estrelas: o Hubble vê berçários escondidos na poeira",
         "motivo": null,
-        "erros": []
+        "erros": [
+          "Threads publicado em @teafirmaguri conforme o corpo deste cron; a matéria gratuita de hoje foi em @uma_jornada_cosmica (decisão de 10/12 registrada no runlog) — confirmar qual conta vale para as próximas"
+        ]
       },
       {
-        "ts": "2026-12-14T15:19:48Z",
+        "ts": "2026-12-15T15:11:02Z",
         "ciclo": "exclusivo",
         "status": "ok",
-        "slug": "mar-quente-california-el-nino",
-        "titulo": "Mar quente na Califórnia: El Niño empilha calor e quebra recordes na costa",
+        "slug": "lado-escuro-formacao-de-estrelas-hubble",
+        "titulo": "O lado escuro da formação de estrelas: o Hubble vê berçários escondidos na poeira",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-14T15:02:26Z",
+        "ts": "2026-12-15T15:02:00Z",
         "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": "Shirley Jackson Wrote Some of the Most Disturbing, Beloved Tales of the 20th Century. The Only Recording of Her Voice That Still Exists Is a Reading of Two Chilling Short Stories",
+        "titulo": "As A.I. Races Through Famous Unsolved Math Problems, Young Researchers Worry They'll Be Sacrificed to the Spectacle",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-14T13:45:15Z",
-        "ciclo": "historia",
-        "status": "ok",
-        "slug": "maias-e-o-zero",
-        "titulo": "Os maias e o zero: a conchinha que aprendeu a contar o nada",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-14T12:15:23Z",
+        "ts": "2026-12-15T13:13:20Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "asas-da-nebulosa-da-gaivota",
-        "titulo": "Asas da nebulosa da Gaivota: duas asas, duas gerações de supernovas",
+        "slug": "filamentos-no-sol-em-rotacao",
+        "titulo": "Filamentos no Sol em rotação: por que o astro parece uma bola de tênis felpuda",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-14T12:15:23Z",
+        "ts": "2026-12-15T13:13:20Z",
         "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "filamentos-no-sol-em-rotacao",
+        "titulo": "Filamentos no Sol em rotação: por que o astro parece uma bola de tênis felpuda",
+        "motivo": null,
+        "erros": [
+          "Threads publicado em @uma_jornada_cosmica (decisão de 10/12 — corpo do cron ainda cita @teafirmaguri)"
+        ]
+      },
+      {
+        "ts": "2026-12-15T13:13:20Z",
+        "ciclo": "publicacao",
         "status": "ok",
-        "slug": "asas-da-nebulosa-da-gaivota",
-        "titulo": "Asas da nebulosa da Gaivota: duas asas, duas gerações de supernovas",
+        "slug": "filamentos-no-sol-em-rotacao",
+        "titulo": "Filamentos no Sol em rotação: por que o astro parece uma bola de tênis felpuda",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-14T12:15:23Z",
+        "ts": "2026-12-15T13:13:20Z",
         "ciclo": "diario",
         "status": "ok",
-        "slug": "asas-da-nebulosa-da-gaivota",
-        "titulo": "Wings of the Seagull Nebula",
+        "slug": "filamentos-no-sol-em-rotacao",
+        "titulo": "Filaments on the Rotating Sun",
         "motivo": null,
         "erros": []
       }

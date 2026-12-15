@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Filamentos no Sol em rotação: por que o astro parece uma bola de tênis felpuda",
+      "slug": "filamentos-no-sol-em-rotacao",
+      "path": "/descobertas/filamentos-no-sol-em-rotacao.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "A foto do dia da NASA é um mosaico de 12 dias da superfície solar em luz de hidrogênio: filamentos frios e escuros, esticados pela rotação diferencial — o equador gira em 25 dias, os polos em 35 —, cisalham o plasma e torcem os campos magnéticos que alimentam flares e erupções.",
+      "published_at": "2026-12-15",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Filaments on the Rotating Sun",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg",
+      "alt": "O Sol ocupa quase toda a imagem. Fitas claras e difusas cobrem a superfície e se esticam para a direita; a fileira de fitas acima e abaixo do equador faz o astro parecer uma bola de tênis.",
+      "caption": "O Sol em imagem de luz de hidrogênio, mosaico de 12 dias de maio de 2026 com o brilho invertido para destacar os filamentos mais frios da cromosfera. Crédito: Alessandro Ravagnin (Unione Astrofili Italiani), via APOD/NASA.",
+      "kicker": "Filamentos esticados pela rotação diferencial — e a voz do audiolivro na superfície do Sol.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "numero_capitulo": 18,
+      "titulo_capitulo": "O espaço e o tempo",
+      "credit_short": "Alessandro Ravagnin",
+      "image_license": "Alessandro Ravagnin — APOD/NASA"
+    },
     {
       "title": "Mar quente na Califórnia: El Niño empilha calor e quebra recordes na costa",
       "slug": "mar-quente-california-el-nino",

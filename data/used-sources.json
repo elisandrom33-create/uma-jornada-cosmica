@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "items": [
     {
       "source": "nasa-news-release",
@@ -175,6 +175,13 @@
       "title": "Record Heat in California’s Coastal Waters",
       "used_at": "2026-12-14",
       "slug": "mar-quente-california-el-nino"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "title": "Filaments on the Rotating Sun",
+      "used_at": "2026-12-15",
+      "slug": "filamentos-no-sol-em-rotacao"
     }
   ]
 }

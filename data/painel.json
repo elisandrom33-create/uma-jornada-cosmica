@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-15T20:15:27-03:00",
+  "gerado_em": "2026-12-16T20:15:19-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 37,
-    "gratuitas": 29,
-    "exclusivas": 8,
-    "hoje": 2,
+    "total": 40,
+    "gratuitas": 31,
+    "exclusivas": 9,
+    "hoje": 3,
     "por_pilar": {
       "1": {
         "nome": "Mente, consciência e percepção",
@@ -13,7 +13,7 @@
       },
       "2": {
         "nome": "Espaço, tempo, física e matemática",
-        "total": 3
+        "total": 4
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
@@ -21,7 +21,7 @@
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
-        "total": 3
+        "total": 4
       },
       "5": {
         "nome": "Tecnologia e humanidade",
@@ -37,7 +37,7 @@
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 16
+        "total": 17
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T07:30:00-03:00",
+        "proxima_execucao": "2026-12-17T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T07:45:00-03:00",
+        "proxima_execucao": "2026-12-17T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T08:21:00-03:00",
+        "proxima_execucao": "2026-12-17T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -83,7 +83,7 @@
           2,
           4
         ],
-        "proxima_execucao": "2026-12-16T10:41:00-03:00",
+        "proxima_execucao": "2026-12-18T10:41:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T12:00:00-03:00",
+        "proxima_execucao": "2026-12-17T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T12:30:00-03:00",
+        "proxima_execucao": "2026-12-17T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T13:46:00-03:00",
+        "proxima_execucao": "2026-12-17T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T18:00:00-03:00",
+        "proxima_execucao": "2026-12-17T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T18:39:00-03:00",
+        "proxima_execucao": "2026-12-17T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T19:48:00-03:00",
+        "proxima_execucao": "2026-12-17T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-16T20:00:00-03:00",
+        "proxima_execucao": "2026-12-17T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,98 +215,101 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-15T21:39:27Z",
+        "ts": "2026-12-16T21:39:20Z",
         "ciclo": "aquisicao-diaria",
         "status": "ok",
         "slug": null,
-        "titulo": "Aquisição 2026-12-15: 2 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "titulo": "Aquisição 2026-12-16: 3 matéria(s) hoje; lista gratuita 1, assinantes 1",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-15T21:36:52Z",
-        "ciclo": "newsletter-diaria",
-        "status": "erro",
-        "slug": "filamentos-no-sol-em-rotacao",
-        "titulo": "Resumo diário — 2026-12-15",
-        "motivo": "Parou no passo de envio: send_campaign aguarda aprovação do usuário (cartão pendente connector-attempt-73b6c258d1392e7c27693710b8bb63fae348d7e1291e890acc9562922d20ceaf, desde 2026-12-15T21:01:22Z); sessão do script encerrou antes da conclusão e nenhum runlog foi gravado pelo script. Rascunho criado e verificado (audiência só lista gratuita T8MAJh, excluídos vazios). NÃO reexecutar o script (duplicaria template/campanha) — aprovar o cartão pendente ou enviar o rascunho 01M9XR3MGAC08ABZA5BTT8GCCF pela UI do Klaviyo. Mesmo padrão de 14/12.",
-        "erros": [
-          "send_campaign aguardando aprovação pendente"
-        ]
-      },
-      {
-        "ts": "2026-12-15T15:11:02Z",
+        "ts": "2026-12-16T15:55:18Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "lado-escuro-formacao-de-estrelas-hubble",
-        "titulo": "O lado escuro da formação de estrelas: o Hubble vê berçários escondidos na poeira",
+        "slug": "hubble-captura-estrela-explodindo-supernova",
+        "titulo": "O Hubble captura uma estrela que explode: a supernova 2023ONO e a medida da expansão do universo",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-15T15:11:02Z",
+        "ts": "2026-12-16T15:55:18Z",
         "ciclo": "compartilhamento",
         "status": "erro",
-        "slug": "lado-escuro-formacao-de-estrelas-hubble",
-        "titulo": "O lado escuro da formação de estrelas: o Hubble vê berçários escondidos na poeira",
+        "slug": "hubble-captura-estrela-explodindo-supernova",
+        "titulo": "O Hubble captura uma estrela que explode: a supernova 2023ONO e a medida da expansão do universo",
         "motivo": null,
         "erros": [
-          "Threads publicado em @teafirmaguri conforme o corpo deste cron; a matéria gratuita de hoje foi em @uma_jornada_cosmica (decisão de 10/12 registrada no runlog) — confirmar qual conta vale para as próximas"
+          "Facebook: sessão local caiu durante o create; post verificado na página por releitura (object_id 1492663523028382, publicado 2026-12-16T15:39:58Z), sem permalink na leitura — link não registrado, post não duplicado",
+          "Threads: publish-post estourou timeout local de 180s; post verificado no perfil por releitura, sem duplicar"
         ]
       },
       {
-        "ts": "2026-12-15T15:11:02Z",
+        "ts": "2026-12-16T15:55:18Z",
         "ciclo": "exclusivo",
-        "status": "ok",
-        "slug": "lado-escuro-formacao-de-estrelas-hubble",
-        "titulo": "O lado escuro da formação de estrelas: o Hubble vê berçários escondidos na poeira",
+        "status": "erro",
+        "slug": "hubble-captura-estrela-explodindo-supernova",
+        "titulo": "O Hubble captura uma estrela que explode: a supernova 2023ONO e a medida da expansão do universo",
         "motivo": null,
-        "erros": []
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
+        ]
       },
       {
-        "ts": "2026-12-15T15:02:00Z",
+        "ts": "2026-12-16T15:02:13Z",
         "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": "As A.I. Races Through Famous Unsolved Math Problems, Young Researchers Worry They'll Be Sacrificed to the Spectacle",
+        "titulo": "Scientists discover first new U.S. land mammal in eight decades",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-15T13:13:20Z",
+        "ts": "2026-12-16T13:45:54Z",
+        "ciclo": "historia",
+        "status": "ok",
+        "slug": "tales-e-os-pre-socraticos-de-que-e-feito-o-mundo",
+        "titulo": "Tales e os pré-socráticos: de que é feito o mundo?",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-16T11:35:04Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "filamentos-no-sol-em-rotacao",
-        "titulo": "Filamentos no Sol em rotação: por que o astro parece uma bola de tênis felpuda",
+        "slug": "lbn777-nebulosa-da-aguia-bebe",
+        "titulo": "LBN 777: a Nebulosa da Águia Bebê, onde nuvens frias preparam estrelas novas",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-15T13:13:20Z",
+        "ts": "2026-12-16T11:35:04Z",
         "ciclo": "compartilhamento",
         "status": "erro",
-        "slug": "filamentos-no-sol-em-rotacao",
-        "titulo": "Filamentos no Sol em rotação: por que o astro parece uma bola de tênis felpuda",
+        "slug": "lbn777-nebulosa-da-aguia-bebe",
+        "titulo": "LBN 777: a Nebulosa da Águia Bebê, onde nuvens frias preparam estrelas novas",
         "motivo": null,
         "erros": [
-          "Threads publicado em @uma_jornada_cosmica (decisão de 10/12 — corpo do cron ainda cita @teafirmaguri)"
+          "Threads publicado em @teafirmaguri conforme corpo do cron/PIPELINE §13; a gratuita de 15/12 foi em @uma_jornada_cosmica (decisão de 10/12 registrada no runlog) — confirmar qual conta vale"
         ]
       },
       {
-        "ts": "2026-12-15T13:13:20Z",
-        "ciclo": "publicacao",
-        "status": "ok",
-        "slug": "filamentos-no-sol-em-rotacao",
-        "titulo": "Filamentos no Sol em rotação: por que o astro parece uma bola de tênis felpuda",
-        "motivo": null,
-        "erros": []
+        "ts": "2026-12-16T11:35:04Z",
+        "ciclo": "diario",
+        "status": "erro",
+        "slug": "lbn777-nebulosa-da-aguia-bebe",
+        "titulo": "LBN 777: the Baby Eagle Nebula",
+        "motivo": "commit 52ff775660f8e12faaffae6637f712b2578e9a64; deploy Vercel dpl_Da7z17HYCQpo1tWWXX9HFBgCX62c READY (production, mesmo SHA); trecho cap.17 áudio 12766,98-12821,62s (54s, 64kbps mono data URI, confirmado por transcrição faster-whisper)",
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
+        ]
       },
       {
-        "ts": "2026-12-15T13:13:20Z",
-        "ciclo": "diario",
+        "ts": "2026-12-16T11:22:52Z",
+        "ciclo": "fontes-expandidas",
         "status": "ok",
-        "slug": "filamentos-no-sol-em-rotacao",
-        "titulo": "Filaments on the Rotating Sun",
+        "slug": null,
+        "titulo": "The weird and wild history of chemistry",
         "motivo": null,
         "erros": []
       }

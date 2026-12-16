@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "O Hubble captura uma estrela que explode: a supernova 2023ONO e a medida da expansão do universo",
+      "slug": "hubble-captura-estrela-explodindo-supernova",
+      "path": "/descobertas/hubble-captura-estrela-explodindo-supernova.html",
+      "category": "Astronomia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "Uma imagem do telescópio espacial Hubble mostra a supernova 2023ONO na galáxia espiral ESO 480-G11, vista de perfil: a estrela que explode é o pequeno ponto azul abaixo do centro brilhante da galáxia. A observação faz parte de um programa que estuda 100 supernovas do Tipo Ia em três faixas de luz para torná-las marcadores de distância mais confiáveis e medir a expansão do universo.",
+      "published_at": "2026-12-16",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Hubble — NASA’s Hubble Catches an Exploding Star",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg",
+      "alt": "Galáxia espiral vista de perfil com o centro brilhante e um pequeno ponto azul abaixo dele, a estrela em explosão da supernova 2023ONO.",
+      "caption": "A imagem do Hubble mostra a supernova 2023ONO com a galáxia hospedeira ESO 480-G11. A estrela que explode é o pequeno ponto azul abaixo do centro brilhante da galáxia. Crédito: NASA, ESA, STScI, R. Foley (UCSC); processamento de imagem: A. Pagan (STScI).",
+      "kicker": "Uma estrela que explode vira régua para medir o universo — e a voz do audiolivro no ouro nascido do choque de estrelas mortas.",
+      "image_source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "numero_capitulo": 13,
+      "titulo_capitulo": "Dentro do átomo",
+      "credit_short": "NASA, ESA, STScI",
+      "image_license": "NASA, ESA, STScI, R. Foley (UCSC); Image Processing: A. Pagan (STScI)",
+      "exclusivo": true
+    },
+    {
       "title": "Tales e os pré-socráticos: de que é feito o mundo?",
       "slug": "tales-e-os-pre-socraticos-de-que-e-feito-o-mundo",
       "path": "/descobertas/tales-e-os-pre-socraticos-de-que-e-feito-o-mundo.html",

@@ -203,6 +203,13 @@
       "title": "Thales of Miletus",
       "used_at": "2026-12-16",
       "slug": "tales-e-os-pre-socraticos-de-que-e-feito-o-mundo"
+    },
+    {
+      "source": "nasa-news-release",
+      "id": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "used_at": "2026-12-16",
+      "slug": "hubble-captura-estrela-explodindo-supernova"
     }
   ]
 }

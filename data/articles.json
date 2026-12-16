@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "LBN 777: a Nebulosa da Águia Bebê, onde nuvens frias preparam estrelas novas",
+      "slug": "lbn777-nebulosa-da-aguia-bebe",
+      "path": "/descobertas/lbn777-nebulosa-da-aguia-bebe.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "A foto do dia da NASA mostra LBN 777, a Nebulosa da Águia Bebê: uma nebulosa de reflexão na Nuvem Molecular de Taurus, onde o brilho amarelo-acastanhado é luz de estrelas espalhada por poeira — e onde nuvens frias se juntam para formar estrelas bebês.",
+      "published_at": "2026-12-16",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — LBN 777: the Baby Eagle Nebula",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/11499.png",
+      "alt": "Nuvens de poeira e gás atravessam a imagem. A região mais densa tem a forma da cabeça de uma ave, com uma mancha escura formando o olho. O fundo é pontilhado de estrelas e outros objetos celestes.",
+      "caption": "LBN 777, a Nebulosa da Águia Bebê (também chamada Nebulosa Cabeça de Abutre), na foto do dia da NASA de 16 de dezembro de 2026. Crédito e copyright: Nicola Bugin, via APOD/NASA.",
+      "kicker": "Nuvens frias onde nascem estrelas — e a voz do audiolivro numa maternidade de gás e poeira.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "Nicola Bugin",
+      "image_license": "Nicola Bugin — APOD/NASA"
+    },
     {
       "title": "O lado escuro da formação de estrelas: o Hubble vê berçários escondidos na poeira",
       "slug": "lado-escuro-formacao-de-estrelas-hubble",

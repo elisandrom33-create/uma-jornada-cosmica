@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "items": [
     {
       "source": "nasa-news-release",
@@ -189,6 +189,13 @@
       "title": "Hubble Reveals the Darker Side of Star Formation",
       "used_at": "2026-12-15",
       "slug": "lado-escuro-formacao-de-estrelas-hubble"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
+      "title": "LBN 777: the Baby Eagle Nebula",
+      "used_at": "2026-12-16",
+      "slug": "lbn777-nebulosa-da-aguia-bebe"
     }
   ]
 }

@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Tales e os pré-socráticos: de que é feito o mundo?",
+      "slug": "tales-e-os-pre-socraticos-de-que-e-feito-o-mundo",
+      "path": "/descobertas/tales-e-os-pre-socraticos-de-que-e-feito-o-mundo.html",
+      "category": "História",
+      "pilar": 4,
+      "pilar_nome": "Mitologias, crenças e pensamento crítico",
+      "summary": "Tales de Mileto é tido como o primeiro filósofo do Ocidente: o primeiro a perguntar de que é feito o universo — e a responder, segundo Aristóteles, que a substância primeira é a água. Uma pergunta sem deuses no meio, feita para ser discutida.",
+      "published_at": "2026-12-16",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Thales of Miletus",
+          "url": "https://www.worldhistory.org/Thales_of_Miletus/"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Thales.jpg",
+      "alt": "Gravura antiga de Tales de Mileto, homem de barba e túnica, um dos Sete Sábios da Grécia",
+      "caption": "Tales de Mileto, um dos Sete Sábios da Grécia, em gravura de autor não identificado. Crédito: Wikimedia Commons (domínio público).",
+      "kicker": "Não quem fez, mas do quê — a pergunta que tirou os deuses da explicação do mundo.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Thales.jpg",
+      "numero_capitulo": 11,
+      "titulo_capitulo": "Os gregos: a filosofia nasce",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "Domínio público — autor não identificado, via Wikimedia Commons"
+    },
+    {
       "title": "LBN 777: a Nebulosa da Águia Bebê, onde nuvens frias preparam estrelas novas",
       "slug": "lbn777-nebulosa-da-aguia-bebe",
       "path": "/descobertas/lbn777-nebulosa-da-aguia-bebe.html",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "source": "nasa-news-release",
@@ -210,6 +210,13 @@
       "title": "NASA’s Hubble Catches an Exploding Star",
       "used_at": "2026-12-16",
       "slug": "hubble-captura-estrela-explodindo-supernova"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "title": "Geminids Between Winter Walnut Trees",
+      "used_at": "2026-12-17",
+      "slug": "geminidas-entre-nogueiras-de-inverno"
     }
   ]
 }

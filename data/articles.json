@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Geminidas entre nogueiras de inverno: quase mil quadros e três horas de exposição atrás da chuva de meteoros",
+      "slug": "geminidas-entre-nogueiras-de-inverno",
+      "path": "/descobertas/geminidas-entre-nogueiras-de-inverno.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "A foto do dia da NASA deste 17 de dezembro mostra a chuva de meteoros Geminidas sobre nogueiras nuas de inverno em Torraño, na Espanha: uma imagem composta com quase três horas de exposição e perto de mil quadros, feita um dia antes do pico da noite de 13 de dezembro — e formada, ao contrário da maioria das chuvas, por poeira de um asteroide, o 3200 Phaethon.",
+      "published_at": "2026-12-17",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Geminids Between Winter Walnut Trees",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg",
+      "alt": "Uma faixa de estrelas e riscos de meteoros atravessa o céu noturno sobre nogueiras de inverno sem folhas, em primeiro plano. O céu escuro está pontilhado de estrelas.",
+      "caption": "As Geminidas sobre nogueiras de inverno em Torraño, na Espanha, na foto do dia da NASA de 17 de dezembro de 2026. Crédito e copyright: Eder Galway, via APOD/NASA.",
+      "kicker": "Uma chuva de meteoros em quase mil quadros — e a voz do audiolivro sobre a luz que levou séculos para chegar.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "Eder Galway",
+      "image_license": "Eder Galway — APOD/NASA"
+    },
     {
       "title": "O Hubble captura uma estrela que explode: a supernova 2023ONO e a medida da expansão do universo",
       "slug": "hubble-captura-estrela-explodindo-supernova",

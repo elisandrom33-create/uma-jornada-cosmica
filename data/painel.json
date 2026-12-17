@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-16T20:15:19-03:00",
+  "gerado_em": "2026-12-17T20:15:29-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 40,
-    "gratuitas": 31,
-    "exclusivas": 9,
+    "total": 43,
+    "gratuitas": 33,
+    "exclusivas": 10,
     "hoje": 3,
     "por_pilar": {
       "1": {
@@ -21,7 +21,7 @@
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
-        "total": 4
+        "total": 5
       },
       "5": {
         "nome": "Tecnologia e humanidade",
@@ -33,11 +33,11 @@
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
-        "total": 3
+        "total": 4
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 17
+        "total": 18
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T07:30:00-03:00",
+        "proxima_execucao": "2026-12-18T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T07:45:00-03:00",
+        "proxima_execucao": "2026-12-18T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T08:21:00-03:00",
+        "proxima_execucao": "2026-12-18T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T12:00:00-03:00",
+        "proxima_execucao": "2026-12-18T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T12:30:00-03:00",
+        "proxima_execucao": "2026-12-18T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T13:46:00-03:00",
+        "proxima_execucao": "2026-12-18T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T18:00:00-03:00",
+        "proxima_execucao": "2026-12-18T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T18:39:00-03:00",
+        "proxima_execucao": "2026-12-18T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T19:48:00-03:00",
+        "proxima_execucao": "2026-12-18T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-17T20:00:00-03:00",
+        "proxima_execucao": "2026-12-18T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,101 +215,97 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-16T21:39:20Z",
+        "ts": "2026-12-17T21:39:26Z",
         "ciclo": "aquisicao-diaria",
         "status": "ok",
         "slug": null,
-        "titulo": "Aquisição 2026-12-16: 3 matéria(s) hoje; lista gratuita 1, assinantes 1",
+        "titulo": "Aquisição 2026-12-17: 3 matéria(s) hoje; lista gratuita 1, assinantes 1",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-16T15:55:18Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "hubble-captura-estrela-explodindo-supernova",
-        "titulo": "O Hubble captura uma estrela que explode: a supernova 2023ONO e a medida da expansão do universo",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-16T15:55:18Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "hubble-captura-estrela-explodindo-supernova",
-        "titulo": "O Hubble captura uma estrela que explode: a supernova 2023ONO e a medida da expansão do universo",
-        "motivo": null,
-        "erros": [
-          "Facebook: sessão local caiu durante o create; post verificado na página por releitura (object_id 1492663523028382, publicado 2026-12-16T15:39:58Z), sem permalink na leitura — link não registrado, post não duplicado",
-          "Threads: publish-post estourou timeout local de 180s; post verificado no perfil por releitura, sem duplicar"
-        ]
-      },
-      {
-        "ts": "2026-12-16T15:55:18Z",
-        "ciclo": "exclusivo",
-        "status": "erro",
-        "slug": "hubble-captura-estrela-explodindo-supernova",
-        "titulo": "O Hubble captura uma estrela que explode: a supernova 2023ONO e a medida da expansão do universo",
-        "motivo": null,
-        "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
-        ]
-      },
-      {
-        "ts": "2026-12-16T15:02:13Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "Scientists discover first new U.S. land mammal in eight decades",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-16T13:45:54Z",
+        "ts": "2026-12-17T10:27:14Z",
         "ciclo": "historia",
         "status": "ok",
-        "slug": "tales-e-os-pre-socraticos-de-que-e-feito-o-mundo",
-        "titulo": "Tales e os pré-socráticos: de que é feito o mundo?",
+        "slug": "o-julgamento-de-socrates-e-a-cicuta",
+        "titulo": "O julgamento de Sócrates: a cicuta de 399 a.C.",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-16T11:35:04Z",
+        "ts": "2026-12-17T10:26:15Z",
+        "ciclo": "newsletter-diaria",
+        "status": "ok",
+        "slug": "geminidas-entre-nogueiras-de-inverno",
+        "titulo": "Resumo diário — 2026-12-17",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-17T10:23:33Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "lbn777-nebulosa-da-aguia-bebe",
-        "titulo": "LBN 777: a Nebulosa da Águia Bebê, onde nuvens frias preparam estrelas novas",
+        "slug": "terra-satellite-ultima-foto-27-anos",
+        "titulo": "A última foto do Terra: quase 27 anos olhando a Terra como um sistema só",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-16T11:35:04Z",
+        "ts": "2026-12-17T10:23:31Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "terra-satellite-ultima-foto-27-anos",
+        "titulo": "A última foto do Terra: quase 27 anos olhando a Terra como um sistema só",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-17T10:19:05Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "geminidas-entre-nogueiras-de-inverno",
+        "titulo": "Geminidas entre nogueiras de inverno: quase mil quadros e três horas de exposição atrás da chuva de meteoros",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-17T10:19:05Z",
         "ciclo": "compartilhamento",
         "status": "erro",
-        "slug": "lbn777-nebulosa-da-aguia-bebe",
-        "titulo": "LBN 777: a Nebulosa da Águia Bebê, onde nuvens frias preparam estrelas novas",
+        "slug": "geminidas-entre-nogueiras-de-inverno",
+        "titulo": "Geminidas entre nogueiras de inverno: quase mil quadros e três horas de exposição atrás da chuva de meteoros",
         "motivo": null,
         "erros": [
-          "Threads publicado em @teafirmaguri conforme corpo do cron/PIPELINE §13; a gratuita de 15/12 foi em @uma_jornada_cosmica (decisão de 10/12 registrada no runlog) — confirmar qual conta vale"
+          "Facebook: imagem original 5,2MB excedeu limite de decodificação; republicado com cópia 1600px (181KB) — primeira tentativa falhou antes de publicar, sem duplicar",
+          "Threads: media-item exige JSON e arquivo dentro do workspace; publicado com cópia 1600px em compartilhar/"
         ]
       },
       {
-        "ts": "2026-12-16T11:35:04Z",
+        "ts": "2026-12-17T10:19:05Z",
         "ciclo": "diario",
         "status": "erro",
-        "slug": "lbn777-nebulosa-da-aguia-bebe",
-        "titulo": "LBN 777: the Baby Eagle Nebula",
-        "motivo": "commit 52ff775660f8e12faaffae6637f712b2578e9a64; deploy Vercel dpl_Da7z17HYCQpo1tWWXX9HFBgCX62c READY (production, mesmo SHA); trecho cap.17 áudio 12766,98-12821,62s (54s, 64kbps mono data URI, confirmado por transcrição faster-whisper)",
+        "slug": "geminidas-entre-nogueiras-de-inverno",
+        "titulo": "Geminids Between Winter Walnut Trees",
+        "motivo": "commit 42258df16b984551f843e840749cb1a050cc9926; deploy Vercel dpl_9yXBcpAoSZR6xJWWWbD1otxges7E READY (production, mesmo SHA); trecho cap.17 áudio 12712,56-12732,68s (20s, 64kbps mono data URI, confirmado por transcrição faster-whisper); ao vivo HTTP 200 + título + áudio",
         "erros": [
           "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
         ]
       },
       {
-        "ts": "2026-12-16T11:22:52Z",
+        "ts": "2026-12-17T10:14:37Z",
         "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": "The weird and wild history of chemistry",
+        "titulo": "From waste to walls: Growing buildings out of seaweed",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-17T10:11:32Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "From waste to walls: Growing buildings out of seaweed",
         "motivo": null,
         "erros": []
       }

@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "A última foto do Terra: quase 27 anos olhando a Terra como um sistema só",
+      "slug": "terra-satellite-ultima-foto-27-anos",
+      "path": "/descobertas/terra-satellite-ultima-foto-27-anos.html",
+      "category": "Oceanos",
+      "pilar": 7,
+      "pilar_nome": "Oceanos, natureza e planeta",
+      "summary": "O satélite Terra, lançado em 1999 para estudar o planeta como um sistema conectado, fez sua última imagem em 30 de novembro de 2026 — quase 27 anos depois das primeiras, em fevereiro de 2000. A mesma vista do Golfo do México, do Texas ao delta do Mississippi, fecha uma missão projetada para seis anos.",
+      "published_at": "2026-12-17",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA Earth Observatory — Terra’s Parting Shot",
+          "url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20261130.jpg",
+      "alt": "Imagem de satélite em cores naturais da costa do Golfo do México em 30 de novembro de 2026, do Texas ao delta do Mississippi, quase sem nuvens exceto sobre o leste da Louisiana e a costa próxima.",
+      "caption": "A última vista do Terra sobre a mesma área do Golfo do México fotografada em 24 de fevereiro de 2000, agora quase sem nuvens exceto sobre o leste da Louisiana. Crédito: NASA Earth Observatory / Lauren Dauphin, com dados MODIS de NASA EOSDIS LANCE e GIBS/Worldview.",
+      "kicker": "Uma última foto depois de quase 27 anos — e a voz do audiolivro olhando de verdade pela janela.",
+      "image_source_url": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "NASA Earth Observatory",
+      "image_license": "NASA Earth Observatory / Lauren Dauphin — dados MODIS de NASA EOSDIS LANCE e GIBS/Worldview",
+      "exclusivo": true
+    },
+    {
       "title": "Geminidas entre nogueiras de inverno: quase mil quadros e três horas de exposição atrás da chuva de meteoros",
       "slug": "geminidas-entre-nogueiras-de-inverno",
       "path": "/descobertas/geminidas-entre-nogueiras-de-inverno.html",

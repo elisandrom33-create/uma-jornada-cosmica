@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "O julgamento de Sócrates: a cicuta de 399 a.C.",
+      "slug": "o-julgamento-de-socrates-e-a-cicuta",
+      "path": "/descobertas/o-julgamento-de-socrates-e-a-cicuta.html",
+      "category": "História",
+      "pilar": 4,
+      "pilar_nome": "Mitologias, crenças e pensamento crítico",
+      "summary": "Em 399 a.C., um júri de concidadãos condenou Sócrates por impiedade e por corromper os jovens, sentenciando-o à morte por envenenamento — provavelmente cicuta. A defesa que Platão pôs em sua boca virou um dos documentos centrais do pensamento ocidental.",
+      "published_at": "2026-12-17",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Encyclopaedia Britannica — Apology",
+          "url": "https://www.britannica.com/topic/Apology-by-Plato"
+        }
+      ],
+      "image": "https://live.staticflickr.com/3064/2983400751_2778a592f0_b.jpg",
+      "alt": "Fotografia da pintura 'A morte de Sócrates', de Jacques-Louis David, no Metropolitan Museum of Art",
+      "caption": "New York - Metropolitan Museum Of Art 'The Death of Socrates - Jacques Louis David (French, 1748–1825)' — David Paul Ohmer, CC BY 2.0, via Openverse",
+      "kicker": "Quem descobria que não sabia — e se irritava. A pergunta que virou acusação.",
+      "image_source_url": "https://www.flickr.com/photos/50965924@N00/2983400751",
+      "numero_capitulo": 11,
+      "titulo_capitulo": "Os gregos: a filosofia nasce",
+      "credit_short": "David Paul Ohmer",
+      "image_license": "CC BY 2.0 — David Paul Ohmer via Openverse"
+    },
+    {
       "title": "A última foto do Terra: quase 27 anos olhando a Terra como um sistema só",
       "slug": "terra-satellite-ultima-foto-27-anos",
       "path": "/descobertas/terra-satellite-ultima-foto-27-anos.html",

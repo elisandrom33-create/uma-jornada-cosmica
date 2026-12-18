@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Roma: o triunfo e o “lembre-se de que você é mortal”",
+      "slug": "roma-o-triunfo-e-o-lembre-se-de-que-voce-e-mortal",
+      "path": "/descobertas/roma-o-triunfo-e-o-lembre-se-de-que-voce-e-mortal.html",
+      "category": "História",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "O triunfo era o maior espetáculo de Roma: um dia inteiro de desfile para o comandante vitorioso, concedido pelo Senado. Atrás dele, no carro, um escravo segurava uma coroa de ouro e sussurrava que ele era apenas um mortal — não um deus.",
+      "published_at": "2026-12-18",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Roman Triumph",
+          "url": "https://www.worldhistory.org/Roman_Triumph/"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Triumph_of_Aemilius_Paulus_%28detail%29.jpg/1920px-The_Triumph_of_Aemilius_Paulus_%28detail%29.jpg",
+      "alt": "Detalhe da pintura O Triunfo de Emílio Paulo, de Carle Vernet (1789): procissão triunfal romana com carro, cavalos e multidão",
+      "caption": "Detalhe de “O Triunfo de Emílio Paulo”, de Carle Vernet (1789). Crédito: Wikimedia Commons (domínio público).",
+      "kicker": "No auge da glória, uma voz no ouvido: olha para trás, lembra que és mortal.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Aemilius_Paulus_(detail).jpg",
+      "numero_capitulo": 6,
+      "titulo_capitulo": "Quatro mil semanas",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "Domínio público — Carle Vernet, via Wikimedia Commons"
+    },
+    {
       "title": "O grafiteiro de Marte: fora da cratera Jezero, o Perseverance risca rochas antigas e deixa marcas estranhas",
       "slug": "perseverance-grafiteiro-marte-rochas-antigas",
       "path": "/descobertas/perseverance-grafiteiro-marte-rochas-antigas.html",

@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-17T20:15:29-03:00",
+  "gerado_em": "2026-12-18T20:15:55-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 43,
-    "gratuitas": 33,
-    "exclusivas": 10,
+    "total": 46,
+    "gratuitas": 35,
+    "exclusivas": 11,
     "hoje": 3,
     "por_pilar": {
       "1": {
@@ -13,7 +13,7 @@
       },
       "2": {
         "nome": "Espaço, tempo, física e matemática",
-        "total": 4
+        "total": 6
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
@@ -37,7 +37,7 @@
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 18
+        "total": 19
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T07:30:00-03:00",
+        "proxima_execucao": "2026-12-19T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T07:45:00-03:00",
+        "proxima_execucao": "2026-12-19T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T08:21:00-03:00",
+        "proxima_execucao": "2026-12-19T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -83,7 +83,7 @@
           2,
           4
         ],
-        "proxima_execucao": "2026-12-18T10:41:00-03:00",
+        "proxima_execucao": "2026-12-21T10:41:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T12:00:00-03:00",
+        "proxima_execucao": "2026-12-19T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T12:30:00-03:00",
+        "proxima_execucao": "2026-12-19T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T13:46:00-03:00",
+        "proxima_execucao": "2026-12-19T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T18:00:00-03:00",
+        "proxima_execucao": "2026-12-19T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T18:39:00-03:00",
+        "proxima_execucao": "2026-12-19T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T19:48:00-03:00",
+        "proxima_execucao": "2026-12-19T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-18T20:00:00-03:00",
+        "proxima_execucao": "2026-12-19T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -180,8 +180,8 @@
   },
   "assinantes": {
     "ativos_supabase": 0,
-    "lista_gratuita_T8MAJh": 1,
-    "segmento_assinantes_T68c9C": 1
+    "lista_gratuita_T8MAJh": null,
+    "segmento_assinantes_T68c9C": null
   },
   "vendas_receita": {
     "livro": 3,
@@ -215,6 +215,91 @@
   "saude": {
     "ultimas_execucoes": [
       {
+        "ts": "2026-12-18T21:39:17Z",
+        "ciclo": "aquisicao-diaria",
+        "status": "erro",
+        "slug": null,
+        "titulo": "Aquisição 2026-12-18: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "motivo": null,
+        "erros": [
+          "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
+          "segmento Assinantes T68c9C: klaviyo get_segment falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo"
+        ]
+      },
+      {
+        "ts": "2026-12-18T12:04:39Z",
+        "ciclo": "historia",
+        "status": "erro",
+        "slug": "roma-o-triunfo-e-o-lembre-se-de-que-voce-e-mortal",
+        "titulo": "Roma: o triunfo e o lembre-se de que você é mortal",
+        "motivo": null,
+        "erros": [
+          "Openverse HTTP 429; imagem Wikimedia Commons domínio público",
+          "primeiro push interrompido por restart sem efeito; repetido com head inalterado"
+        ]
+      },
+      {
+        "ts": "2026-12-18T11:32:59Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "perseverance-grafiteiro-marte-rochas-antigas",
+        "titulo": "O grafiteiro de Marte: fora da cratera Jezero, o Perseverance risca rochas antigas e deixa marcas estranhas",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-18T11:32:59Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "perseverance-grafiteiro-marte-rochas-antigas",
+        "titulo": "O grafiteiro de Marte: fora da cratera Jezero, o Perseverance risca rochas antigas e deixa marcas estranhas",
+        "motivo": null,
+        "erros": [
+          "Facebook e Threads: aprovação não concluída nesta execução; posts não confirmados ao vivo e não duplicados — verificar/aprovar os cartões pendentes"
+        ]
+      },
+      {
+        "ts": "2026-12-18T11:32:59Z",
+        "ciclo": "exclusivo",
+        "status": "erro",
+        "slug": "perseverance-grafiteiro-marte-rochas-antigas",
+        "titulo": "O grafiteiro de Marte: fora da cratera Jezero, o Perseverance risca rochas antigas e deixa marcas estranhas",
+        "motivo": null,
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
+          "Gratuita de hoje (APOD GRB) publicou em paralelo; base baixada do head 056d0618 após o push dela (ddd0cbec) para não sobrescrever"
+        ]
+      },
+      {
+        "ts": "2026-12-18T10:21:17Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "explosao-raios-gama-duas-vezes-lente-gravitacional",
+        "titulo": "O mesmo clarão, 29 dias depois: uma explosão de raios gama pode ter sido vista duas vezes",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-18T10:21:17Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "explosao-raios-gama-duas-vezes-lente-gravitacional",
+        "titulo": "O mesmo clarão, 29 dias depois: uma explosão de raios gama pode ter sido vista duas vezes",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-18T10:21:17Z",
+        "ciclo": "diario",
+        "status": "erro",
+        "slug": "explosao-raios-gama-duas-vezes-lente-gravitacional",
+        "titulo": "Candidate GRB Lens Pair",
+        "motivo": "commit ddd0cbecb987e9b981deda1acb20fcba5fa77030; deploy Vercel dpl_FRxaTDgj5BXwRT546Eg8FDBY4Lru READY (production, mesmo SHA); trecho cap.18 áudio 13575,0-13644,5s (69,5s, 64kbps mono data URI, confirmado por transcrição faster-whisper); ao vivo HTTP 200 + título + áudio",
+        "erros": [
+          "Hubble feed 403 (fonte reserva, sem impacto)"
+        ]
+      },
+      {
         "ts": "2026-12-17T21:39:26Z",
         "ciclo": "aquisicao-diaria",
         "status": "ok",
@@ -231,87 +316,13 @@
         "titulo": "O julgamento de Sócrates: a cicuta de 399 a.C.",
         "motivo": null,
         "erros": []
-      },
-      {
-        "ts": "2026-12-17T10:26:15Z",
-        "ciclo": "newsletter-diaria",
-        "status": "ok",
-        "slug": "geminidas-entre-nogueiras-de-inverno",
-        "titulo": "Resumo diário — 2026-12-17",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-17T10:23:33Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "terra-satellite-ultima-foto-27-anos",
-        "titulo": "A última foto do Terra: quase 27 anos olhando a Terra como um sistema só",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-17T10:23:31Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "terra-satellite-ultima-foto-27-anos",
-        "titulo": "A última foto do Terra: quase 27 anos olhando a Terra como um sistema só",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-17T10:19:05Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "geminidas-entre-nogueiras-de-inverno",
-        "titulo": "Geminidas entre nogueiras de inverno: quase mil quadros e três horas de exposição atrás da chuva de meteoros",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-17T10:19:05Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "geminidas-entre-nogueiras-de-inverno",
-        "titulo": "Geminidas entre nogueiras de inverno: quase mil quadros e três horas de exposição atrás da chuva de meteoros",
-        "motivo": null,
-        "erros": [
-          "Facebook: imagem original 5,2MB excedeu limite de decodificação; republicado com cópia 1600px (181KB) — primeira tentativa falhou antes de publicar, sem duplicar",
-          "Threads: media-item exige JSON e arquivo dentro do workspace; publicado com cópia 1600px em compartilhar/"
-        ]
-      },
-      {
-        "ts": "2026-12-17T10:19:05Z",
-        "ciclo": "diario",
-        "status": "erro",
-        "slug": "geminidas-entre-nogueiras-de-inverno",
-        "titulo": "Geminids Between Winter Walnut Trees",
-        "motivo": "commit 42258df16b984551f843e840749cb1a050cc9926; deploy Vercel dpl_9yXBcpAoSZR6xJWWWbD1otxges7E READY (production, mesmo SHA); trecho cap.17 áudio 12712,56-12732,68s (20s, 64kbps mono data URI, confirmado por transcrição faster-whisper); ao vivo HTTP 200 + título + áudio",
-        "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
-        ]
-      },
-      {
-        "ts": "2026-12-17T10:14:37Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "From waste to walls: Growing buildings out of seaweed",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-17T10:11:32Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "From waste to walls: Growing buildings out of seaweed",
-        "motivo": null,
-        "erros": []
       }
     ],
     "crons_ativos": 13,
     "crons_total": 13
   },
-  "erros": {}
+  "erros": {
+    "lista_gratuita_T8MAJh": "klaviyo get_list: {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
+    "segmento_assinantes_T68c9C": "klaviyo get_segment: {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo"
+  }
 }

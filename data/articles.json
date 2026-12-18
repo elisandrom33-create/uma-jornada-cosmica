@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "O grafiteiro de Marte: fora da cratera Jezero, o Perseverance risca rochas antigas e deixa marcas estranhas",
+      "slug": "perseverance-grafiteiro-marte-rochas-antigas",
+      "path": "/descobertas/perseverance-grafiteiro-marte-rochas-antigas.html",
+      "category": "Ciência · Geologia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "Desde que pousou, em 2021, o Perseverance usa sua ferramenta de abrasão para expor superfícies frescas de rocha e sua broca para coletar amostras. Dentro da cratera Jezero, as marcas saíam limpas e circulares; fora dela, nas rochas antigas e exóticas do terreno além da cratera, a abrasão virou outra coisa: padrões estranhos, remendos parciais e até um vazio em forma de rosquinha. A NASA conta a história em 18 de dezembro de 2026, na voz de Alex Jones, doutorando do Imperial College London.",
+      "published_at": "2026-12-18",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Perseverance Rover Updates — Perseverance Update: The Martian Graffiti Artist",
+          "url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&h=1086&fit=clip",
+      "alt": "A cabeça do robô Perseverance olha para baixo, para um afloramento rochoso em primeiro plano; a superfície marciana empoeirada, de um laranja-avermelhado, se estende até a borda da cratera ao fundo, sob um céu enevoado.",
+      "caption": "Selfie do Perseverance olhando para um afloramento rochoso chamado “Arathusa”, que ele desgastou ao explorar o terreno antigo além da cratera Jezero. A imagem é composta de 61 quadros da câmera WATSON, de 11 de março de 2026. Crédito: NASA/JPL-Caltech/MSSS, via NASA.",
+      "kicker": "Um robô riscando rochas de bilhões de anos em Marte — e a voz do audiolivro com Téo escolhendo uma pedra no deserto do Atacama.",
+      "image_source_url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "numero_capitulo": 26,
+      "titulo_capitulo": "O chão do deserto",
+      "credit_short": "NASA/JPL-Caltech/MSSS",
+      "image_license": "NASA/JPL-Caltech/MSSS — via NASA",
+      "exclusivo": true
+    },
+    {
       "title": "O mesmo clarão, 29 dias depois: uma explosão de raios gama pode ter sido vista duas vezes",
       "slug": "explosao-raios-gama-duas-vezes-lente-gravitacional",
       "path": "/descobertas/explosao-raios-gama-duas-vezes-lente-gravitacional.html",

@@ -238,6 +238,13 @@
       "title": "Candidate GRB Lens Pair",
       "used_at": "2026-12-18",
       "slug": "explosao-raios-gama-duas-vezes-lente-gravitacional"
+    },
+    {
+      "source": "nasa-news-release",
+      "id": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "used_at": "2026-12-18",
+      "slug": "perseverance-grafiteiro-marte-rochas-antigas"
     }
   ]
 }

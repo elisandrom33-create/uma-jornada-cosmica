@@ -1,45 +1,55 @@
 {
-  "updated": "2026-12-18T09:56:38Z",
+  "updated": "2026-12-18T16:44:20Z",
   "items": [
     {
-      "title": "Perseverance: o artista de grafite marciano",
-      "title_en": "Perseverance Update: The Martian Graffiti Artist",
-      "summary": "Desde o pouso em 2021, o Perseverance usa sua ferramenta de abrasão para expor superfícies frescas de rocha. Além da cratera Jezero, as rochas antigas e irregulares renderam as marcas mais estranhas até agora, como na rocha “Tsipale”, provável brecha de impacto.",
-      "summary_en": "Written by Alex Jones, Ph.D. student at Imperial College London Dec.",
+      "title": "Agnostic Vida Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Marte Gelo",
+      "title_en": "Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice",
+      "summary": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Vida Finder, or ALF, provides a novo way to search for vida in Martian gelo by including unknown vida forms in the search and improving detection sensitivity by orders of magnitude.",
+      "summary_en": "Jan SpacekFoundation for Applied Molecular Evolution The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude.",
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-      "published_at": "2026-12-18T06:12:30Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1024&h=869&fit=clip"
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/",
+      "published_at": "2026-12-18T15:22:12Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-spacek.png"
     },
     {
-      "title": "APOD de 18 de dezembro de 2026: um possível par de explosões de raios gama ampliado por lente gravitacional",
-      "title_en": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "summary": "Dois sinais de explosões de raios gama, detectados em 15 de novembro e 14 de dezembro de 2025 quase no mesmo ponto do céu e com padrão de brilho quase idêntico, podem ser imagens do mesmo evento desviadas por lente gravitacional. Se confirmado, seria o primeiro caso claro desse fenômeno; a verificação independente continua.",
-      "summary_en": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "title": "NASA Announces Novo Awards for 11 Innovative Aerospace Concepts",
+      "title_en": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on espaço profundo missões to hopping robots that poderia…",
+      "summary_en": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could…",
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "published_at": "2026-12-18T05:05:00Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=1024&h=576&fit=clip"
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "published_at": "2026-12-18T15:42:24Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png"
     },
     {
-      "title": "NASA mira 19 de janeiro para o lançamento de retorno da Starliner, da Boeing",
-      "title_en": "NASA targeting Jan. 19 for bounceback launch of Boeing's Starliner astronaut taxi",
-      "summary": "A NASA anunciou em 17 de dezembro que mira o dia 19 de janeiro para o lançamento de retorno da cápsula Starliner, da Boeing.",
-      "summary_en": "NASA announced today (Dec. 17) that it's targeting Jan.",
+      "title": "Super Heavy rolls through KSC ahead of 1st Starship Florida lançamento | Espaço photo of the dia for Dec. 18, 2026",
+      "title_en": "Super Heavy rolls through KSC ahead of 1st Starship Florida launch | Space photo of the day for Dec. 18, 2026",
+      "summary": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the lançamento site.",
+      "summary_en": "SpaceX is gearing up for its first-ever Starship liftoff from Florida, and the megarocket's Super Heavy booster has made its way to the launch site.",
       "source": "Space.com",
-      "source_url": "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi",
-      "published_at": "2026-12-18T00:04:09Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/FptayWxBpNdu4CXmEpiCL7-1920-80.jpg"
+      "source_url": "https://www.space.com/space-exploration/launches-spacecraft/super-heavy-rolls-through-ksc-ahead-of-1st-starship-florida-launch-space-photo-of-the-day-for-dec-18-2026",
+      "published_at": "2026-12-18T15:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/cbujaMPnyBVeAZBSXw66X-1920-80.png"
     },
     {
-      "title": "“Duna: Parte 3” encerra a trilogia de Denis Villeneuve, mas quase foi dirigido por outro cineasta famoso",
-      "title_en": "'Dune: Part 3' wraps up Denis Villeneuve's trilogy, but it was nearly directed by another famous filmmaker",
-      "summary": "Antes de Denis Villeneuve assumir “Duna”, outro cineasta famoso se preparava para levar Arrakis às telas.",
-      "summary_en": "Before Denis Villeneuve brought a certain je ne sais quoi to Dune, Mark Wahlberg's BFF was gearing up to bring Arrakis to life.",
+      "title": "Our favorite last-minute Christmas gifts for espaço fans 2026",
+      "title_en": "Our favorite last-minute Christmas gifts for space fans 2026",
+      "summary": "With so many novo telescópios, estrela projectors, Lego sets, streaming deals and other espaço merch released this ano, here's our favorite picks from 2026 that you can still get as gifts in tempo for Christmas",
+      "summary_en": "With so many new telescopes, star projectors, Lego sets, streaming deals and other space merch released this year, here's our favorite picks from 2026 that you can still get as gifts in time for Christmas",
       "source": "Space.com",
-      "source_url": "https://www.space.com/entertainment/space-movies-shows/dune-part-3-wraps-up-denis-villeneuves-trilogy-but-it-was-nearly-directed-by-another-famous-filmmaker",
-      "published_at": "2026-12-17T21:00:00Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/g49TZx7jeLog7EqsgnaXTa-1920-80.jpg"
+      "source_url": "https://www.space.com/entertainment/space-movies-shows/our-favorite-last-minute-christmas-gifts-for-space-fans-2026",
+      "published_at": "2026-12-18T15:00:00Z",
+      "image": "https://cdn.mos.cms.futurecdn.net/CHpW2iGTmpQf4PmRySeDZT-1920-80.jpg"
+    },
+    {
+      "title": "Your voice pode revelam how fast your cérebro and corpo are aging",
+      "title_en": "Your voice may reveal how fast your brain and body are aging",
+      "summary": "Cientistas have developed an AI-powered “speech clock” that revela surprising clues about biological aging, cérebro health, and dementia. Analyzing speech from nearly 3,000 people, pesquisadores encontrado that individuals whose voices and speech patterns appeared older than their…",
+      "summary_en": "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia. Analyzing speech from nearly 3,000 people, researchers found that individuals whose voices and speech patterns appeared older than their…",
+      "source": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "published_at": "2026-12-18T10:47:39Z",
+      "image": "https://www.sciencedaily.com/images/1920/man-speaks-letters.webp"
     }
   ]
 }

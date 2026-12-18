@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "source": "nasa-news-release",
@@ -231,6 +231,13 @@
       "title": "Apology",
       "used_at": "2026-12-17",
       "slug": "o-julgamento-de-socrates-e-a-cicuta"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "title": "Candidate GRB Lens Pair",
+      "used_at": "2026-12-18",
+      "slug": "explosao-raios-gama-duas-vezes-lente-gravitacional"
     }
   ]
 }

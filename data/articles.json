@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "O mesmo clarão, 29 dias depois: uma explosão de raios gama pode ter sido vista duas vezes",
+      "slug": "explosao-raios-gama-duas-vezes-lente-gravitacional",
+      "path": "/descobertas/explosao-raios-gama-duas-vezes-lente-gravitacional.html",
+      "category": "Astronomia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "A foto do dia da NASA deste 18 de dezembro traz um gráfico, não uma paisagem: duas curvas de explosões de raios gama, registradas com 29 dias de diferença, quase se sobrepõem. A hipótese em exame é que GRB 251115A e GRB 251214B sejam imagens do mesmo evento, separadas por uma lente gravitacional — o que seria o primeiro caso claro desse tipo, ainda em verificação independente.",
+      "published_at": "2026-12-18",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Candidate GRB Lens Pair",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
+      "alt": "Gráfico com duas curvas quase sobrepostas da força do sinal ao longo dos segundos: em azul, o satélite Fermi, em 15 de novembro de 2025 (GRB 251115A); em laranja, o satélite Swift, em 14 de dezembro de 2025 (GRB 251214B), com picos coincidentes.",
+      "caption": "O par candidato a lente gravitacional de explosões de raios gama, com 29 dias de diferença entre os registros do Fermi e do Swift, na foto do dia da NASA de 18 de dezembro de 2026. Crédito: NASA, Fermi Mission, Swift Mission; h/t: D. Palmer, via APOD/NASA.",
+      "kicker": "Um gráfico, duas curvas quase sobrepostas e a hipótese de um único evento visto duas vezes — com a voz do audiolivro sobre a luz que nunca envelhece.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "numero_capitulo": 18,
+      "titulo_capitulo": "O espaço e o tempo",
+      "credit_short": "NASA",
+      "image_license": "NASA, Fermi Mission, Swift Mission; h/t: D. Palmer — APOD/NASA"
+    },
     {
       "title": "O julgamento de Sócrates: a cicuta de 399 a.C.",
       "slug": "o-julgamento-de-socrates-e-a-cicuta",

@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "Elemento por elemento: a Dragonfly ganha o instrumento que vai ler a superfície de Titã",
+      "slug": "dragonfly-tita-elemento-por-elemento",
+      "path": "/descobertas/dragonfly-tita-elemento-por-elemento.html",
+      "category": "Ciência · Astrobiologia",
+      "pilar": 6,
+      "pilar_nome": "DNA, evolução e origem da vida",
+      "summary": "Os instrumentos da Dragonfly, o helicóptero-robô da NASA que vai voar sobre Titã, continuam chegando ao laboratório onde a nave é montada. O mais recente, o DraGNS, foi integrado no fim de novembro: com raios gama e nêutrons, ele vai medir a composição elementar do solo a cada pouso — inclusive a profundidade de uma camada de gelo de água sob a superfície — numa lua onde metano e etano líquidos fazem o papel que a água faz na Terra e onde os cientistas suspeitam que possa ter se formado química pré-biótica, a precursora da vida.",
+      "published_at": "2026-12-19",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/missions/dragonfly/DraGNS_Install.jpg",
+      "alt": "Dois engenheiros em trajes de sala limpa trabalham num instrumento dourado cercado por hardware da nave Dragonfly.",
+      "caption": "Emory Toomey e Seth Harvey instalam o componente espectrômetro de raios gama do DraGNS numa sala limpa do Laboratório de Física Aplicada Johns Hopkins, em Laurel, Maryland, em 20 de novembro de 2026. Crédito: NASA/Johns Hopkins APL/Ed Whitman.",
+      "kicker": "Um helicóptero-robô, raios gama e nêutrons levados de casa para ler o solo de Titã — com a voz do audiolivro sobre a vida que faz da escuridão uma casa.",
+      "image_source_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "NASA",
+      "image_license": "NASA/Johns Hopkins APL/Ed Whitman",
+      "exclusivo": true
+    },
+    {
       "title": "Hebe: o Webb detalha algumas das primeiras estrelas a se formar, num universo de 440 milhões de anos",
       "slug": "webb-hebe-primeiras-estrelas-universo",
       "path": "/descobertas/webb-hebe-primeiras-estrelas-universo.html",

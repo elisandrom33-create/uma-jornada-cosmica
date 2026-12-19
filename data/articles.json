@@ -31,6 +31,61 @@
   },
   "articles": [
     {
+      "title": "Elemento por elemento: a Dragonfly ganha o instrumento que vai ler a superfície de Titã",
+      "slug": "dragonfly-tita-elemento-por-elemento",
+      "path": "/descobertas/dragonfly-tita-elemento-por-elemento.html",
+      "category": "Ciência · Astrobiologia",
+      "pilar": 6,
+      "pilar_nome": "DNA, evolução e origem da vida",
+      "summary": "Os instrumentos da Dragonfly, o helicóptero-robô da NASA que vai voar sobre Titã, continuam chegando ao laboratório onde a nave é montada. O mais recente, o DraGNS, foi integrado no fim de novembro: com raios gama e nêutrons, ele vai medir a composição elementar do solo a cada pouso — inclusive a profundidade de uma camada de gelo de água sob a superfície — numa lua onde metano e etano líquidos fazem o papel que a água faz na Terra e onde os cientistas suspeitam que possa ter se formado química pré-biótica, a precursora da vida.",
+      "published_at": "2026-12-19",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/missions/dragonfly/DraGNS_Install.jpg",
+      "alt": "Dois engenheiros em trajes de sala limpa trabalham num instrumento dourado cercado por hardware da nave Dragonfly.",
+      "caption": "Emory Toomey e Seth Harvey instalam o componente espectrômetro de raios gama do DraGNS numa sala limpa do Laboratório de Física Aplicada Johns Hopkins, em Laurel, Maryland, em 20 de novembro de 2026. Crédito: NASA/Johns Hopkins APL/Ed Whitman.",
+      "kicker": "Um helicóptero-robô, raios gama e nêutrons levados de casa para ler o solo de Titã — com a voz do audiolivro sobre a vida que faz da escuridão uma casa.",
+      "image_source_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "NASA",
+      "image_license": "NASA/Johns Hopkins APL/Ed Whitman",
+      "exclusivo": true
+    },
+    {
+      "title": "Hebe: o Webb detalha algumas das primeiras estrelas a se formar, num universo de 440 milhões de anos",
+      "slug": "webb-hebe-primeiras-estrelas-universo",
+      "path": "/descobertas/webb-hebe-primeiras-estrelas-universo.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "O telescópio espacial James Webb, da NASA, da ESA e da CSA, trouxe a primeira evidência direta de estrelas como as primeiras a se formar no universo: Hebe, uma galáxia primitiva de quando o cosmos tinha 440 milhões de anos, parece cheia de estrelas de População III — massivas, brilhantes e feitas quase só de hidrogênio e hélio, sem elementos mais pesados.",
+      "published_at": "2026-12-19",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "ESA/Webb — James Webb Space Telescope — Evidence stacks up: Webb details some of first stars to form",
+          "url": "https://esawebb.org/news/weic2623/"
+        }
+      ],
+      "image": "https://cdn.esawebb.org/archives/images/screen/weic2623a.jpg",
+      "alt": "Imagem do NIRCam, do Webb, do campo GOODS-North, com milhares de galáxias; no canto inferior direito, um recorte ampliado mostra Hebe como uma mancha vertical rosa, branca e azul, com a galáxia GN-z11 abaixo dela.",
+      "caption": "Hebe e GN-z11 no campo GOODS-North, em imagem do NIRCam do Webb divulgada em 18 de dezembro de 2026. Crédito: NASA, ESA, CSA, STScI, B. Robertson (UC Santa Cruz), S. Tacchella (Cambridge), H. Übler (MPE), R. Maiolino (Cambridge), B. Johnson (CfA), M. Rieke (University of Arizona), D. Eisenstein (CfA), JADES Collaboration, GA-NIFS.",
+      "kicker": "Uma galáxia primitiva cheia de estrelas de hidrogênio e hélio — com a voz do audiolivro sobre o carbono do seu braço e o Sol de geração posterior.",
+      "image_source_url": "https://esawebb.org/images/weic2623a/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "ESA/Webb",
+      "image_license": "NASA, ESA, CSA, STScI, B. Robertson (UC Santa Cruz), S. Tacchella (Cambridge), H. Übler (MPE), R. Maiolino (Cambridge), B. Johnson (CfA), M. Rieke (University of Arizona), D. Eisenstein (CfA), JADES Collaboration, GA-NIFS"
+    },
+    {
       "title": "O relógio de água dos egípcios: o tempo que pingava em Karnak",
       "slug": "o-relogio-de-agua-dos-egipcios",
       "path": "/descobertas/o-relogio-de-agua-dos-egipcios.html",

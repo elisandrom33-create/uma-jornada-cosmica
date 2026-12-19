@@ -31,32 +31,31 @@
   },
   "articles": [
     {
-      "title": "Elemento por elemento: a Dragonfly ganha o instrumento que vai ler a superfície de Titã",
-      "slug": "dragonfly-tita-elemento-por-elemento",
-      "path": "/descobertas/dragonfly-tita-elemento-por-elemento.html",
-      "category": "Ciência · Astrobiologia",
-      "pilar": 6,
-      "pilar_nome": "DNA, evolução e origem da vida",
-      "summary": "Os instrumentos da Dragonfly, o helicóptero-robô da NASA que vai voar sobre Titã, continuam chegando ao laboratório onde a nave é montada. O mais recente, o DraGNS, foi integrado no fim de novembro: com raios gama e nêutrons, ele vai medir a composição elementar do solo a cada pouso — inclusive a profundidade de uma camada de gelo de água sob a superfície — numa lua onde metano e etano líquidos fazem o papel que a água faz na Terra e onde os cientistas suspeitam que possa ter se formado química pré-biótica, a precursora da vida.",
+      "title": "O relógio de água dos egípcios: o tempo que pingava em Karnak",
+      "slug": "o-relogio-de-agua-dos-egipcios",
+      "path": "/descobertas/o-relogio-de-agua-dos-egipcios.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Um vaso de alabastro encontrado no templo de Karnak, do reinado de Amenhotep III, media as horas da noite pela água que escapava devagar por um pequeno buraco — com doze escalas internas, uma para cada mês.",
       "published_at": "2026-12-19",
-      "reading_minutes": 5,
+      "reading_minutes": 4,
       "status": "published",
       "sources": [
         {
-          "name": "NASA — NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+          "name": "Science Museum Group — Egyptian Water Clock",
+          "url": "https://collection.sciencemuseumgroup.org.uk/objects/co454/egyptian-water-clock"
         }
       ],
-      "image": "https://assets.science.nasa.gov/content/dam/science/missions/dragonfly/DraGNS_Install.jpg",
-      "alt": "Dois engenheiros em trajes de sala limpa trabalham num instrumento dourado cercado por hardware da nave Dragonfly.",
-      "caption": "Emory Toomey e Seth Harvey instalam o componente espectrômetro de raios gama do DraGNS numa sala limpa do Laboratório de Física Aplicada Johns Hopkins, em Laurel, Maryland, em 20 de novembro de 2026. Crédito: NASA/Johns Hopkins APL/Ed Whitman.",
-      "kicker": "Um helicóptero-robô, raios gama e nêutrons levados de casa para ler o solo de Titã — com a voz do audiolivro sobre a vida que faz da escuridão uma casa.",
-      "image_source_url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "numero_capitulo": 16,
-      "titulo_capitulo": "A Terra viva",
-      "credit_short": "NASA",
-      "image_license": "NASA/Johns Hopkins APL/Ed Whitman",
-      "exclusivo": true
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sacred_Lake%2C_Karnak_Temple%2C_Luxor%2C_LG%2C_EGY_%2848009496228%29.jpg/960px-Sacred_Lake%2C_Karnak_Temple%2C_Luxor%2C_LG%2C_EGY_%2848009496228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20240219005816",
+      "alt": "Lago sagrado do templo de Karnak, em Luxor, no Egito, com as ruínas do complexo ao fundo",
+      "caption": "O lago sagrado do templo de Karnak, em Luxor — o complexo onde foi encontrado, em 1904, o relógio de água de alabastro do reinado de Amenhotep III. Foto: Warren LeMay, CC0, via Wikimedia Commons.",
+      "kicker": "Antes dos ponteiros, o tempo descia gota a gota pelas marcas de um vaso de pedra.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sacred_Lake,_Karnak_Temple,_Luxor,_LG,_EGY_(48009496228).jpg",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "CC0 — Warren LeMay, via Wikimedia Commons"
     },
     {
       "title": "Roma: o triunfo e o “lembre-se de que você é mortal”",

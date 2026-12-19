@@ -1,13 +1,27 @@
 {
-  "updated": "2026-12-18T10:05:49Z",
+  "updated": "2026-12-19T10:05:38Z",
   "count": 8,
   "videos": [
     {
-      "videoId": "bb47_l6WIGs",
+      "videoId": "KctsOOi_jis",
       "title": "MetOp-SG-B1 launch on Ariane 6 (Official broadcast)",
       "channel": "ESA",
-      "publishedAt": "2026-12-18T00:48:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/bb47_l6WIGs/hqdefault.jpg"
+      "publishedAt": "2026-12-19T08:37:36Z",
+      "thumbnail": "https://i.ytimg.com/vi/KctsOOi_jis/hqdefault.jpg"
+    },
+    {
+      "videoId": "98Nn-_tSrCs",
+      "title": "Harvard Thinking: The books that writers can’t put down",
+      "channel": "Harvard University",
+      "publishedAt": "2026-12-18T21:00:11Z",
+      "thumbnail": "https://i.ytimg.com/vi/98Nn-_tSrCs/hqdefault.jpg"
+    },
+    {
+      "videoId": "CkgYbtpew7E",
+      "title": "Moon Base Update: December 2026 (Dec. 21, 2026)",
+      "channel": "NASA",
+      "publishedAt": "2026-12-17T17:31:33Z",
+      "thumbnail": "https://i.ytimg.com/vi/CkgYbtpew7E/hqdefault.jpg"
     },
     {
       "videoId": "IKSJiUgo0ok",
@@ -22,13 +36,6 @@
       "channel": "NASA",
       "publishedAt": "2026-12-16T20:43:54Z",
       "thumbnail": "https://i.ytimg.com/vi/-7rurBIgjgw/hqdefault.jpg"
-    },
-    {
-      "videoId": "R19FrlmQu7I",
-      "title": "NASA’s SpaceX Crew-13 Dragon Spacecraft Port Relocation",
-      "channel": "NASA",
-      "publishedAt": "2026-12-16T17:12:42Z",
-      "thumbnail": "https://i.ytimg.com/vi/R19FrlmQu7I/hqdefault.jpg"
     },
     {
       "videoId": "Q4gZugJKY0o",
@@ -50,13 +57,6 @@
       "channel": "Kurzgesagt – In a Nutshell",
       "publishedAt": "2026-12-15T15:00:07Z",
       "thumbnail": "https://i.ytimg.com/vi/h_eoe--f5Jk/hqdefault.jpg"
-    },
-    {
-      "videoId": "QazQbr7aFWo",
-      "title": "Why does everything important run on Linux?",
-      "channel": "Veritasium",
-      "publishedAt": "2026-12-15T14:00:07Z",
-      "thumbnail": "https://i.ytimg.com/vi/QazQbr7aFWo/hqdefault.jpg"
     }
   ]
 }

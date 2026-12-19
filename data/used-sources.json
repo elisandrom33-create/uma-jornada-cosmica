@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "source": "nasa-news-release",
@@ -252,6 +252,13 @@
       "title": "Roman Triumph",
       "used_at": "2026-12-18",
       "slug": "roma-o-triunfo-e-o-lembre-se-de-que-voce-e-mortal"
+    },
+    {
+      "source": "esa-webb",
+      "id": "https://esawebb.org/news/weic2623/",
+      "title": "Evidence stacks up: Webb details some of first stars to form",
+      "used_at": "2026-12-19",
+      "slug": "webb-hebe-primeiras-estrelas-universo"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Hebe: o Webb detalha algumas das primeiras estrelas a se formar, num universo de 440 milhões de anos",
+      "slug": "webb-hebe-primeiras-estrelas-universo",
+      "path": "/descobertas/webb-hebe-primeiras-estrelas-universo.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "O telescópio espacial James Webb, da NASA, da ESA e da CSA, trouxe a primeira evidência direta de estrelas como as primeiras a se formar no universo: Hebe, uma galáxia primitiva de quando o cosmos tinha 440 milhões de anos, parece cheia de estrelas de População III — massivas, brilhantes e feitas quase só de hidrogênio e hélio, sem elementos mais pesados.",
+      "published_at": "2026-12-19",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "ESA/Webb — James Webb Space Telescope — Evidence stacks up: Webb details some of first stars to form",
+          "url": "https://esawebb.org/news/weic2623/"
+        }
+      ],
+      "image": "https://cdn.esawebb.org/archives/images/screen/weic2623a.jpg",
+      "alt": "Imagem do NIRCam, do Webb, do campo GOODS-North, com milhares de galáxias; no canto inferior direito, um recorte ampliado mostra Hebe como uma mancha vertical rosa, branca e azul, com a galáxia GN-z11 abaixo dela.",
+      "caption": "Hebe e GN-z11 no campo GOODS-North, em imagem do NIRCam do Webb divulgada em 18 de dezembro de 2026. Crédito: NASA, ESA, CSA, STScI, B. Robertson (UC Santa Cruz), S. Tacchella (Cambridge), H. Übler (MPE), R. Maiolino (Cambridge), B. Johnson (CfA), M. Rieke (University of Arizona), D. Eisenstein (CfA), JADES Collaboration, GA-NIFS.",
+      "kicker": "Uma galáxia primitiva cheia de estrelas de hidrogênio e hélio — com a voz do audiolivro sobre o carbono do seu braço e o Sol de geração posterior.",
+      "image_source_url": "https://esawebb.org/images/weic2623a/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "ESA/Webb",
+      "image_license": "NASA, ESA, CSA, STScI, B. Robertson (UC Santa Cruz), S. Tacchella (Cambridge), H. Übler (MPE), R. Maiolino (Cambridge), B. Johnson (CfA), M. Rieke (University of Arizona), D. Eisenstein (CfA), JADES Collaboration, GA-NIFS"
+    },
     {
       "title": "Roma: o triunfo e o “lembre-se de que você é mortal”",
       "slug": "roma-o-triunfo-e-o-lembre-se-de-que-voce-e-mortal",

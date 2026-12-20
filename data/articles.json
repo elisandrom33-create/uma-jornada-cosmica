@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Solstício: um ano de pores do sol na mesma praia mostra o Sol mudando de lugar",
+      "slug": "solsticio-um-ano-de-por-do-sol",
+      "path": "/descobertas/solsticio-um-ano-de-por-do-sol.html",
+      "category": "Astronomia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "A foto do dia da NASA deste 20 de dezembro empilha o pôr do sol de cada mês, de dezembro de 2024 a dezembro de 2025, visto da mesma praia em Santa Monica, na Califórnia. O Sol não se põe sempre na mesma direção: amanhã, no solstício de dezembro, ele se põe o mais ao sul do oeste — o dia de menos luz no Hemisfério Norte e de mais luz no Hemisfério Sul.",
+      "published_at": "2026-12-20",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — Solstice: A Year of California Sunsets",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg",
+      "alt": "Treze faixas horizontais empilhadas mostram o pôr do sol mês a mês numa praia de Santa Monica, com um posto de salva-vidas à direita; o Sol aparece cada vez mais à direita até o meio do ano e depois volta para a esquerda.",
+      "caption": "A direção do pôr do sol em cada mês, de dezembro de 2024 a dezembro de 2025, vista de Santa Monica, Califórnia, com a câmera sempre voltada para o oeste — norte à direita, sul à esquerda. Foto do dia da NASA de 20 de dezembro de 2026. Crédito e copyright: Aaron Wilhelm, via APOD/NASA.",
+      "kicker": "Treze pores do sol na mesma praia, um para cada mês — com a voz do audiolivro sobre o céu que era relógio e calendário.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "Aaron Wilhelm",
+      "image_license": "Aaron Wilhelm — APOD/NASA"
+    },
     {
       "title": "Elemento por elemento: a Dragonfly ganha o instrumento que vai ler a superfície de Titã",
       "slug": "dragonfly-tita-elemento-por-elemento",

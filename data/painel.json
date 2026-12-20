@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-19T20:16:14-03:00",
+  "gerado_em": "2026-12-20T20:15:40-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 49,
-    "gratuitas": 37,
-    "exclusivas": 12,
+    "total": 52,
+    "gratuitas": 39,
+    "exclusivas": 13,
     "hoje": 3,
     "por_pilar": {
       "1": {
@@ -13,11 +13,11 @@
       },
       "2": {
         "nome": "Espaço, tempo, física e matemática",
-        "total": 6
+        "total": 8
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
-        "total": 6
+        "total": 7
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T07:30:00-03:00",
+        "proxima_execucao": "2026-12-21T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T07:45:00-03:00",
+        "proxima_execucao": "2026-12-21T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T08:21:00-03:00",
+        "proxima_execucao": "2026-12-21T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T12:00:00-03:00",
+        "proxima_execucao": "2026-12-21T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T12:30:00-03:00",
+        "proxima_execucao": "2026-12-21T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T13:46:00-03:00",
+        "proxima_execucao": "2026-12-21T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T18:00:00-03:00",
+        "proxima_execucao": "2026-12-21T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T18:39:00-03:00",
+        "proxima_execucao": "2026-12-21T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T19:48:00-03:00",
+        "proxima_execucao": "2026-12-21T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-20T20:00:00-03:00",
+        "proxima_execucao": "2026-12-21T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,11 +215,11 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-19T21:39:18Z",
+        "ts": "2026-12-20T21:39:24Z",
         "ciclo": "aquisicao-diaria",
         "status": "erro",
         "slug": null,
-        "titulo": "Aquisição 2026-12-19: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "titulo": "Aquisição 2026-12-20: 3 matéria(s) hoje; lista gratuita None, assinantes None",
         "motivo": null,
         "erros": [
           "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
@@ -227,81 +227,81 @@
         ]
       },
       {
-        "ts": "2026-12-19T12:40:49Z",
+        "ts": "2026-12-20T11:55:51Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "webb-hebe-primeiras-estrelas-universo",
-        "titulo": "Hebe: o Webb detalha algumas das primeiras estrelas a se formar, num universo de 440 milhões de anos",
+        "slug": "fotons-aviao-solo-comunicacao-quantica-nasa",
+        "titulo": "Um fóton de cada vez: a NASA fez um avião conversar com o solo em linguagem quântica",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-19T12:40:49Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "webb-hebe-primeiras-estrelas-universo",
-        "titulo": "Hebe: o Webb detalha algumas das primeiras estrelas a se formar, num universo de 440 milhões de anos",
-        "motivo": null,
-        "erros": [
-          "Instagram: imagem original (1280x620, ratio 2,06) recusada por aspect ratio; publicado com cópia recortada 1184x620 (1,91:1) — primeira tentativa falhou no staging, sem duplicar"
-        ]
-      },
-      {
-        "ts": "2026-12-19T12:40:49Z",
-        "ciclo": "diario",
-        "status": "erro",
-        "slug": "webb-hebe-primeiras-estrelas-universo",
-        "titulo": "Evidence stacks up: Webb details some of first stars to form",
-        "motivo": "commit 3cc57175406b07373c1d59672fbae157de03e6c5; deploy Vercel dpl_AEcDdRWdmAL7Jy35T7G4d4zvMF8F READY (production, mesmo SHA); trecho cap.17 áudio 12871,8-12894,25s (22s, 64kbps mono data URI, confirmado por transcrição faster-whisper); ao vivo HTTP 200 + título + áudio. Reconciliações por pushes simultâneos do bloco das 7h: d7a2c738 e a35f727a (catálogo final 49: Dragonfly exclusiva, Hebe, História, verificado ao vivo)",
-        "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Pushes simultâneos exclusiva/História sobrescreveram o catálogo duas vezes; reconciliado e verificado ao vivo com 49 matérias"
-        ]
-      },
-      {
-        "ts": "2026-12-19T12:38:26Z",
+        "ts": "2026-12-20T11:55:51Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "dragonfly-tita-elemento-por-elemento",
-        "titulo": "Elemento por elemento: a Dragonfly ganha o instrumento que vai ler a superfície de Titã",
+        "slug": "fotons-aviao-solo-comunicacao-quantica-nasa",
+        "titulo": "Um fóton de cada vez: a NASA fez um avião conversar com o solo em linguagem quântica",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-19T12:38:26Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "dragonfly-tita-elemento-por-elemento",
-        "titulo": "Elemento por elemento: a Dragonfly ganha o instrumento que vai ler a superfície de Titã",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-19T12:38:26Z",
+        "ts": "2026-12-20T11:55:51Z",
         "ciclo": "exclusivo",
         "status": "erro",
-        "slug": "dragonfly-tita-elemento-por-elemento",
-        "titulo": "Elemento por elemento: a Dragonfly ganha o instrumento que vai ler a superfície de Titã",
+        "slug": "fotons-aviao-solo-comunicacao-quantica-nasa",
+        "titulo": "Um fóton de cada vez: a NASA fez um avião conversar com o solo em linguagem quântica",
         "motivo": null,
         "erros": [
           "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Pushes simultaneos do bloco das 7h (gratuita 3cc5717, exclusiva d1716279, Historia 4f33808) sobrescreveram arquivos compartilhados; reconciliado em 5e217ddd (catalogo 49, as 3 de hoje) — outros trabalhadores tambem reconciliaram (d5934116, d7a2c738), conteudo convergente"
+          "Deploy automático atrasou: disparado manualmente via conector Vercel a partir do head 7347166; depois o deploy do e50b0d0 também apareceu READY"
         ]
       },
       {
-        "ts": "2026-12-19T12:37:33Z",
+        "ts": "2026-12-20T11:53:49Z",
         "ciclo": "historia",
         "status": "erro",
-        "slug": "o-relogio-de-agua-dos-egipcios",
-        "titulo": "O relógio de água dos egípcios: o tempo que pingava em Karnak",
+        "slug": "gilgamesh-a-mais-antiga-narrativa",
+        "titulo": "Gilgamesh: a mais antiga narrativa que a humanidade guardou",
         "motivo": null,
         "erros": [
-          "Openverse HTTP 429; imagem Wikimedia Commons CC0 (lago sagrado de Karnak)",
-          "pushes simultâneos do bloco das 7h sobrescreveram catálogo/listagens; reconciliado até 49 matérias com as 3 do dia (commits d5934116, 919ca9ab)"
+          "Openverse HTTP 429; imagem Wikimedia Commons CC0 (Tabuleta XI do Diluvio)",
+          "primeiro push falhou (head movido durante aprovacao: gratuita+exclusiva do dia entraram); reconciliado sobre e50b0d0d, catalogo 52 com as 3 do dia"
         ]
       },
       {
-        "ts": "2026-12-19T10:25:08Z",
+        "ts": "2026-12-20T11:49:28Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "solsticio-um-ano-de-por-do-sol",
+        "titulo": "Solstício: um ano de pores do sol na mesma praia mostra o Sol mudando de lugar",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-20T11:49:28Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "solsticio-um-ano-de-por-do-sol",
+        "titulo": "Solstício: um ano de pores do sol na mesma praia mostra o Sol mudando de lugar",
+        "motivo": null,
+        "erros": [
+          "Instagram: imagem original retrato 2211x4000 (ratio 0,55) fora do feed; publicada cópia 4:5 com laterais escuras preservando as 13 faixas mensais"
+        ]
+      },
+      {
+        "ts": "2026-12-20T11:49:28Z",
+        "ciclo": "diario",
+        "status": "erro",
+        "slug": "solsticio-um-ano-de-por-do-sol",
+        "titulo": "Solstice: A Year of California Sunsets",
+        "motivo": "commit 9c9dcd3d0d867c418de1948abb531051f27be940; deploy Vercel dpl_BxVooCpQTQPPENRToLcdi6mqvFWf READY (production, mesmo SHA); trecho cap.9 áudio 7256,46-7284,24s (28s, 64kbps mono data URI, confirmado por transcrição faster-whisper); ao vivo HTTP 200 + título + áudio; catálogo 50 matérias",
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
+          "Push aguardou aprovação ~1h35; nesse meio-tempo Em Pauta/Vídeos/Exclusiva do bloco das 7h também publicaram — exclusiva (e50b0d0d) reconciliou incluindo a gratuita; catálogo ao vivo conferido com a matéria presente"
+        ]
+      },
+      {
+        "ts": "2026-12-20T10:25:06Z",
         "ciclo": "newsletter-diaria",
         "status": "ok",
         "slug": null,
@@ -310,11 +310,11 @@
         "erros": []
       },
       {
-        "ts": "2026-12-18T21:39:17Z",
+        "ts": "2026-12-19T21:39:18Z",
         "ciclo": "aquisicao-diaria",
         "status": "erro",
         "slug": null,
-        "titulo": "Aquisição 2026-12-18: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "titulo": "Aquisição 2026-12-19: 3 matéria(s) hoje; lista gratuita None, assinantes None",
         "motivo": null,
         "erros": [
           "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",

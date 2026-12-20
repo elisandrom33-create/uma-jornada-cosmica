@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Gilgamesh: a mais antiga narrativa que a humanidade guardou",
+      "slug": "gilgamesh-a-mais-antiga-narrativa",
+      "path": "/descobertas/gilgamesh-a-mais-antiga-narrativa.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Um rei de Uruk perde o melhor amigo e percorre o mundo para tentar vencer a morte. O poema de Gilgamesh, escrito entre cerca de 2100 e 1200 a.C., é a mais antiga obra épica da literatura mundial — e o livro a visita sem nomeá-la.",
+      "published_at": "2026-12-20",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Gilgamesh",
+          "url": "https://www.worldhistory.org/gilgamesh/"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/British_Museum_Flood_Tablet.jpg/960px-British_Museum_Flood_Tablet.jpg",
+      "alt": "Tabuleta de argila neoassíria com escrita cuneiforme: a Tabuleta XI, a do Dilúvio, do Épico de Gilgamesh, guardada no Museu Britânico",
+      "caption": "A Tabuleta XI do Épico de Gilgamesh, a chamada Tabuleta do Dilúvio, da biblioteca de Assurbanipal (século VII a.C.), hoje no Museu Britânico. Foto: BabelStone, CC0, via Wikimedia Commons.",
+      "kicker": "Ele não venceu a morte. Voltou para casa e olhou para as muralhas que havia construído.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:British_Museum_Flood_Tablet.jpg",
+      "numero_capitulo": 8,
+      "titulo_capitulo": "Suméria: a escrita e os números",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "CC0 — BabelStone, via Wikimedia Commons"
+    },
+    {
       "title": "Um fóton de cada vez: a NASA fez um avião conversar com o solo em linguagem quântica",
       "slug": "fotons-aviao-solo-comunicacao-quantica-nasa",
       "path": "/descobertas/fotons-aviao-solo-comunicacao-quantica-nasa.html",

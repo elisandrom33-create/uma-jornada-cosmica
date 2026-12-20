@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "Um fóton de cada vez: a NASA fez um avião conversar com o solo em linguagem quântica",
+      "slug": "fotons-aviao-solo-comunicacao-quantica-nasa",
+      "path": "/descobertas/fotons-aviao-solo-comunicacao-quantica-nasa.html",
+      "category": "Tecnologia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "Pela primeira vez entre pesquisadores dos Estados Unidos, a NASA enviou partículas individuais de luz entre um avião e uma estação no solo. O teste, feito no Glenn Research Center, em Cleveland, é um passo inicial para redes quânticas nacionais que transmitam informação de forma mais eficiente e segura — ligando, um dia, aeronaves, espaçonaves e estações em terra.",
+      "published_at": "2026-12-20",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — NASA Takes Quantum Communications to Skies",
+          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+        }
+      ],
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
+      "alt": "Pequeno avião branco e azul, com hélices dianteiras, parado no aeroporto em Cleveland sob céu azul limpo, com um cone laranja ao fundo.",
+      "caption": "Em outubro de 2026, pesquisadores do Glenn Research Center, da NASA, em Cleveland, prepararam-se para decolar no avião PC-12 para testar enlaces de comunicação quântica. Crédito: NASA/Jef Janis.",
+      "kicker": "Partículas individuais de luz entre um avião e o telhado de um laboratório em Cleveland — com a voz do audiolivro sobre o mundo pequeno, feito de possibilidades.",
+      "image_source_url": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "numero_capitulo": 13,
+      "titulo_capitulo": "Dentro do átomo",
+      "credit_short": "NASA",
+      "image_license": "NASA/Jef Janis",
+      "exclusivo": true
+    },
+    {
       "title": "Solstício: um ano de pores do sol na mesma praia mostra o Sol mudando de lugar",
       "slug": "solsticio-um-ano-de-por-do-sol",
       "path": "/descobertas/solsticio-um-ano-de-por-do-sol.html",

@@ -280,6 +280,13 @@
       "title": "Solstice: A Year of California Sunsets",
       "used_at": "2026-12-20",
       "slug": "solsticio-um-ano-de-por-do-sol"
+    },
+    {
+      "source": "nasa-news-release",
+      "id": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "title": "NASA Takes Quantum Communications to Skies",
+      "used_at": "2026-12-20",
+      "slug": "fotons-aviao-solo-comunicacao-quantica-nasa"
     }
   ]
 }

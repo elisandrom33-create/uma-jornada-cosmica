@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-20T20:15:40-03:00",
+  "gerado_em": "2026-12-21T20:15:27-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 52,
-    "gratuitas": 39,
-    "exclusivas": 13,
+    "total": 55,
+    "gratuitas": 41,
+    "exclusivas": 14,
     "hoje": 3,
     "por_pilar": {
       "1": {
@@ -17,7 +17,7 @@
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
-        "total": 7
+        "total": 8
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
@@ -33,11 +33,11 @@
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
-        "total": 4
+        "total": 5
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 20
+        "total": 21
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T07:30:00-03:00",
+        "proxima_execucao": "2026-12-22T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T07:45:00-03:00",
+        "proxima_execucao": "2026-12-22T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T08:21:00-03:00",
+        "proxima_execucao": "2026-12-22T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -83,7 +83,7 @@
           2,
           4
         ],
-        "proxima_execucao": "2026-12-21T10:41:00-03:00",
+        "proxima_execucao": "2026-12-23T10:41:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T12:00:00-03:00",
+        "proxima_execucao": "2026-12-22T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T12:30:00-03:00",
+        "proxima_execucao": "2026-12-22T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T13:46:00-03:00",
+        "proxima_execucao": "2026-12-22T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T18:00:00-03:00",
+        "proxima_execucao": "2026-12-22T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T18:39:00-03:00",
+        "proxima_execucao": "2026-12-22T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T19:48:00-03:00",
+        "proxima_execucao": "2026-12-22T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-21T20:00:00-03:00",
+        "proxima_execucao": "2026-12-22T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,11 +215,11 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-20T21:39:24Z",
+        "ts": "2026-12-21T21:39:25Z",
         "ciclo": "aquisicao-diaria",
         "status": "erro",
         "slug": null,
-        "titulo": "Aquisição 2026-12-20: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "titulo": "Aquisição 2026-12-21: 3 matéria(s) hoje; lista gratuita None, assinantes None",
         "motivo": null,
         "erros": [
           "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
@@ -227,99 +227,95 @@
         ]
       },
       {
-        "ts": "2026-12-20T11:55:51Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "fotons-aviao-solo-comunicacao-quantica-nasa",
-        "titulo": "Um fóton de cada vez: a NASA fez um avião conversar com o solo em linguagem quântica",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-20T11:55:51Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "fotons-aviao-solo-comunicacao-quantica-nasa",
-        "titulo": "Um fóton de cada vez: a NASA fez um avião conversar com o solo em linguagem quântica",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-20T11:55:51Z",
-        "ciclo": "exclusivo",
-        "status": "erro",
-        "slug": "fotons-aviao-solo-comunicacao-quantica-nasa",
-        "titulo": "Um fóton de cada vez: a NASA fez um avião conversar com o solo em linguagem quântica",
-        "motivo": null,
-        "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Deploy automático atrasou: disparado manualmente via conector Vercel a partir do head 7347166; depois o deploy do e50b0d0 também apareceu READY"
-        ]
-      },
-      {
-        "ts": "2026-12-20T11:53:49Z",
+        "ts": "2026-12-21T12:06:51Z",
         "ciclo": "historia",
         "status": "erro",
-        "slug": "gilgamesh-a-mais-antiga-narrativa",
-        "titulo": "Gilgamesh: a mais antiga narrativa que a humanidade guardou",
+        "slug": "o-calendario-egipcio-sirio-nilo-365-dias",
+        "titulo": "O calendário egípcio: Sírio, o Nilo e os 365 dias",
         "motivo": null,
         "erros": [
-          "Openverse HTTP 429; imagem Wikimedia Commons CC0 (Tabuleta XI do Diluvio)",
-          "primeiro push falhou (head movido durante aprovacao: gratuita+exclusiva do dia entraram); reconciliado sobre e50b0d0d, catalogo 52 com as 3 do dia"
+          "Openverse HTTP 429; imagem Wikimedia Commons CC0 (zodiaco de Dendera, Shonagon)"
         ]
       },
       {
-        "ts": "2026-12-20T11:49:28Z",
+        "ts": "2026-12-21T10:25:26Z",
+        "ciclo": "newsletter-diaria",
+        "status": "erro",
+        "slug": "ngc-1365-grande-galaxia-espiral-barrada",
+        "titulo": null,
+        "motivo": "nao enviado: Klaviyo reauthorization_required ao criar template (create_email_template)",
+        "erros": [
+          "reauthorization_required: klaviyo sign-in expired"
+        ]
+      },
+      {
+        "ts": "2026-12-21T10:24:07Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "solsticio-um-ano-de-por-do-sol",
-        "titulo": "Solstício: um ano de pores do sol na mesma praia mostra o Sol mudando de lugar",
+        "slug": "metop-sg-b1-lanca-esta-noite-ler-atmosfera",
+        "titulo": "O vento adiou, mas é esta noite: o MetOp-SG-B1 sobe para ler a atmosfera da Terra",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-20T11:49:28Z",
+        "ts": "2026-12-21T10:24:07Z",
         "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "metop-sg-b1-lanca-esta-noite-ler-atmosfera",
+        "titulo": "O vento adiou, mas é esta noite: o MetOp-SG-B1 sobe para ler a atmosfera da Terra",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-21T10:24:07Z",
+        "ciclo": "exclusivo",
         "status": "erro",
-        "slug": "solsticio-um-ano-de-por-do-sol",
-        "titulo": "Solstício: um ano de pores do sol na mesma praia mostra o Sol mudando de lugar",
+        "slug": "metop-sg-b1-lanca-esta-noite-ler-atmosfera",
+        "titulo": "O vento adiou, mas é esta noite: o MetOp-SG-B1 sobe para ler a atmosfera da Terra",
         "motivo": null,
         "erros": [
-          "Instagram: imagem original retrato 2211x4000 (ratio 0,55) fora do feed; publicada cópia 4:5 com laterais escuras preservando as 13 faixas mensais"
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
         ]
       },
       {
-        "ts": "2026-12-20T11:49:28Z",
+        "ts": "2026-12-21T10:21:10Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "ngc-1365-grande-galaxia-espiral-barrada",
+        "titulo": "NGC 1365: a grande galáxia espiral barrada, uma ilha a 60 milhões de anos-luz",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-21T10:21:10Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "ngc-1365-grande-galaxia-espiral-barrada",
+        "titulo": "NGC 1365: a grande galáxia espiral barrada, uma ilha a 60 milhões de anos-luz",
+        "motivo": null,
+        "erros": [
+          "Facebook: imagem original 5300x4000 recusada (decoding limits); publicado com cópia 1600x1208 — primeira tentativa falhou antes de publicar, sem duplicar"
+        ]
+      },
+      {
+        "ts": "2026-12-21T10:21:10Z",
         "ciclo": "diario",
         "status": "erro",
-        "slug": "solsticio-um-ano-de-por-do-sol",
-        "titulo": "Solstice: A Year of California Sunsets",
-        "motivo": "commit 9c9dcd3d0d867c418de1948abb531051f27be940; deploy Vercel dpl_BxVooCpQTQPPENRToLcdi6mqvFWf READY (production, mesmo SHA); trecho cap.9 áudio 7256,46-7284,24s (28s, 64kbps mono data URI, confirmado por transcrição faster-whisper); ao vivo HTTP 200 + título + áudio; catálogo 50 matérias",
+        "slug": "ngc-1365-grande-galaxia-espiral-barrada",
+        "titulo": "NGC 1365: The Great Barred Spiral Galaxy",
+        "motivo": "commit c8c1292629910b9ec574e6eb8d389aeed6942893; deploy Vercel dpl_6TzkUCZ5p1SyvKQYKB6VCWYbV5xt READY (production, mesmo SHA); trecho cap.17 áudio 12961,0-13019,7s (59s, 64kbps mono data URI, confirmado por transcrição faster-whisper); ao vivo HTTP 200 + título + áudio; catálogo 53 matérias",
         "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Push aguardou aprovação ~1h35; nesse meio-tempo Em Pauta/Vídeos/Exclusiva do bloco das 7h também publicaram — exclusiva (e50b0d0d) reconciliou incluindo a gratuita; catálogo ao vivo conferido com a matéria presente"
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
         ]
       },
       {
-        "ts": "2026-12-20T10:25:06Z",
-        "ciclo": "newsletter-diaria",
+        "ts": "2026-12-21T10:14:58Z",
+        "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": null,
-        "motivo": "sem matéria nova hoje",
-        "erros": []
-      },
-      {
-        "ts": "2026-12-19T21:39:18Z",
-        "ciclo": "aquisicao-diaria",
-        "status": "erro",
-        "slug": null,
-        "titulo": "Aquisição 2026-12-19: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "titulo": "Study finds the brain knows when its sensory perceptions may be off",
         "motivo": null,
-        "erros": [
-          "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
-          "segmento Assinantes T68c9C: klaviyo get_segment falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo"
-        ]
+        "erros": []
       }
     ],
     "crons_ativos": 13,

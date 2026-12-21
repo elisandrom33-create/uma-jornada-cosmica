@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "O calendário egípcio: Sírio, o Nilo e os 365 dias",
+      "slug": "o-calendario-egipcio-sirio-nilo-365-dias",
+      "path": "/descobertas/o-calendario-egipcio-sirio-nilo-365-dias.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Os egípcios antigos regularam o ano pelo reaparecimento de Sírio, a estrela que chamavam de Sothis, e inventaram um ano civil de 365 dias: três estações, doze meses de trinta dias e cinco dias a mais no fim. Um calendário nascido do céu e do rio.",
+      "published_at": "2026-12-21",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Encyclopaedia Britannica — Calendar — The Egyptian calendar",
+          "url": "https://www.britannica.com/science/calendar/The-Egyptian-calendar"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Zodiaque_de_Dend%C3%A9ra_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_Egyptiennes_D_38_%3B_E_13482.jpg/960px-Zodiaque_de_Dend%C3%A9ra_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_Egyptiennes_D_38_%3B_E_13482.jpg",
+      "alt": "O zodíaco de Dendera, relevo circular de arenito do teto de uma capela do templo de Hator, hoje no Museu do Louvre, com figuras e constelações esculpidas em anéis concêntricos",
+      "caption": "O zodíaco de Dendera (c. 50 a.C.), relevo do teto de uma capela do templo de Hator, hoje no Museu do Louvre: o céu egípcio esculpido em pedra. Foto: Shonagon, CC0, via Wikimedia Commons.",
+      "kicker": "Porque o céu era o relógio e o calendário — e a estrela mais brilhante anunciava o rio.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Zodiaque_de_Dend%C3%A9ra_-_Mus%C3%A9e_du_Louvre_Antiquit%C3%A9s_Egyptiennes_D_38_;_E_13482.jpg",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "CC0 — Shonagon, via Wikimedia Commons"
+    },
+    {
       "title": "O vento adiou, mas é esta noite: o MetOp-SG-B1 sobe para ler a atmosfera da Terra",
       "slug": "metop-sg-b1-lanca-esta-noite-ler-atmosfera",
       "path": "/descobertas/metop-sg-b1-lanca-esta-noite-ler-atmosfera.html",

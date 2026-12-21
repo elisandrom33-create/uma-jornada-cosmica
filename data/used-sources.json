@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
       "source": "nasa-news-release",
@@ -294,6 +294,13 @@
       "title": "Gilgamesh",
       "used_at": "2026-12-20",
       "slug": "gilgamesh-a-mais-antiga-narrativa"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "title": "NGC 1365: The Great Barred Spiral Galaxy",
+      "used_at": "2026-12-21",
+      "slug": "ngc-1365-grande-galaxia-espiral-barrada"
     }
   ]
 }

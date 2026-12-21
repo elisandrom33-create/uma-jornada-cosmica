@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "NGC 1365: a grande galáxia espiral barrada, uma ilha a 60 milhões de anos-luz",
+      "slug": "ngc-1365-grande-galaxia-espiral-barrada",
+      "path": "/descobertas/ngc-1365-grande-galaxia-espiral-barrada.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "A foto do dia da NASA deste 21 de dezembro mostra a NGC 1365, chamada de Grande Galáxia Espiral Barrada: uma ilha de estrelas a cerca de 60 milhões de anos-luz, parte do Aglomerado de Fornax. A barra central canaliza gás para o buraco negro supermassivo do centro — e a formação de estrelas ali é 10 vezes mais intensa que na Via Láctea.",
+      "published_at": "2026-12-21",
+      "reading_minutes": 4,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day — NGC 1365: The Great Barred Spiral Galaxy",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg",
+      "alt": "Uma galáxia espiral colorida, com uma barra central bem visível, destaca-se no meio de um campo escuro de estrelas.",
+      "caption": "A NGC 1365, a Grande Galáxia Espiral Barrada, com estrelas da Via Láctea em primeiro plano. Foto do dia da NASA de 21 de dezembro de 2026. Crédito e copyright: Michele Hernandez Bayliss, via APOD/NASA.",
+      "kicker": "Uma ilha de estrelas a 60 milhões de anos-luz — com a voz do audiolivro sobre a teia cósmica.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "numero_capitulo": 17,
+      "titulo_capitulo": "As estrelas",
+      "credit_short": "Michele Hernandez Bayliss",
+      "image_license": "Michele Hernandez Bayliss — APOD/NASA"
+    },
     {
       "title": "Gilgamesh: a mais antiga narrativa que a humanidade guardou",
       "slug": "gilgamesh-a-mais-antiga-narrativa",

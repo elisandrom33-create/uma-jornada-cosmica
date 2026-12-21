@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "O vento adiou, mas é esta noite: o MetOp-SG-B1 sobe para ler a atmosfera da Terra",
+      "slug": "metop-sg-b1-lanca-esta-noite-ler-atmosfera",
+      "path": "/descobertas/metop-sg-b1-lanca-esta-noite-ler-atmosfera.html",
+      "category": "Oceanos",
+      "pilar": 7,
+      "pilar_nome": "Oceanos, natureza e planeta",
+      "summary": "Ventos em altitude adiaram a decolagem, e o lançamento do satélite meteorológico europeu MetOp-SG-B1 ficou para esta noite, às 21h36 (horário de Brasília), num Ariane 6 a partir da Guiana Francesa. Em órbita, ele se junta ao irmão lançado em 2025 para medir temperatura, chuva, nuvens e ventos — os dados que alimentam a previsão do tempo e a pesquisa do clima.",
+      "published_at": "2026-12-21",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "ESA — Agência Espacial Europeia — Watch live: MetOp-SG-B1 launch on Ariane 6",
+          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6"
+        }
+      ],
+      "image": "https://media.esa.int/global/public/common/image/2026/10/401880/image-thumb__401880__fit_medium/metop-second-generation-b-type-for-weather-forecasting.f21ea3fd.webp",
+      "alt": "Ilustração do satélite MetOp de segunda geração do tipo B, com uma única asa de painéis solares, sobre a curvatura da Terra e um grande sistema de nuvens em espiral.",
+      "caption": "O MetOp de segunda geração do tipo B, satélite europeu de previsão do tempo, sobre a Terra. Crédito: ESA.",
+      "kicker": "Ventos em altitude seguraram o satélite europeu de previsão do tempo por um dia; ele decola esta noite — com a voz do audiolivro sobre as folhas que viram antes da chuva.",
+      "image_source_url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "ESA",
+      "image_license": "ESA",
+      "exclusivo": true
+    },
+    {
       "title": "NGC 1365: a grande galáxia espiral barrada, uma ilha a 60 milhões de anos-luz",
       "slug": "ngc-1365-grande-galaxia-espiral-barrada",
       "path": "/descobertas/ngc-1365-grande-galaxia-espiral-barrada.html",

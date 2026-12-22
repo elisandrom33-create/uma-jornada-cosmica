@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     {
       "source": "nasa-news-release",
@@ -315,6 +315,27 @@
       "title": "Calendar — The Egyptian calendar",
       "used_at": "2026-12-21",
       "slug": "o-calendario-egipcio-sirio-nilo-365-dias"
+    },
+    {
+      "source": "mit-news",
+      "id": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+      "title": "Study finds the brain knows when its sensory perceptions may be off",
+      "used_at": "2026-12-22",
+      "slug": "cerebro-calcula-propria-incerteza-percepcao"
+    },
+    {
+      "source": "smithsonian",
+      "id": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/",
+      "title": "Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
+      "used_at": "2026-12-22",
+      "slug": "roger-chimpanze-marca-passo-coracao"
+    },
+    {
+      "source": "world-history-encyclopedia",
+      "id": "https://www.worldhistory.org/Code_of_Ur-Nammu/",
+      "title": "Code of Ur-Nammu",
+      "used_at": "2026-12-22",
+      "slug": "ur-nammu-o-primeiro-codigo-de-leis"
     }
   ]
 }

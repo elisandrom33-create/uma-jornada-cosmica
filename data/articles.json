@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,88 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Ur-Nammu: o primeiro código de leis que o mundo guardou",
+      "slug": "ur-nammu-o-primeiro-codigo-de-leis",
+      "path": "/descobertas/ur-nammu-o-primeiro-codigo-de-leis.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Cerca de 2100–2050 a.C., um rei sumério mandou gravar em barro 57 leis — o mais antigo código de leis que sobreviveu até nós. Em vez de olho por olho, multas em prata; e um prólogo que promete proteger o órfão e a viúva do poderoso.",
+      "published_at": "2026-12-22",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Code of Ur-Nammu",
+          "url": "https://www.worldhistory.org/Code_of_Ur-Nammu/"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Ur_Nammu_code_Istanbul.jpg/960px-Ur_Nammu_code_Istanbul.jpg",
+      "alt": "Tabuleta de argila com escrita cuneiforme do Código de Ur-Nammu, guardada nos Museus Arqueológicos de Istambul",
+      "caption": "A tabuleta do Código de Ur-Nammu, nos Museus Arqueológicos de Istambul: leis sumérias gravadas em escrita cuneiforme. Imagem: Istanbul Archaeology Museums, CC0, via Wikimedia Commons.",
+      "kicker": "E se a primeira lei escrita não pedisse vingança, mas reparação?",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ur_Nammu_code_Istanbul.jpg",
+      "numero_capitulo": 8,
+      "titulo_capitulo": "Suméria: a escrita e os números",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "CC0 — Istanbul Archaeology Museums, via Wikimedia Commons"
+    },
+    {
+      "title": "Roger, o chimpanzé de 35 anos que ganhou um marca-passo — e voltou a comandar a família",
+      "slug": "roger-chimpanze-marca-passo-coracao",
+      "path": "/descobertas/roger-chimpanze-marca-passo-coracao.html",
+      "category": "Ciência · Astrobiologia",
+      "pilar": 6,
+      "pilar_nome": "DNA, evolução e origem da vida",
+      "summary": "Roger, macho alfa de um grupo de mais de 20 chimpanzés num santuário da Flórida, teve o coração desacelerando até 35 batimentos por minuto. Em agosto, recebeu um marca-passo sem fios implantado direto no coração — o primeiro chimpanzé a passar pelo procedimento, segundo a Smithsonian Magazine — e no dia seguinte já estava de volta ao seu posto.",
+      "published_at": "2026-12-22",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine — Meet Roger, a 35-Year-Old Chimpanzee Who Just Made History After Becoming the First of His Species to Receive a Pacemaker",
+          "url": "https://www.smithsonianmag.com/smart-news/meet-roger-a-35-year-old-chimpanzee-who-just-made-history-after-becoming-the-first-of-his-species-to-receive-a-pacemaker-180990092/"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg/1280px-013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+      "alt": "Um chimpanzé macho alfa sentado na floresta, olhando para a câmera, com a pelagem escura e o rosto claro em destaque.",
+      "caption": "Um chimpanzé macho alfa na floresta de Kibale, em Uganda (foto ilustrativa, não é Roger). Crédito: Giles Laurent, CC BY-SA 4.0, via Wikimedia Commons.",
+      "kicker": "Um dedo oferecido duas vezes por semana revelou um coração falhando em silêncio. A solução veio da cardiologia humana — porque, por dentro, os dois corações parecem exatamente iguais.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:013_Alpha_male_chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg",
+      "numero_capitulo": 14,
+      "titulo_capitulo": "O código da vida",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0 — Giles Laurent via Wikimedia Commons",
+      "exclusivo": true
+    },
+    {
+      "title": "Como você sabe que pode ter ouvido errado? O cérebro calcula a própria incerteza",
+      "slug": "cerebro-calcula-propria-incerteza-percepcao",
+      "path": "/descobertas/cerebro-calcula-propria-incerteza-percepcao.html",
+      "category": "Consciência",
+      "pilar": 1,
+      "pilar_nome": "Mente, consciência e percepção",
+      "summary": "Um apito de uma só frequência, uma sirene ao longe, um rosto numa sala mal iluminada: às vezes perceber é difícil — e, segundo um estudo do MIT publicado na Nature Human Behavior, o cérebro sabe disso. Ao comparar pessoas com um modelo computacional, os pesquisadores mostraram que a confiança que sentimos na própria percepção acompanha, com precisão surpreendente, a incerteza real da tarefa.",
+      "published_at": "2026-12-22",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "MIT News — Massachusetts Institute of Technology — Study finds the brain knows when its sensory perceptions may be off",
+          "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221"
+        }
+      ],
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Perception-Confidence-01-press.jpg?itok=juYCdp-5",
+      "alt": "Colagem de uma pessoa de braços abertos e expressão de dúvida, cercada pela palavra “beep!” repetida em vermelho sobre fundo azul, com um ponto de interrogação sobre a cabeça.",
+      "caption": "De onde vem o apito? Ilustração do MIT News para o estudo sobre como o cérebro estima a incerteza da própria percepção. Crédito: MIT News; Getty Images.",
+      "kicker": "A mente não entrega só a resposta: entrega também o tamanho da própria dúvida.",
+      "image_source_url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+      "numero_capitulo": 19,
+      "titulo_capitulo": "O que é a consciência",
+      "credit_short": "MIT News",
+      "image_license": "MIT News; Getty Images"
+    },
     {
       "title": "O calendário egípcio: Sírio, o Nilo e os 365 dias",
       "slug": "o-calendario-egipcio-sirio-nilo-365-dias",

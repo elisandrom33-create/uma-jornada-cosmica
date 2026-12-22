@@ -1,15 +1,15 @@
 {
-  "gerado_em": "2026-12-21T20:15:27-03:00",
+  "gerado_em": "2026-12-22T20:15:31-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 55,
-    "gratuitas": 41,
-    "exclusivas": 14,
+    "total": 58,
+    "gratuitas": 43,
+    "exclusivas": 15,
     "hoje": 3,
     "por_pilar": {
       "1": {
         "nome": "Mente, consciência e percepção",
-        "total": 2
+        "total": 3
       },
       "2": {
         "nome": "Espaço, tempo, física e matemática",
@@ -17,7 +17,7 @@
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
-        "total": 8
+        "total": 9
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
@@ -29,7 +29,7 @@
       },
       "6": {
         "nome": "DNA, evolução e origem da vida",
-        "total": 5
+        "total": 6
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T07:30:00-03:00",
+        "proxima_execucao": "2026-12-23T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T07:45:00-03:00",
+        "proxima_execucao": "2026-12-23T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T08:21:00-03:00",
+        "proxima_execucao": "2026-12-23T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T12:00:00-03:00",
+        "proxima_execucao": "2026-12-23T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T12:30:00-03:00",
+        "proxima_execucao": "2026-12-23T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T13:46:00-03:00",
+        "proxima_execucao": "2026-12-23T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T18:00:00-03:00",
+        "proxima_execucao": "2026-12-23T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T18:39:00-03:00",
+        "proxima_execucao": "2026-12-23T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T19:48:00-03:00",
+        "proxima_execucao": "2026-12-23T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-22T20:00:00-03:00",
+        "proxima_execucao": "2026-12-23T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,11 +215,11 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-21T21:39:25Z",
+        "ts": "2026-12-22T21:39:37Z",
         "ciclo": "aquisicao-diaria",
         "status": "erro",
         "slug": null,
-        "titulo": "Aquisição 2026-12-21: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "titulo": "Aquisição 2026-12-22: 3 matéria(s) hoje; lista gratuita None, assinantes None",
         "motivo": null,
         "erros": [
           "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
@@ -227,93 +227,100 @@
         ]
       },
       {
-        "ts": "2026-12-21T12:06:51Z",
-        "ciclo": "historia",
-        "status": "erro",
-        "slug": "o-calendario-egipcio-sirio-nilo-365-dias",
-        "titulo": "O calendário egípcio: Sírio, o Nilo e os 365 dias",
-        "motivo": null,
-        "erros": [
-          "Openverse HTTP 429; imagem Wikimedia Commons CC0 (zodiaco de Dendera, Shonagon)"
-        ]
-      },
-      {
-        "ts": "2026-12-21T10:25:26Z",
-        "ciclo": "newsletter-diaria",
-        "status": "erro",
-        "slug": "ngc-1365-grande-galaxia-espiral-barrada",
-        "titulo": null,
-        "motivo": "nao enviado: Klaviyo reauthorization_required ao criar template (create_email_template)",
-        "erros": [
-          "reauthorization_required: klaviyo sign-in expired"
-        ]
-      },
-      {
-        "ts": "2026-12-21T10:24:07Z",
+        "ts": "2026-12-22T11:38:49Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "metop-sg-b1-lanca-esta-noite-ler-atmosfera",
-        "titulo": "O vento adiou, mas é esta noite: o MetOp-SG-B1 sobe para ler a atmosfera da Terra",
+        "slug": "cerebro-calcula-propria-incerteza-percepcao",
+        "titulo": "Como você sabe que pode ter ouvido errado? O cérebro calcula a própria incerteza",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-21T10:24:07Z",
+        "ts": "2026-12-22T11:38:49Z",
         "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "metop-sg-b1-lanca-esta-noite-ler-atmosfera",
-        "titulo": "O vento adiou, mas é esta noite: o MetOp-SG-B1 sobe para ler a atmosfera da Terra",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-21T10:24:07Z",
-        "ciclo": "exclusivo",
         "status": "erro",
-        "slug": "metop-sg-b1-lanca-esta-noite-ler-atmosfera",
-        "titulo": "O vento adiou, mas é esta noite: o MetOp-SG-B1 sobe para ler a atmosfera da Terra",
+        "slug": "cerebro-calcula-propria-incerteza-percepcao",
+        "titulo": "Como você sabe que pode ter ouvido errado? O cérebro calcula a própria incerteza",
         "motivo": null,
         "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
+          "imagem original 4000x2667; publicada copia 1600x1067 nas 3 redes",
+          "Threads: 2 tentativas rejeitadas antes de publicar (formato --media-item JSON/caminho absoluto), sem duplicar"
         ]
       },
       {
-        "ts": "2026-12-21T10:21:10Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "ngc-1365-grande-galaxia-espiral-barrada",
-        "titulo": "NGC 1365: a grande galáxia espiral barrada, uma ilha a 60 milhões de anos-luz",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-21T10:21:10Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "ngc-1365-grande-galaxia-espiral-barrada",
-        "titulo": "NGC 1365: a grande galáxia espiral barrada, uma ilha a 60 milhões de anos-luz",
-        "motivo": null,
-        "erros": [
-          "Facebook: imagem original 5300x4000 recusada (decoding limits); publicado com cópia 1600x1208 — primeira tentativa falhou antes de publicar, sem duplicar"
-        ]
-      },
-      {
-        "ts": "2026-12-21T10:21:10Z",
+        "ts": "2026-12-22T11:38:49Z",
         "ciclo": "diario",
         "status": "erro",
-        "slug": "ngc-1365-grande-galaxia-espiral-barrada",
-        "titulo": "NGC 1365: The Great Barred Spiral Galaxy",
-        "motivo": "commit c8c1292629910b9ec574e6eb8d389aeed6942893; deploy Vercel dpl_6TzkUCZ5p1SyvKQYKB6VCWYbV5xt READY (production, mesmo SHA); trecho cap.17 áudio 12961,0-13019,7s (59s, 64kbps mono data URI, confirmado por transcrição faster-whisper); ao vivo HTTP 200 + título + áudio; catálogo 53 matérias",
+        "slug": "cerebro-calcula-propria-incerteza-percepcao",
+        "titulo": "Study finds the brain knows when its sensory perceptions may be off",
+        "motivo": "commit 312290418558e5aea6c86486bf30329dd997c343; deploy producao READY dpl_E48VY8kwmE34rSLEnxFxkR3eW1Rd (commit seguinte 975cead Historia, incluindo o nosso; deploy do nosso SHA cancelado por supersessao); ao vivo HTTP 200 + titulo + audio; trecho cap.19 audio 14253,94-14283,24s (29s, 64kbps mono data URI, confirmado por transcricao faster-whisper); catalogo ao vivo 58 (3 hoje: pilares 1 gratuita, 6 exclusiva, 3 historia)",
         "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
+          "Hubble feed HTTP 403 nesta VM (demais ok)",
+          "primeiro push interrompido por reinicio do servico, head inalterado, repetido com seguranca; aprovacao demorou e exclusiva+historia publicaram em paralelo"
         ]
       },
       {
-        "ts": "2026-12-21T10:14:58Z",
+        "ts": "2026-12-22T11:38:48Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "roger-chimpanze-marca-passo-coracao",
+        "titulo": "Roger, o chimpanzé de 35 anos que ganhou um marca-passo — e voltou a comandar a família",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-22T11:38:48Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "roger-chimpanze-marca-passo-coracao",
+        "titulo": "Roger, o chimpanzé de 35 anos que ganhou um marca-passo — e voltou a comandar a família",
+        "motivo": null,
+        "erros": [
+          "compartilhar.py imagem_ok:false (Wikimedia 429 no script); imagem baixada via curl com UA de navegador e usada nas 3 redes"
+        ]
+      },
+      {
+        "ts": "2026-12-22T11:38:48Z",
+        "ciclo": "exclusivo",
+        "status": "erro",
+        "slug": "roger-chimpanze-marca-passo-coracao",
+        "titulo": "Roger, o chimpanzé de 35 anos que ganhou um marca-passo — e voltou a comandar a família",
+        "motivo": null,
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
+          "Openverse HTTP 429; imagem Wikimedia Commons CC BY-SA 4.0 (Giles Laurent, ilustrativa, não é Roger) — foto da fonte é © Save the Chimps",
+          "Primeiro push interrompido por reinício do serviço sem aplicar; head conferido inalterado e push repetido com sucesso",
+          "Push incluiu também a gratuita de hoje já no catálogo local (cerebro-calcula-propria-incerteza-percepcao)"
+        ]
+      },
+      {
+        "ts": "2026-12-22T11:32:58Z",
+        "ciclo": "historia",
+        "status": "erro",
+        "slug": "ur-nammu-o-primeiro-codigo-de-leis",
+        "titulo": "Ur-Nammu: o primeiro código de leis que o mundo guardou",
+        "motivo": null,
+        "erros": [
+          "Openverse HTTP 429; imagem Wikimedia Commons CC0 (tabuleta de Ur-Nammu, Istanbul Archaeology Museums)",
+          "Primeira tentativa de push interrompida por restart do servico; head inalterado (b3f2c06d), push repetido com seguranca",
+          "Push incluiu cerebro/roger de hoje que ja estavam no espelho/catalogo mas ainda nao no repo"
+        ]
+      },
+      {
+        "ts": "2026-12-22T10:25:18Z",
+        "ciclo": "newsletter-diaria",
+        "status": "ok",
+        "slug": null,
+        "titulo": null,
+        "motivo": "sem matéria nova hoje",
+        "erros": []
+      },
+      {
+        "ts": "2026-12-22T10:12:06Z",
         "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": "Study finds the brain knows when its sensory perceptions may be off",
+        "titulo": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
         "motivo": null,
         "erros": []
       }

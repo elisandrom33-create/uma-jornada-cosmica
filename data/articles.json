@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "O foguete que voltou inteiro: a Starship foi apanhada nas duas metades — e agora precisa voar de novo",
+      "slug": "starship-volta-inteira-primeira-vez",
+      "path": "/descobertas/starship-volta-inteira-primeira-vez.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "Pela primeira vez, um foguete foi à órbita e voltou inteiro à Terra, segundo a Scientific American: o propulsor da Starship foi apanhado pela torre na segunda-feira e a nave, na terça, após mais de 14 voltas ao redor do planeta. Apanhar, porém, ainda não é reutilizar — e é nessa diferença que mora a próxima pergunta.",
+      "published_at": "2026-12-23",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
+          "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"
+        }
+      ],
+      "image": "https://static.scientificamerican.com/dam/asset/379bdd88-e64e-41f6-9030-689523df502f/Screenshot-2026-12-22-at-11-33-30-AM.png?m=1797969804.273&w=1200",
+      "alt": "A nave Starship, vertical e com os motores acesos, ao lado da torre de lançamento sobre a planície costeira do Texas, entre nuvens de vapor.",
+      "caption": "A Starship junto à torre de lançamento no Texas, em imagem publicada pela Scientific American na cobertura do voo 16. Crédito: Scientific American.",
+      "kicker": "Apanhar um foguete é o feito. Fazê-lo voar de novo é a era.",
+      "image_source_url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+      "numero_capitulo": 27,
+      "titulo_capitulo": "A sombra das estrelas",
+      "credit_short": "Scientific American",
+      "image_license": "Scientific American"
+    },
     {
       "title": "Ur-Nammu: o primeiro código de leis que o mundo guardou",
       "slug": "ur-nammu-o-primeiro-codigo-de-leis",

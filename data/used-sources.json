@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "source": "nasa-news-release",
@@ -336,6 +336,13 @@
       "title": "Code of Ur-Nammu",
       "used_at": "2026-12-22",
       "slug": "ur-nammu-o-primeiro-codigo-de-leis"
+    },
+    {
+      "source": "scientific-american",
+      "id": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/",
+      "title": "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
+      "used_at": "2026-12-23",
+      "slug": "starship-volta-inteira-primeira-vez"
     }
   ]
 }

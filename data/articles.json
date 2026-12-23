@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Sessenta: o número dos relojoeiros que nasceu na Mesopotâmia",
+      "slug": "sessenta-o-numero-dos-relojoeiros",
+      "path": "/descobertas/sessenta-o-numero-dos-relojoeiros.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Por que a hora tem sessenta minutos, e não cem? A resposta está nas tabuletas de barro dos matemáticos da antiga Babilônia, que contavam em base 60 — um sistema tão bom para dividir que o relógio nunca conseguiu abandoná-lo.",
+      "published_at": "2026-12-23",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Encyclopaedia Britannica — Mathematics — Ancient mathematical sources",
+          "url": "https://www.britannica.com/science/mathematics/Ancient-mathematical-sources"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/YBC-7289-OBV-labeled.jpg/960px-YBC-7289-OBV-labeled.jpg",
+      "alt": "Tabuleta de argila babilônica YBC 7289, da coleção de Yale, com um quadrado e suas diagonais desenhados e números cuneiformes anotados",
+      "caption": "A tabuleta YBC 7289, da coleção babilônica de Yale: um quadrado, suas diagonais e a raiz quadrada de 2 escrita em base 60 — 1, 24, 51, 10. Imagem: Yale Peabody Museum, CC0, via Wikimedia Commons.",
+      "kicker": "Você usa a aritmética de um escriba babilônico toda vez que olha para o relógio — sem saber.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:YBC-7289-OBV-labeled.jpg",
+      "numero_capitulo": 8,
+      "titulo_capitulo": "Suméria: a escrita e os números",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "CC0 — Yale Peabody Museum, via Wikimedia Commons"
+    },
+    {
       "title": "E se o plástico nascesse do ar? Químicos fazem material reciclável com o CO₂ que respiramos",
       "slug": "plastico-do-ar-co2-que-vira-material",
       "path": "/descobertas/plastico-do-ar-co2-que-vira-material.html",

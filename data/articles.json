@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "E se o plástico nascesse do ar? Químicos fazem material reciclável com o CO₂ que respiramos",
+      "slug": "plastico-do-ar-co2-que-vira-material",
+      "path": "/descobertas/plastico-do-ar-co2-que-vira-material.html",
+      "category": "Oceanos",
+      "pilar": 7,
+      "pilar_nome": "Oceanos, natureza e planeta",
+      "summary": "Uma mistura líquida exposta ao ar comum virou plástico em segundos, à temperatura ambiente, sem pressão nem catalisadores, segundo estudo publicado na Science e relatado pela Smithsonian Magazine. O segredo está em ligações que se desfazem e se refazem — como ímãs, não como solda. É uma promessa de laboratório, com custo ainda em aberto, mas ela muda a pergunta: e se o resíduo fosse matéria-prima?",
+      "published_at": "2026-12-23",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine — Scientists Invent a Technique That Pulls Planet-Warming Carbon Dioxide Out of the Air and Repurposes It Into Recyclable Plastic",
+          "url": "https://www.smithsonianmag.com/smart-news/scientists-invent-a-technique-that-pull-planet-warming-carbon-dioxide-out-of-the-air-and-repurposes-it-into-make-recyclable-plastic-180990099/"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Factory_sunset.jpg/1280px-Factory_sunset.jpg",
+      "alt": "Chaminés de uma fábrica ao pôr do sol, com fumaça subindo contra um céu laranja e escuro.",
+      "caption": "Fábrica ao pôr do sol (foto ilustrativa, não é o laboratório do estudo). Crédito: David DeHetre, CC BY 2.0, via Wikimedia Commons.",
+      "kicker": "Uma mistura líquida, o ar de uma sala e alguns segundos: químicos fizeram plástico a partir do CO₂ — com ligações que se desfazem como ímãs se separam.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Factory_sunset.jpg",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "CC BY 2.0 — David DeHetre via Wikimedia Commons",
+      "exclusivo": true
+    },
+    {
       "title": "O foguete que voltou inteiro: a Starship foi apanhada nas duas metades — e agora precisa voar de novo",
       "slug": "starship-volta-inteira-primeira-vez",
       "path": "/descobertas/starship-volta-inteira-primeira-vez.html",

@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,31 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Um painel solar de 2 milímetros no olho: o implante que devolve letras a quem perdeu o centro da visão",
+      "slug": "painel-solar-no-olho-implante-prima-restaurar-visao",
+      "path": "/descobertas/painel-solar-no-olho-implante-prima-restaurar-visao.html",
+      "category": "Tecnologia",
+      "pilar": 5,
+      "pilar_nome": "Tecnologia e humanidade",
+      "summary": "Olhar diretamente para um rosto e vê-lo desaparecer do centro: é assim que a degeneração macular rouba a leitura, o reconhecimento e o café da manhã. Segundo a Scientific American, um chip de 2 milímetros com 378 pixels que funcionam como minúsculos painéis solares, aprovado na Europa em julho, restaurou parte dessa visão em 81% dos pacientes de um ensaio clínico — alguns voltaram a ler livros.",
+      "published_at": "2026-12-27",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — A tiny solar panel in the eye can restore sight after vision loss",
+          "url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/"
+        }
+      ],
+      "image": "https://static.scientificamerican.com/dam/asset/ce8d5d28-7c75-4cb5-a643-64ebd1dc2e61/PRIMA-implant.png?m=1797875114.45&w=1200",
+      "alt": "Um pequeno chip segurado entre pinças: o implante PRIMA, de 2 milímetros de largura.",
+      "caption": "O implante PRIMA, chip de 2 milímetros implantado sob a retina. Crédito: Science Corporation, via Scientific American.",
+      "kicker": "A estrada até o cérebro continua lá. Faltava quem traduzisse a luz no começo dela.",
+      "image_source_url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+      "credit_short": "Science Corporation",
+      "image_license": "Science Corporation, via Scientific American"
+    },
     {
       "title": "Sessenta: o número dos relojoeiros que nasceu na Mesopotâmia",
       "slug": "sessenta-o-numero-dos-relojoeiros",

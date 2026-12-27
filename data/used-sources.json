@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "items": [
     {
       "source": "nasa-news-release",
@@ -357,6 +357,13 @@
       "title": "Mathematics — Ancient mathematical sources",
       "used_at": "2026-12-23",
       "slug": "sessenta-o-numero-dos-relojoeiros"
+    },
+    {
+      "source": "scientific-american",
+      "id": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+      "title": "A tiny solar panel in the eye can restore sight after vision loss",
+      "used_at": "2026-12-27",
+      "slug": "painel-solar-no-olho-implante-prima-restaurar-visao"
     }
   ]
 }

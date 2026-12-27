@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "Ver sem iluminar: físicos leem um átomo que nunca entrou no feixe de luz",
+      "slug": "ver-atomo-sem-iluminar-polaritons",
+      "path": "/descobertas/ver-atomo-sem-iluminar-polaritons.html",
+      "category": "Tecnologia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "Como saber o estado de uma coisa sem tocá-la — se, no mundo quântico, o próprio ato de medir destrói o que se queria saber? Segundo o MIT News, físicos do MIT usaram polaritons, quasipartículas metade luz, metade matéria, para ler o estado quântico de um único átomo fora do feixe, em dezenas de microssegundos e mais de 100 vezes mais rápido que os métodos usuais, sem destruí-lo. O átomo não foi iluminado: quem carregou a notícia foi a luz que passou ao lado.",
+      "published_at": "2026-12-27",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "MIT News — Physicists use light to “see” an atom, without actually illuminating it",
+          "url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223"
+        }
+      ],
+      "image": "https://news.mit.edu/sites/default/files/images/202612/MIT-rydberg_atom-01-press.jpg",
+      "alt": "Ilustração de um átomo de Rydberg, círculo amarelo no centro, interagindo com linhas amarelas que representam um polariton de Rydberg abaixo dele.",
+      "caption": "Representação de um átomo de Rydberg (círculo amarelo, no centro) interagindo de forma não destrutiva com um polariton de Rydberg (linhas amarelas abaixo do átomo). Crédito: Sampson Wilcox, RLE, via MIT News.",
+      "kicker": "O átomo nunca entrou na luz. Quem contou o segredo dele foi a luz que passou ao lado — e saiu diferente.",
+      "image_source_url": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+      "numero_capitulo": 13,
+      "titulo_capitulo": "Dentro do átomo",
+      "credit_short": "MIT News",
+      "image_license": "Sampson Wilcox, RLE, via MIT News",
+      "exclusivo": true
+    },
+    {
       "title": "Um painel solar de 2 milímetros no olho: o implante que devolve letras a quem perdeu o centro da visão",
       "slug": "painel-solar-no-olho-implante-prima-restaurar-visao",
       "path": "/descobertas/painel-solar-no-olho-implante-prima-restaurar-visao.html",

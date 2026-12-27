@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-22T20:15:31-03:00",
+  "gerado_em": "2026-12-27T20:16:40-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 58,
-    "gratuitas": 43,
-    "exclusivas": 15,
+    "total": 64,
+    "gratuitas": 47,
+    "exclusivas": 17,
     "hoje": 3,
     "por_pilar": {
       "1": {
@@ -13,11 +13,11 @@
       },
       "2": {
         "nome": "Espaço, tempo, física e matemática",
-        "total": 8
+        "total": 9
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
-        "total": 9
+        "total": 11
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
@@ -25,7 +25,7 @@
       },
       "5": {
         "nome": "Tecnologia e humanidade",
-        "total": 1
+        "total": 2
       },
       "6": {
         "nome": "DNA, evolução e origem da vida",
@@ -33,11 +33,11 @@
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
-        "total": 5
+        "total": 6
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 21
+        "total": 22
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T07:30:00-03:00",
+        "proxima_execucao": "2026-12-28T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T07:45:00-03:00",
+        "proxima_execucao": "2026-12-28T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T08:21:00-03:00",
+        "proxima_execucao": "2026-12-28T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -83,7 +83,7 @@
           2,
           4
         ],
-        "proxima_execucao": "2026-12-23T10:41:00-03:00",
+        "proxima_execucao": "2026-12-28T10:41:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T12:00:00-03:00",
+        "proxima_execucao": "2026-12-28T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T12:30:00-03:00",
+        "proxima_execucao": "2026-12-28T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T13:46:00-03:00",
+        "proxima_execucao": "2026-12-28T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T18:00:00-03:00",
+        "proxima_execucao": "2026-12-28T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T18:39:00-03:00",
+        "proxima_execucao": "2026-12-28T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T19:48:00-03:00",
+        "proxima_execucao": "2026-12-28T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-23T20:00:00-03:00",
+        "proxima_execucao": "2026-12-28T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,11 +215,11 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-22T21:39:37Z",
+        "ts": "2026-12-27T21:39:36Z",
         "ciclo": "aquisicao-diaria",
         "status": "erro",
         "slug": null,
-        "titulo": "Aquisição 2026-12-22: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "titulo": "Aquisição 2026-12-27: 3 matéria(s) hoje; lista gratuita None, assinantes None",
         "motivo": null,
         "erros": [
           "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
@@ -227,100 +227,97 @@
         ]
       },
       {
-        "ts": "2026-12-22T11:38:49Z",
+        "ts": "2026-12-27T10:39:25Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "cerebro-calcula-propria-incerteza-percepcao",
-        "titulo": "Como você sabe que pode ter ouvido errado? O cérebro calcula a própria incerteza",
+        "slug": "ver-atomo-sem-iluminar-polaritons",
+        "titulo": "Ver sem iluminar: físicos leem um átomo que nunca entrou no feixe de luz",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-22T11:38:49Z",
+        "ts": "2026-12-27T10:39:25Z",
         "ciclo": "compartilhamento",
         "status": "erro",
-        "slug": "cerebro-calcula-propria-incerteza-percepcao",
-        "titulo": "Como você sabe que pode ter ouvido errado? O cérebro calcula a própria incerteza",
+        "slug": "ver-atomo-sem-iluminar-polaritons",
+        "titulo": "Ver sem iluminar: físicos leem um átomo que nunca entrou no feixe de luz",
         "motivo": null,
         "erros": [
-          "imagem original 4000x2667; publicada copia 1600x1067 nas 3 redes",
-          "Threads: 2 tentativas rejeitadas antes de publicar (formato --media-item JSON/caminho absoluto), sem duplicar"
+          "imagem original 3000x2000; publicada cópia 1600x1067 nas 3 redes"
         ]
       },
       {
-        "ts": "2026-12-22T11:38:49Z",
-        "ciclo": "diario",
-        "status": "erro",
-        "slug": "cerebro-calcula-propria-incerteza-percepcao",
-        "titulo": "Study finds the brain knows when its sensory perceptions may be off",
-        "motivo": "commit 312290418558e5aea6c86486bf30329dd997c343; deploy producao READY dpl_E48VY8kwmE34rSLEnxFxkR3eW1Rd (commit seguinte 975cead Historia, incluindo o nosso; deploy do nosso SHA cancelado por supersessao); ao vivo HTTP 200 + titulo + audio; trecho cap.19 audio 14253,94-14283,24s (29s, 64kbps mono data URI, confirmado por transcricao faster-whisper); catalogo ao vivo 58 (3 hoje: pilares 1 gratuita, 6 exclusiva, 3 historia)",
-        "erros": [
-          "Hubble feed HTTP 403 nesta VM (demais ok)",
-          "primeiro push interrompido por reinicio do servico, head inalterado, repetido com seguranca; aprovacao demorou e exclusiva+historia publicaram em paralelo"
-        ]
-      },
-      {
-        "ts": "2026-12-22T11:38:48Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "roger-chimpanze-marca-passo-coracao",
-        "titulo": "Roger, o chimpanzé de 35 anos que ganhou um marca-passo — e voltou a comandar a família",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-22T11:38:48Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "roger-chimpanze-marca-passo-coracao",
-        "titulo": "Roger, o chimpanzé de 35 anos que ganhou um marca-passo — e voltou a comandar a família",
-        "motivo": null,
-        "erros": [
-          "compartilhar.py imagem_ok:false (Wikimedia 429 no script); imagem baixada via curl com UA de navegador e usada nas 3 redes"
-        ]
-      },
-      {
-        "ts": "2026-12-22T11:38:48Z",
+        "ts": "2026-12-27T10:39:25Z",
         "ciclo": "exclusivo",
         "status": "erro",
-        "slug": "roger-chimpanze-marca-passo-coracao",
-        "titulo": "Roger, o chimpanzé de 35 anos que ganhou um marca-passo — e voltou a comandar a família",
+        "slug": "ver-atomo-sem-iluminar-polaritons",
+        "titulo": "Ver sem iluminar: físicos leem um átomo que nunca entrou no feixe de luz",
         "motivo": null,
         "erros": [
           "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Openverse HTTP 429; imagem Wikimedia Commons CC BY-SA 4.0 (Giles Laurent, ilustrativa, não é Roger) — foto da fonte é © Save the Chimps",
-          "Primeiro push interrompido por reinício do serviço sem aplicar; head conferido inalterado e push repetido com sucesso",
-          "Push incluiu também a gratuita de hoje já no catálogo local (cerebro-calcula-propria-incerteza-percepcao)"
+          "Nature feed HTTP 503 no fetch_fontes (candidatos 48h só Scientific American, mesma fonte da gratuita; pauta MIT de 23/12 escolhida por pilar 2 diferente)",
+          "Push incluiu também a gratuita de hoje já no catálogo local (painel-solar-no-olho-implante-prima-restaurar-visao)"
         ]
       },
       {
-        "ts": "2026-12-22T11:32:58Z",
-        "ciclo": "historia",
+        "ts": "2026-12-27T10:39:15Z",
+        "ciclo": "compartilhamento",
         "status": "erro",
-        "slug": "ur-nammu-o-primeiro-codigo-de-leis",
-        "titulo": "Ur-Nammu: o primeiro código de leis que o mundo guardou",
+        "slug": "painel-solar-no-olho-implante-prima-restaurar-visao",
+        "titulo": "Um painel solar de 2 milímetros no olho: o implante que devolve letras a quem perdeu o centro da visão",
         "motivo": null,
         "erros": [
-          "Openverse HTTP 429; imagem Wikimedia Commons CC0 (tabuleta de Ur-Nammu, Istanbul Archaeology Museums)",
-          "Primeira tentativa de push interrompida por restart do servico; head inalterado (b3f2c06d), push repetido com seguranca",
-          "Push incluiu cerebro/roger de hoje que ja estavam no espelho/catalogo mas ainda nao no repo"
+          "OneSignal HTTP 200 sem entrega: nenhum inscrito"
         ]
       },
       {
-        "ts": "2026-12-22T10:25:18Z",
-        "ciclo": "newsletter-diaria",
+        "ts": "2026-12-27T10:39:15Z",
+        "ciclo": "diario",
         "status": "ok",
-        "slug": null,
-        "titulo": null,
-        "motivo": "sem matéria nova hoje",
+        "slug": "painel-solar-no-olho-implante-prima-restaurar-visao",
+        "titulo": "Um painel solar de 2 milímetros no olho: o implante que devolve letras a quem perdeu o centro da visão",
+        "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-22T10:12:06Z",
+        "ts": "2026-12-27T10:25:45Z",
+        "ciclo": "newsletter-diaria",
+        "status": "erro",
+        "slug": "painel-solar-no-olho-implante-prima-restaurar-visao",
+        "titulo": null,
+        "motivo": "nao enviado: Klaviyo reauthorization_required ao criar template (create_email_template); nenhum template/campanha criado",
+        "erros": [
+          "reauthorization_required: klaviyo sign-in expired"
+        ]
+      },
+      {
+        "ts": "2026-12-27T10:15:39Z",
         "ciclo": "fontes-expandidas",
-        "status": "ok",
+        "status": "erro",
         "slug": null,
-        "titulo": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+        "titulo": "Inside the troubled mind behind modern anthropology",
+        "motivo": null,
+        "erros": [
+          "Nature: HTTP Error 503: Backend is unhealthy"
+        ]
+      },
+      {
+        "ts": "2026-12-27T10:11:49Z",
+        "ciclo": "fontes-expandidas",
+        "status": "erro",
+        "slug": null,
+        "titulo": "Inside the troubled mind behind modern anthropology",
+        "motivo": null,
+        "erros": [
+          "Nature: HTTP Error 503: Backend is unhealthy"
+        ]
+      },
+      {
+        "ts": "2026-12-23T12:21:28Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "plastico-do-ar-co2-que-vira-material",
+        "titulo": "E se o plástico nascesse do ar? Químicos fazem material reciclável com o CO₂ que respiramos",
         "motivo": null,
         "erros": []
       }

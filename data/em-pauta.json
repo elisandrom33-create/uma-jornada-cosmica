@@ -1,45 +1,35 @@
 {
-  "updated": "2026-12-26T16:49:49Z",
+  "updated": "2026-12-27T09:56:49Z",
   "items": [
     {
-      "title": "January full Lua 2027: When, where and how to see the Wolf Lua",
-      "title_en": "January full moon 2027: When, where and how to see the Wolf Moon",
-      "summary": "Your guide to January's full Wolf Lua, from peak vezes to skywatching highlights.",
-      "summary_en": "Your guide to January's full Wolf Moon, from peak times to skywatching highlights.",
-      "source": "Space.com",
-      "source_url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
-      "published_at": "2026-12-26T16:00:00Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/nv37wPcF2em9xQLE8ZAymT-1920-80.jpg"
-    },
-    {
-      "title": "Don't miss the Lua, Júpiter and Marte complete a stunning celestial lineup tonight",
-      "title_en": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-      "summary": "The gas giant Júpiter and the waning Lua will meet for a gorgeous rendezvous overnight on Dec. 26-27.",
-      "summary_en": "The gas giant Jupiter and the waning moon will meet for a gorgeous rendezvous overnight on Dec. 26-27.",
-      "source": "Space.com",
-      "source_url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
-      "published_at": "2026-12-26T11:00:00Z",
-      "image": "https://cdn.mos.cms.futurecdn.net/NGURWotKCeUsvReVB3mX2N-1920-80.jpg"
-    },
-    {
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "title_en": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Dia Descobrir the cosmos!",
-      "summary_en": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+      "title": "Foto do dia: meteoros Geminidas sobre a cachoeira de Mangyu",
+      "title_en": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "summary": "Mais de cem meteoros foram registrados em exposições somadas ao longo da noite de 14 para 15 de dezembro, diante da cachoeira de Mangyu, na província de Yunnan, China. A constelação de Órion aparece no canto inferior esquerdo, enquanto a faixa tênue da Via Láctea cruza a paisagem.",
+      "summary_en": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
       "source": "NASA",
-      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "published_at": "2026-12-26T05:05:00Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1024&h=822&fit=clip"
+      "source_url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "published_at": "2026-12-27T05:05:00Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=768&h=1024&fit=clip"
     },
     {
-      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-      "title_en": "UNESCO warns that a Mediterranean tsunami is inevitable",
-      "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters.",
-      "summary_en": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters.",
+      "title": "IA pode ter resolvido um dos maiores mistérios da matemática, mas nenhum humano entende a prova",
+      "title_en": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "summary": "Após mais de 165 anos, um dos problemas não resolvidos mais famosos da matemática pode finalmente ter encontrado seu rival. O matemático Levent Alpöge usou IA para produzir uma suposta prova da hipótese de Riemann generalizada, publicada como mais de 17 milhões de linhas de código.",
+      "summary_en": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code.",
       "source": "ScienceDaily",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-      "published_at": "2026-12-24T17:40:53Z",
-      "image": "https://www.sciencedaily.com/images/1920/mediterranean-tsunami.webp"
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "published_at": "2026-12-26T17:47:54Z",
+      "image": "https://www.sciencedaily.com/images/1920/humanoid-ai-robot-hologram-screen-solving-physics-math-problems.webp"
+    },
+    {
+      "title": "Cientistas descobrem motivo surpreendente pelo qual o coração não consegue se curar sozinho",
+      "title_en": "Scientists discover a surprising reason why your heart can’t heal itself",
+      "summary": "Cientistas descobriram que a maquinaria responsável por manter o coração batendo também impede ativamente que suas células musculares se regenerem. Desbloquear essa capacidade reprimida poderia, no futuro, levar a novas formas de reparar corações danificados.",
+      "summary_en": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+      "source": "ScienceDaily",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+      "published_at": "2026-12-26T12:50:01Z",
+      "image": "https://www.sciencedaily.com/images/1920/human-heart-anatomy-health-bandage.webp"
     }
   ]
 }

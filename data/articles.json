@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "As fichas de barro: lembrar para além da cabeça",
+      "slug": "as-fichas-de-barro-lembrar-para-alem-da-cabeca",
+      "path": "/descobertas/as-fichas-de-barro-lembrar-para-alem-da-cabeca.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Antes da escrita, contas se guardavam com bolinhas de barro: um cone, uma medida de grão; um ovoide, um jarro de óleo. Quando essas fichas foram seladas numa bola oca e apertadas contra a superfície, a marca passou a dizer o que havia dentro — e a memória ganhou um corpo fora da cabeça.",
+      "published_at": "2026-12-27",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Denise Schmandt-Besserat — Universidade do Texas em Austin — Tokens and Writing: the Cognitive Development",
+          "url": "https://sites.utexas.edu/dsb/wp-content/uploads/sites/3043/2014/01/TokensWriting_the_Cognitive_Development.pdf"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Accountancy_clay_envelope_Louvre_Sb1932.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "alt": "Bola de barro oca do período de Uruk, vinda de Susa, exposta no Louvre, com as pequenas fichas de contabilidade que ela guardava exibidas abaixo dela",
+      "caption": "Bola de barro oca (envelope de contabilidade) do período de Uruk, vinda de Susa, com o conjunto de fichas que guardava — peça Sb 1932 do Museu do Louvre. Foto: Marie-Lan Nguyen, CC BY 2.5, via Wikimedia Commons.",
+      "kicker": "A escrita pode ter começado como contabilidade: fichas de barro apertadas contra uma bola selada.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Accountancy_clay_envelope_Louvre_Sb1932.jpg",
+      "numero_capitulo": 8,
+      "titulo_capitulo": "Suméria: a escrita e os números",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "CC BY 2.5 — Marie-Lan Nguyen, via Wikimedia Commons"
+    },
+    {
       "title": "Ver sem iluminar: físicos leem um átomo que nunca entrou no feixe de luz",
       "slug": "ver-atomo-sem-iluminar-polaritons",
       "path": "/descobertas/ver-atomo-sem-iluminar-polaritons.html",

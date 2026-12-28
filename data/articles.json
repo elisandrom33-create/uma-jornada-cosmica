@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "A Lua vestiu anéis a caminho do trabalho: milhões de cristais de gelo desenharam um céu que durou minutos",
+      "slug": "lua-aneis-cristais-gelo-halo-manitoba",
+      "path": "/descobertas/lua-aneis-cristais-gelo-halo-manitoba.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "E se, a caminho do trabalho, a Lua de sempre aparecesse cercada de anéis coloridos, arcos e duas luas falsas? Na foto do dia da NASA de 28 de dezembro de 2026, milhões de cristais de gelo caindo sobre Manitoba transformaram a luz do luar em geometria — e, minutos depois, o céu voltou ao normal.",
+      "published_at": "2026-12-28",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day (APOD) — Moon Corona, Halo, and Arcs over Manitoba",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg",
+      "alt": "A Lua cercada por anéis coloridos, um grande halo circular, arcos no topo e na base e pontos brilhantes dos lados, sobre uma paisagem de inverno em Manitoba, no Canadá.",
+      "caption": "Corona, halo de 22 graus, arcos tangentes e “luas falsas” ao redor da Lua, numa manhã fria de inverno em Manitoba, no Canadá, em imagem combinada de três exposições feita em 2020 e escolhida como foto do dia da NASA em 28 de dezembro de 2026. Crédito e copyright: Brent Mckean, via APOD/NASA.",
+      "kicker": "A Lua não mudou. O ar, por alguns minutos, virou uma lente de milhões de peças — e desenhou círculos perfeitos com luz emprestada.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "APOD/NASA",
+      "image_license": "Brent Mckean — APOD/NASA",
+      "exclusivo": true
+    },
+    {
       "title": "E se o “fato puro” for um mito? Malinowski, os espíritos baloma e a arte de escutar um mundo que não cabe no sistema",
       "slug": "malinowski-fato-puro-espiritos-baloma",
       "path": "/descobertas/malinowski-fato-puro-espiritos-baloma.html",

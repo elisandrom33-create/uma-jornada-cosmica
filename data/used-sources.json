@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
       "source": "nasa-news-release",
@@ -378,6 +378,13 @@
       "title": "Tokens and Writing: the Cognitive Development",
       "used_at": "2026-12-27",
       "slug": "as-fichas-de-barro-lembrar-para-alem-da-cabeca"
+    },
+    {
+      "source": "scientific-american",
+      "id": "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
+      "title": "Inside the troubled mind behind modern anthropology",
+      "used_at": "2026-12-28",
+      "slug": "malinowski-fato-puro-espiritos-baloma"
     }
   ]
 }

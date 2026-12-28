@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "E se o “fato puro” for um mito? Malinowski, os espíritos baloma e a arte de escutar um mundo que não cabe no sistema",
+      "slug": "malinowski-fato-puro-espiritos-baloma",
+      "path": "/descobertas/malinowski-fato-puro-espiritos-baloma.html",
+      "category": "Filosofia",
+      "pilar": 4,
+      "pilar_nome": "Mitologias, crenças e pensamento crítico",
+      "summary": "Um físico de formação foi às ilhas Trobriand mapear parentesco, trocas e cosmologia — e encontrou espíritos que envelhecem, discordam de si mesmos e voltam uma vez por ano para a festa. Segundo a Scientific American, Bronislaw Malinowski aprendeu ali uma lição incômoda: nem toda crença quer virar sistema, e nem todo conhecimento nasce de uma resposta final. Às vezes nasce de escutar, por muito tempo, o que não se deixa fechar.",
+      "published_at": "2026-12-28",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — Inside the troubled mind behind modern anthropology",
+          "url": "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/"
+        }
+      ],
+      "image": "https://static.scientificamerican.com/dam/asset/0a7655e6-9db3-4036-8347-fa79b894a3f6/Wmalinowski_trobriand_isles_1918.jpg?m=1797958334.111&w=1200",
+      "alt": "Fotografia antiga em preto e branco: Bronislaw Malinowski, de camisa branca e óculos, sentado num tronco entre quatro homens trobriandeses, sob palmeiras.",
+      "caption": "Bronislaw Malinowski sentado entre homens trobriandeses, em fotografia antiga reproduzida pela Scientific American. Crédito: via Scientific American.",
+      "kicker": "Os espíritos envelheciam, discordavam de si mesmos e voltavam para a festa. O sistema é que não coube.",
+      "image_source_url": "https://www.scientificamerican.com/article/inside-the-troubled-mind-behind-modern-anthropology/",
+      "numero_capitulo": 10,
+      "titulo_capitulo": "Mitos, fogueiras e tantos nomes",
+      "credit_short": "Scientific American",
+      "image_license": "via Scientific American"
+    },
     {
       "title": "As fichas de barro: lembrar para além da cabeça",
       "slug": "as-fichas-de-barro-lembrar-para-alem-da-cabeca",

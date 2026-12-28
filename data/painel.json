@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-27T20:16:40-03:00",
+  "gerado_em": "2026-12-28T20:15:27-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 64,
-    "gratuitas": 47,
-    "exclusivas": 17,
+    "total": 67,
+    "gratuitas": 49,
+    "exclusivas": 18,
     "hoje": 3,
     "por_pilar": {
       "1": {
@@ -21,7 +21,7 @@
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
-        "total": 5
+        "total": 7
       },
       "5": {
         "nome": "Tecnologia e humanidade",
@@ -37,7 +37,7 @@
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 22
+        "total": 23
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T07:30:00-03:00",
+        "proxima_execucao": "2026-12-29T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T07:45:00-03:00",
+        "proxima_execucao": "2026-12-29T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T08:21:00-03:00",
+        "proxima_execucao": "2026-12-29T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -83,7 +83,7 @@
           2,
           4
         ],
-        "proxima_execucao": "2026-12-28T10:41:00-03:00",
+        "proxima_execucao": "2026-12-30T10:41:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T12:00:00-03:00",
+        "proxima_execucao": "2026-12-29T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T12:30:00-03:00",
+        "proxima_execucao": "2026-12-29T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T13:46:00-03:00",
+        "proxima_execucao": "2026-12-29T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T18:00:00-03:00",
+        "proxima_execucao": "2026-12-29T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T18:39:00-03:00",
+        "proxima_execucao": "2026-12-29T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T19:48:00-03:00",
+        "proxima_execucao": "2026-12-29T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-28T20:00:00-03:00",
+        "proxima_execucao": "2026-12-29T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,6 +215,102 @@
   "saude": {
     "ultimas_execucoes": [
       {
+        "ts": "2026-12-28T21:39:39Z",
+        "ciclo": "aquisicao-diaria",
+        "status": "erro",
+        "slug": null,
+        "titulo": "Aquisição 2026-12-28: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "motivo": null,
+        "erros": [
+          "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
+          "segmento Assinantes T68c9C: klaviyo get_segment falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo"
+        ]
+      },
+      {
+        "ts": "2026-12-28T10:44:15Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "lua-aneis-cristais-gelo-halo-manitoba",
+        "titulo": "A Lua vestiu anéis a caminho do trabalho: milhões de cristais de gelo desenharam um céu que durou minutos",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-28T10:44:15Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "lua-aneis-cristais-gelo-halo-manitoba",
+        "titulo": "A Lua vestiu anéis a caminho do trabalho: milhões de cristais de gelo desenharam um céu que durou minutos",
+        "motivo": null,
+        "erros": [
+          "imagem original 5612x5184 (4,9 MB); publicada cópia 1600x1478 nas 3 redes"
+        ]
+      },
+      {
+        "ts": "2026-12-28T10:44:15Z",
+        "ciclo": "exclusivo",
+        "status": "erro",
+        "slug": "lua-aneis-cristais-gelo-halo-manitoba",
+        "titulo": "A Lua vestiu anéis a caminho do trabalho: milhões de cristais de gelo desenharam um céu que durou minutos",
+        "motivo": null,
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
+          "Nature feed HTTP 503"
+        ]
+      },
+      {
+        "ts": "2026-12-28T10:29:14Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "malinowski-fato-puro-espiritos-baloma",
+        "titulo": "E se o “fato puro” for um mito? Malinowski, os espíritos baloma e a arte de escutar um mundo que não cabe no sistema",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-28T10:29:14Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "malinowski-fato-puro-espiritos-baloma",
+        "titulo": "E se o “fato puro” for um mito? Malinowski, os espíritos baloma e a arte de escutar um mundo que não cabe no sistema",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-28T10:29:14Z",
+        "ciclo": "diario",
+        "status": "erro",
+        "slug": "malinowski-fato-puro-espiritos-baloma",
+        "titulo": "E se o “fato puro” for um mito? Malinowski, os espíritos baloma e a arte de escutar um mundo que não cabe no sistema",
+        "motivo": "catálogo 65 matérias; pilar 4 (últimos dias 5/2/3 em 27/12, 8/7/3 em 23/12); imagem da fonte HTTP 200 image/jpeg 1200x720",
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
+          "Nature feed HTTP 503 no fetch_fontes"
+        ]
+      },
+      {
+        "ts": "2026-12-28T10:25:33Z",
+        "ciclo": "newsletter-diaria",
+        "status": "erro",
+        "slug": "malinowski-fato-puro-espiritos-baloma",
+        "titulo": null,
+        "motivo": "nao enviado: Klaviyo reauthorization_required ao criar template (create_email_template); nenhum template/campanha criado",
+        "erros": [
+          "reauthorization_required: klaviyo sign-in expired"
+        ]
+      },
+      {
+        "ts": "2026-12-28T10:11:39Z",
+        "ciclo": "fontes-expandidas",
+        "status": "erro",
+        "slug": null,
+        "titulo": "How Anthropic’s Project Glasswing used AI to uncover security flaws",
+        "motivo": null,
+        "erros": [
+          "Nature: HTTP Error 503: Backend is unhealthy"
+        ]
+      },
+      {
         "ts": "2026-12-27T21:39:36Z",
         "ciclo": "aquisicao-diaria",
         "status": "erro",
@@ -225,101 +321,6 @@
           "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
           "segmento Assinantes T68c9C: klaviyo get_segment falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo"
         ]
-      },
-      {
-        "ts": "2026-12-27T10:39:25Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "ver-atomo-sem-iluminar-polaritons",
-        "titulo": "Ver sem iluminar: físicos leem um átomo que nunca entrou no feixe de luz",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-27T10:39:25Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "ver-atomo-sem-iluminar-polaritons",
-        "titulo": "Ver sem iluminar: físicos leem um átomo que nunca entrou no feixe de luz",
-        "motivo": null,
-        "erros": [
-          "imagem original 3000x2000; publicada cópia 1600x1067 nas 3 redes"
-        ]
-      },
-      {
-        "ts": "2026-12-27T10:39:25Z",
-        "ciclo": "exclusivo",
-        "status": "erro",
-        "slug": "ver-atomo-sem-iluminar-polaritons",
-        "titulo": "Ver sem iluminar: físicos leem um átomo que nunca entrou no feixe de luz",
-        "motivo": null,
-        "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Nature feed HTTP 503 no fetch_fontes (candidatos 48h só Scientific American, mesma fonte da gratuita; pauta MIT de 23/12 escolhida por pilar 2 diferente)",
-          "Push incluiu também a gratuita de hoje já no catálogo local (painel-solar-no-olho-implante-prima-restaurar-visao)"
-        ]
-      },
-      {
-        "ts": "2026-12-27T10:39:15Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "painel-solar-no-olho-implante-prima-restaurar-visao",
-        "titulo": "Um painel solar de 2 milímetros no olho: o implante que devolve letras a quem perdeu o centro da visão",
-        "motivo": null,
-        "erros": [
-          "OneSignal HTTP 200 sem entrega: nenhum inscrito"
-        ]
-      },
-      {
-        "ts": "2026-12-27T10:39:15Z",
-        "ciclo": "diario",
-        "status": "ok",
-        "slug": "painel-solar-no-olho-implante-prima-restaurar-visao",
-        "titulo": "Um painel solar de 2 milímetros no olho: o implante que devolve letras a quem perdeu o centro da visão",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-27T10:25:45Z",
-        "ciclo": "newsletter-diaria",
-        "status": "erro",
-        "slug": "painel-solar-no-olho-implante-prima-restaurar-visao",
-        "titulo": null,
-        "motivo": "nao enviado: Klaviyo reauthorization_required ao criar template (create_email_template); nenhum template/campanha criado",
-        "erros": [
-          "reauthorization_required: klaviyo sign-in expired"
-        ]
-      },
-      {
-        "ts": "2026-12-27T10:15:39Z",
-        "ciclo": "fontes-expandidas",
-        "status": "erro",
-        "slug": null,
-        "titulo": "Inside the troubled mind behind modern anthropology",
-        "motivo": null,
-        "erros": [
-          "Nature: HTTP Error 503: Backend is unhealthy"
-        ]
-      },
-      {
-        "ts": "2026-12-27T10:11:49Z",
-        "ciclo": "fontes-expandidas",
-        "status": "erro",
-        "slug": null,
-        "titulo": "Inside the troubled mind behind modern anthropology",
-        "motivo": null,
-        "erros": [
-          "Nature: HTTP Error 503: Backend is unhealthy"
-        ]
-      },
-      {
-        "ts": "2026-12-23T12:21:28Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "plastico-do-ar-co2-que-vira-material",
-        "titulo": "E se o plástico nascesse do ar? Químicos fazem material reciclável com o CO₂ que respiramos",
-        "motivo": null,
-        "erros": []
       }
     ],
     "crons_ativos": 13,

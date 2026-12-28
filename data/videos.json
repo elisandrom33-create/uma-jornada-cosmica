@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-27T10:05:44Z",
+  "updated": "2026-12-28T10:06:08Z",
   "count": 8,
   "videos": [
+    {
+      "videoId": "HTJjdMPllkQ",
+      "title": "U.S. Spacewalk 103",
+      "channel": "NASA",
+      "publishedAt": "2026-12-27T19:12:09Z",
+      "thumbnail": "https://i.ytimg.com/vi/HTJjdMPllkQ/hqdefault.jpg"
+    },
     {
       "videoId": "EqMoITRdt5c",
       "title": "What if the next planetary explorer moved like an inchworm? 🐛🤖",
@@ -29,13 +36,6 @@
       "channel": "NASA",
       "publishedAt": "2026-12-24T19:30:43Z",
       "thumbnail": "https://i.ytimg.com/vi/0ZozwjqRTt4/hqdefault.jpg"
-    },
-    {
-      "videoId": "dQ9NDe3BaEk",
-      "title": "What is a \"Short Stack\" Rocket?",
-      "channel": "NASA",
-      "publishedAt": "2026-12-23T19:38:01Z",
-      "thumbnail": "https://i.ytimg.com/vi/dQ9NDe3BaEk/hqdefault.jpg"
     },
     {
       "videoId": "28yLedKhHio",

@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Anaximandro e o ápeiron: a origem que não tinha forma",
+      "slug": "anaximandro-e-o-apeiron-o-ilimitado",
+      "path": "/descobertas/anaximandro-e-o-apeiron-o-ilimitado.html",
+      "category": "História",
+      "pilar": 4,
+      "pilar_nome": "Mitologias, crenças e pensamento crítico",
+      "summary": "Tales disse que tudo vinha da água. Anaximandro, seu aluno ou associado, achou a resposta curta demais: se a origem já fosse uma coisa com forma e qualidade, ela tomaria partido. Chamou a origem de ápeiron — o infinito, o ilimitado, o indefinido — e fez dela nascer, e a ela voltar, o mundo inteiro.",
+      "published_at": "2026-12-28",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Encyclopaedia Britannica — Anaximander",
+          "url": "https://britannica.com/biography/Anaximander"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Anaximander_Mosaic_%28cropped%2C_with_sundial%29.jpg",
+      "alt": "Mosaico romano do início do século III d.C., de Trier, mostrando Anaximandro segurando um relógio de sol",
+      "caption": "Anaximandro com um relógio de sol, em mosaico romano do início do século III d.C. vindo da Johannisstraße, em Trier, hoje no Rheinisches Landesmuseum. Imagem em domínio público, via Wikimedia Commons.",
+      "kicker": "E se a origem de tudo não fosse nenhuma coisa que a gente conhece — nem água, nem fogo, nem ar?",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Anaximander_Mosaic_(cropped,_with_sundial).jpg",
+      "numero_capitulo": 11,
+      "titulo_capitulo": "Os gregos: a filosofia nasce",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "Domínio público — mosaico romano antigo, via Wikimedia Commons"
+    },
+    {
       "title": "A Lua vestiu anéis a caminho do trabalho: milhões de cristais de gelo desenharam um céu que durou minutos",
       "slug": "lua-aneis-cristais-gelo-halo-manitoba",
       "path": "/descobertas/lua-aneis-cristais-gelo-halo-manitoba.html",

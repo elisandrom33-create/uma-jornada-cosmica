@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,88 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Os maias e Vênus: 584 dias para a estrela voltar",
+      "slug": "maias-e-venus-584-dias",
+      "path": "/descobertas/maias-e-venus-584-dias.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Num livro de casca de árvore que hoje mora em Dresden, os maias deixaram uma tabela que segue Vênus por 104 anos: a cada 584 dias, a estrela voltava ao mesmo ponto do céu — e quando ela surgia de manhã, eles temiam o infortúnio. Cinco voltas fecham exatamente oito anos. Contar o céu, para eles, era também uma forma de se preparar para o que vinha.",
+      "published_at": "2026-12-29",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "SLUB Dresden — The Dresden Maya Codex — Content (Venus tables)",
+          "url": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content"
+        }
+      ],
+      "image": "https://www.slub-dresden.de/fileadmin/_processed_/f/b/csm_Codex_Dresdensis_S_50_99c64f0e4f.jpg",
+      "alt": "Detalhe da página 50 do Códice de Dresden, uma das páginas da tabela de Vênus, com hieróglifos maias e figuras pintadas",
+      "caption": "Detalhe da página 50 do Códice de Dresden (Codex Dresdensis), uma das páginas da tabela de Vênus, hoje guardado na SLUB Dresden. Imagem: SLUB Dresden.",
+      "kicker": "Como é que um povo sem telescópio sabia, com séculos de antecedência, o dia em que uma estrela ia voltar?",
+      "image_source_url": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "SLUB Dresden",
+      "image_license": "SLUB Dresden — Codex Dresdensis, p. 50 (detalhe)"
+    },
+    {
+      "title": "“Moro aqui há trinta anos e nunca vi”: seis satélites de radar sobem para a Itália aprender a olhar a própria terra",
+      "slug": "seis-satelites-radar-iride-aprender-a-olhar-a-terra",
+      "path": "/descobertas/seis-satelites-radar-iride-aprender-a-olhar-a-terra.html",
+      "category": "Oceanos",
+      "pilar": 7,
+      "pilar_nome": "Oceanos, natureza e planeta",
+      "summary": "Como é possível morar décadas num lugar e nunca ter visto o que vive no muro do quintal? Em 28 de dezembro de 2026, seis satélites de radar Nimbus SAR se juntaram à constelação italiana IRIDE, que já soma 45 satélites em órbita para vigiar solo, costas, incêndios e infraestrutura — um país inteiro admitindo, com engenharia, que morar num território não é o mesmo que enxergá-lo.",
+      "published_at": "2026-12-29",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "ESA — Agência Espacial Europeia — Six radar satellites join Italy’s IRIDE",
+          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride"
+        }
+      ],
+      "image": "https://media.esa.int/global/public/common/image/2026/12/403258/image-thumb__403258__fit_large/six-iride-satellites-lift-off-on-vega-c.95bab323.webp",
+      "alt": "O foguete Vega-C decolando do Porto Espacial Europeu, na Guiana Francesa, levando os seis satélites de radar Nimbus SAR da constelação italiana IRIDE.",
+      "caption": "O Vega-C decola do Porto Espacial Europeu, na Guiana Francesa, em 28 de dezembro de 2026, levando os seis satélites Nimbus SAR que se juntaram à constelação italiana IRIDE de observação da Terra. Crédito: ESA.",
+      "kicker": "O IRIDE já tem 45 satélites olhando a Itália. A pergunta que eles fazem, do alto, é a mesma do quintal: o que sempre esteve aqui e nós nunca vimos?",
+      "image_source_url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+      "numero_capitulo": 16,
+      "titulo_capitulo": "A Terra viva",
+      "credit_short": "ESA",
+      "image_license": "ESA",
+      "exclusivo": true
+    },
+    {
+      "title": "Um animal de um milímetro pode sentir medo? Os copépodes e a consciência que talvez caiba no plâncton",
+      "slug": "copepodes-sentem-medo-e-fome",
+      "path": "/descobertas/copepodes-sentem-medo-e-fome.html",
+      "category": "Consciência",
+      "pilar": 1,
+      "pilar_nome": "Mente, consciência e percepção",
+      "summary": "Eles medem milímetros, não têm olhos que formam imagem e sustentam as cadeias alimentares do oceano. Segundo a Scientific American, experimentos de comportamento, memória e imagens do cérebro sugerem que os copépodes não reagem só por reflexo: pesam fome, risco e experiência passada antes de agir — um indício, ainda não uma prova, de vida interior.",
+      "published_at": "2026-12-29",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — Plankton have feelings, evidence suggests",
+          "url": "https://www.scientificamerican.com/article/plankton-have-feelings-evidence-suggests/"
+        }
+      ],
+      "image": "https://static.scientificamerican.com/dam/asset/f0a2b02c-a3d1-4374-b6bf-56a02db67ec7/saw0227-Advances-GettyImages-117333409.jpg?m=1797973358.967&w=1200",
+      "alt": "Imagem de capa da matéria da Scientific American sobre copépodes, pequenos crustáceos do plâncton marinho.",
+      "caption": "Copépodes, os pequenos crustáceos do plâncton marinho de que trata a matéria. Crédito: via Scientific American.",
+      "kicker": "Eles não têm olhos que formam imagem. Mesmo assim, talvez decidam — e talvez sintam.",
+      "image_source_url": "https://www.scientificamerican.com/article/plankton-have-feelings-evidence-suggests/",
+      "numero_capitulo": 19,
+      "titulo_capitulo": "O que é a consciência",
+      "credit_short": "Scientific American",
+      "image_license": "via Scientific American"
+    },
     {
       "title": "Anaximandro e o ápeiron: a origem que não tinha forma",
       "slug": "anaximandro-e-o-apeiron-o-ilimitado",

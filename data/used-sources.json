@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "source": "nasa-news-release",
@@ -399,6 +399,27 @@
       "title": "Anaximander",
       "used_at": "2026-12-28",
       "slug": "anaximandro-e-o-apeiron-o-ilimitado"
+    },
+    {
+      "source": "scientific-american",
+      "id": "https://www.scientificamerican.com/article/plankton-have-feelings-evidence-suggests/",
+      "title": "Plankton have feelings, evidence suggests",
+      "used_at": "2026-12-29",
+      "slug": "copepodes-sentem-medo-e-fome"
+    },
+    {
+      "source": "esa-news",
+      "id": "dataobject_161855",
+      "title": "Six radar satellites join Italy’s IRIDE",
+      "used_at": "2026-12-29",
+      "slug": "seis-satelites-radar-iride-aprender-a-olhar-a-terra"
+    },
+    {
+      "source": "slub-dresden",
+      "id": "https://www.slub-dresden.de/en/explore/manuscripts/the-dresden-maya-codex/content",
+      "title": "The Dresden Maya Codex — Content (Venus tables)",
+      "used_at": "2026-12-29",
+      "slug": "maias-e-venus-584-dias"
     }
   ]
 }

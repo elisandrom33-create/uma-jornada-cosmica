@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "source": "nasa-news-release",
@@ -420,6 +420,13 @@
       "title": "The Dresden Maya Codex — Content (Venus tables)",
       "used_at": "2026-12-29",
       "slug": "maias-e-venus-584-dias"
+    },
+    {
+      "source": "smithsonian-magazine",
+      "id": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+      "title": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+      "used_at": "2026-12-30",
+      "slug": "panda-branco-sete-anos-cameras-sichuan"
     }
   ]
 }

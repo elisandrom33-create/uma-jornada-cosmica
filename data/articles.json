@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Um panda sem as manchas: o que sete anos de câmeras revelam sobre ser diferente numa espécie?",
+      "slug": "panda-branco-sete-anos-cameras-sichuan",
+      "path": "/descobertas/panda-branco-sete-anos-cameras-sichuan.html",
+      "category": "Ciência · Astrobiologia",
+      "pilar": 6,
+      "pilar_nome": "DNA, evolução e origem da vida",
+      "summary": "Ele tem cerca de nove anos, vive em Sichuan e é o único panda todo branco conhecido que chegou à vida adulta. Segundo a Smithsonian Magazine, 135 câmeras o acompanharam por sete anos: 466 fotos e vídeos de um animal que, sem a camuflagem preto e branco típica da espécie, escalou, brincou e atravessou a floresta — e cuja cor ainda não tem explicação confirmada.",
+      "published_at": "2026-12-30",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine — 'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
+          "url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/"
+        }
+      ],
+      "image": "https://th-thumbnailer.cdn-si-edu.com/8FOSfYtKYLY3onFWY-2v_NWEAVA=/1026x684/filters:focal(639x283:640x284)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/2f/18/2f18f0d4-1e3a-4e89-89b6-939120b68b41/march_2026_the_white_giant_panda_moving_alone_through_the_moun-00d600928488bbef4c4028517d8de263.jpg",
+      "alt": "Panda-gigante todo branco caminhando sozinho entre árvores numa floresta de montanha em Sichuan, na China.",
+      "caption": "O panda branco adulto em imagens de 2026; segundo a Smithsonian Magazine, partes da pelagem, como orelhas e pernas, escureceram um pouco. Crédito: © Giant Panda National Park Wolong Area, via Smithsonian Magazine.",
+      "kicker": "Sem a camuflagem preto e branco da espécie, ele cresceu, escalou e brincou na floresta de Sichuan.",
+      "image_source_url": "https://www.smithsonianmag.com/smart-news/its-amazing-meet-chinas-rare-all-white-panda-which-wildlife-researchers-tracked-for-seven-years-as-he-grew-into-an-adult-180990119/",
+      "numero_capitulo": 15,
+      "titulo_capitulo": "A longa estrada da evolução",
+      "credit_short": "Giant Panda National Park",
+      "image_license": "© Giant Panda National Park Wolong Area, via Smithsonian Magazine"
+    },
     {
       "title": "Os maias e Vênus: 584 dias para a estrela voltar",
       "slug": "maias-e-venus-584-dias",

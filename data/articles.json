@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "Como distinguir um terremoto de uma bomba escondida? O algoritmo que aprendeu a ouvir o planeta — e hoje comprime a sua música",
+      "slug": "algoritmo-ouvir-terremoto-bomba-escondida-fourier",
+      "path": "/descobertas/algoritmo-ouvir-terremoto-bomba-escondida-fourier.html",
+      "category": "Tecnologia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "Um tremor chega de longe, sem testemunha e sem imagem: foi a Terra se movendo ou uma explosão nuclear subterrânea? Segundo a Scientific American, a resposta exigiu decompor o sinal em frequências — e tornar essa conta rápida o bastante. A transformada rápida de Fourier, publicada por Cooley e Tukey em 1965, nasceu dessa desconfiança entre potências e hoje trabalha, invisível, na compressão de imagens e de som que usamos todos os dias.",
+      "published_at": "2026-12-30",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — This algorithm can detect underground nuclear testing",
+          "url": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/"
+        }
+      ],
+      "image": "https://static.scientificamerican.com/dam/asset/b3e5f340-9669-49f5-867c-6dd07f49de37/fourier-algorithm.jpg?m=1797964262.521&w=1200",
+      "alt": "Ilustração em azul e ciano de uma forma de onda luminosa atravessando círculos concêntricos sobre uma grade de circuitos, como um sinal sendo decomposto.",
+      "caption": "Um sinal como onda: a ideia central da análise de Fourier é decompor um registro complicado nas frequências que o compõem. Crédito: Varunyuuu / Shutterstock, via Scientific American.",
+      "kicker": "Um sinal confuso é uma mistura de frequências esperando para ser ouvida. A conta que aprendeu a escutá-lo depressa mudou a verificação de tratados — e a vida digital.",
+      "image_source_url": "https://www.scientificamerican.com/article/this-algorithm-can-detect-underground-nuclear-testing/",
+      "numero_capitulo": 20,
+      "titulo_capitulo": "Números, padrões e o que não muda",
+      "credit_short": "Scientific American",
+      "image_license": "Varunyuuu / Shutterstock, via Scientific American",
+      "exclusivo": true
+    },
+    {
       "title": "Um panda sem as manchas: o que sete anos de câmeras revelam sobre ser diferente numa espécie?",
       "slug": "panda-branco-sete-anos-cameras-sichuan",
       "path": "/descobertas/panda-branco-sete-anos-cameras-sichuan.html",

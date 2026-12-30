@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "O dilúvio em dezenas de povos: por que tanta gente contou a mesma água?",
+      "slug": "o-diluvio-em-dezenas-de-povos",
+      "path": "/descobertas/o-diluvio-em-dezenas-de-povos.html",
+      "category": "História",
+      "pilar": 4,
+      "pilar_nome": "Mitologias, crenças e pensamento crítico",
+      "summary": "Um aviso, uma água que cobre tudo, um barco, um recomeço: segundo a Encyclopaedia Britannica, mitos de um grande dilúvio estão espalhados pela Eurásia e pela América — de Noé a Utnapishtim, de Deucalião a Manu, até um quarto mundo asteca que acabou em 52 anos de enchente. Por que povos tão distantes guardaram uma história tão parecida?",
+      "published_at": "2026-12-30",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Encyclopaedia Britannica — Flood myth",
+          "url": "https://www.britannica.com/topic/flood-myth"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/John_Martin_-_The_Deluge_-_Google_Art_Project.jpg/960px-John_Martin_-_The_Deluge_-_Google_Art_Project.jpg",
+      "alt": "Pintura O Dilúvio (1834), de John Martin: uma paisagem escura e tempestuosa de águas revoltas sob um céu carregado, com a arca quase engolida pelos elementos",
+      "caption": "O Dilúvio (1834), de John Martin, hoje no Yale Center for British Art: a arca quase engolida pelas águas, numa paisagem escura e tempestuosa. Imagem: Wikimedia Commons, domínio público.",
+      "kicker": "Sem nunca terem se falado, dezenas de povos contaram um aviso, uma água, um barco e um recomeço. Coincidência — ou memória?",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Deluge_-_Google_Art_Project.jpg",
+      "numero_capitulo": 10,
+      "titulo_capitulo": "Mitos, fogueiras e tantos nomes",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "Domínio público — John Martin (1834), via Wikimedia Commons"
+    },
+    {
       "title": "Como distinguir um terremoto de uma bomba escondida? O algoritmo que aprendeu a ouvir o planeta — e hoje comprime a sua música",
       "slug": "algoritmo-ouvir-terremoto-bomba-escondida-fourier",
       "path": "/descobertas/algoritmo-ouvir-terremoto-bomba-escondida-fourier.html",

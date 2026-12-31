@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "source": "nasa-news-release",
@@ -441,6 +441,13 @@
       "title": "Flood myth",
       "used_at": "2026-12-30",
       "slug": "o-diluvio-em-dezenas-de-povos"
+    },
+    {
+      "source": "nasa-apod",
+      "id": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "title": "A Year of Launches",
+      "used_at": "2026-12-31",
+      "slug": "um-ano-de-lancamentos-27-rastros-orlando"
     }
   ]
 }

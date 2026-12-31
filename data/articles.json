@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,33 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Um ano inteiro pode caber numa foto só? Vinte e sete lançamentos desenharam o céu de Orlando em 2026",
+      "slug": "um-ano-de-lancamentos-27-rastros-orlando",
+      "path": "/descobertas/um-ano-de-lancamentos-27-rastros-orlando.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "Na última noite do ano, a imagem do dia da NASA troca os fogos de artifício por um espetáculo mais lento: 27 rastros de foguetes lançados em dias diferentes de 2026, registrados a partir de um telhado em Orlando, a pouco mais de 80 quilômetros das plataformas da Space Coast. É um calendário desenhado com partidas — e uma pergunta sobre como contamos o tempo.",
+      "published_at": "2026-12-31",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "NASA — Astronomy Picture of the Day (APOD) — A Year of Launches",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
+        }
+      ],
+      "image": "https://assets.science.nasa.gov/content/dam/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg",
+      "alt": "Paisagem urbana noturna com muitos rastros de lançamento de foguetes subindo de dois pontos perto do horizonte e refletidos num lago em primeiro plano.",
+      "caption": "Vinte e sete lançamentos de 2026 registrados numa só imagem, vista de Orlando em direção às plataformas da Space Coast, com o lago Eola em primeiro plano. Crédito: Steven Madow, via NASA/APOD.",
+      "kicker": "Na noite dos fogos de segundos, a NASA mostra um espetáculo de um ano: 27 rastros sobre o lago Eola, cada um de uma noite diferente.",
+      "image_source_url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "Steven Madow / NASA",
+      "image_license": "Steven Madow, via NASA/APOD"
+    },
     {
       "title": "O dilúvio em dezenas de povos: por que tanta gente contou a mesma água?",
       "slug": "o-diluvio-em-dezenas-de-povos",

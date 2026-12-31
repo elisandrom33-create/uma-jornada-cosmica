@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-30T20:15:23-03:00",
+  "gerado_em": "2026-12-31T20:17:46-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 73,
-    "gratuitas": 53,
-    "exclusivas": 20,
+    "total": 76,
+    "gratuitas": 55,
+    "exclusivas": 21,
     "hoje": 3,
     "por_pilar": {
       "1": {
@@ -17,7 +17,7 @@
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
-        "total": 12
+        "total": 13
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
@@ -33,11 +33,11 @@
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
-        "total": 7
+        "total": 8
       },
       "8": {
         "nome": "Universo, astrobiologia e exploração espacial",
-        "total": 23
+        "total": 24
       }
     },
     "fonte": "site/data/articles.json",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T07:30:00-03:00",
+        "proxima_execucao": "2027-01-01T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T07:45:00-03:00",
+        "proxima_execucao": "2027-01-01T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T08:21:00-03:00",
+        "proxima_execucao": "2027-01-01T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T12:00:00-03:00",
+        "proxima_execucao": "2027-01-01T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T12:30:00-03:00",
+        "proxima_execucao": "2027-01-01T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T13:46:00-03:00",
+        "proxima_execucao": "2027-01-01T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T18:00:00-03:00",
+        "proxima_execucao": "2027-01-01T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T18:39:00-03:00",
+        "proxima_execucao": "2027-01-01T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T19:48:00-03:00",
+        "proxima_execucao": "2027-01-01T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-31T20:00:00-03:00",
+        "proxima_execucao": "2027-01-01T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,6 +215,97 @@
   "saude": {
     "ultimas_execucoes": [
       {
+        "ts": "2026-12-31T21:39:19Z",
+        "ciclo": "aquisicao-diaria",
+        "status": "erro",
+        "slug": null,
+        "titulo": "Aquisição 2026-12-31: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "motivo": null,
+        "erros": [
+          "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
+          "segmento Assinantes T68c9C: klaviyo get_segment falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo"
+        ]
+      },
+      {
+        "ts": "2026-12-31T11:34:01Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "madeira-que-brilha-fogo-frio-fungo-foxfire",
+        "titulo": "E se a madeira acendesse sozinha? O “fogo frio” que Aristóteles viu na floresta agora cabe num colar",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-31T11:34:01Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "madeira-que-brilha-fogo-frio-fungo-foxfire",
+        "titulo": "E se a madeira acendesse sozinha? O “fogo frio” que Aristóteles viu na floresta agora cabe num colar",
+        "motivo": null,
+        "erros": [
+          "imagem de capa webp convertida para jpg para as 3 redes",
+          "Threads publish-post estourou timeout local de 180s; post confirmado ao ler o perfil de volta, sem repetir a publicação"
+        ]
+      },
+      {
+        "ts": "2026-12-31T11:34:01Z",
+        "ciclo": "exclusivo",
+        "status": "erro",
+        "slug": "madeira-que-brilha-fogo-frio-fungo-foxfire",
+        "titulo": "E se a madeira acendesse sozinha? O “fogo frio” que Aristóteles viu na floresta agora cabe num colar",
+        "motivo": null,
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
+        ]
+      },
+      {
+        "ts": "2026-12-31T11:01:35Z",
+        "ciclo": "compartilhamento",
+        "status": "erro",
+        "slug": "um-ano-de-lancamentos-27-rastros-orlando",
+        "titulo": "Um ano inteiro pode caber numa foto só? Vinte e sete lançamentos desenharam o céu de Orlando em 2026",
+        "motivo": null,
+        "erros": [
+          "threads publish-post timeout apos 180s, mas post confirmado na leitura de volta; nao republicado"
+        ]
+      },
+      {
+        "ts": "2026-12-31T11:01:35Z",
+        "ciclo": "diario",
+        "status": "ok",
+        "slug": "um-ano-de-lancamentos-27-rastros-orlando",
+        "titulo": "A Year of Launches",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-31T10:25:22Z",
+        "ciclo": "newsletter-diaria",
+        "status": "ok",
+        "slug": null,
+        "titulo": null,
+        "motivo": "sem matéria nova hoje",
+        "erros": []
+      },
+      {
+        "ts": "2026-12-31T10:19:54Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-31T10:13:36Z",
+        "ciclo": "fontes-expandidas",
+        "status": "ok",
+        "slug": null,
+        "titulo": "For the First Time, Visitors Can Explore the Centuries-Old Underground Tunnels Beneath Rome’s Capitoline Hill",
+        "motivo": null,
+        "erros": []
+      },
+      {
         "ts": "2026-12-30T21:39:21Z",
         "ciclo": "aquisicao-diaria",
         "status": "erro",
@@ -225,96 +316,6 @@
           "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
           "segmento Assinantes T68c9C: klaviyo get_segment falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo"
         ]
-      },
-      {
-        "ts": "2026-12-30T10:34:33Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "panda-branco-sete-anos-cameras-sichuan",
-        "titulo": "Um panda sem as manchas: o que sete anos de câmeras revelam sobre ser diferente numa espécie?",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-30T10:34:33Z",
-        "ciclo": "compartilhamento",
-        "status": "erro",
-        "slug": "panda-branco-sete-anos-cameras-sichuan",
-        "titulo": "Um panda sem as manchas: o que sete anos de câmeras revelam sobre ser diferente numa espécie?",
-        "motivo": null,
-        "erros": [
-          "imagem de capa webp convertida para jpg para as 3 redes"
-        ]
-      },
-      {
-        "ts": "2026-12-30T10:34:33Z",
-        "ciclo": "diario",
-        "status": "erro",
-        "slug": "panda-branco-sete-anos-cameras-sichuan",
-        "titulo": "Um panda sem as manchas: o que sete anos de câmeras revelam sobre ser diferente numa espécie?",
-        "motivo": null,
-        "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
-        ]
-      },
-      {
-        "ts": "2026-12-30T10:33:55Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "algoritmo-ouvir-terremoto-bomba-escondida-fourier",
-        "titulo": "Como distinguir um terremoto de uma bomba escondida? O algoritmo que aprendeu a ouvir o planeta — e hoje comprime a sua música",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-30T10:33:55Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "algoritmo-ouvir-terremoto-bomba-escondida-fourier",
-        "titulo": "Como distinguir um terremoto de uma bomba escondida? O algoritmo que aprendeu a ouvir o planeta — e hoje comprime a sua música",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-30T10:33:55Z",
-        "ciclo": "exclusivo",
-        "status": "erro",
-        "slug": "algoritmo-ouvir-terremoto-bomba-escondida-fourier",
-        "titulo": "Como distinguir um terremoto de uma bomba escondida? O algoritmo que aprendeu a ouvir o planeta — e hoje comprime a sua música",
-        "motivo": null,
-        "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Push incluiu também a gratuita de hoje já no catálogo local (panda-branco-sete-anos-cameras-sichuan), ainda não empurrada pelo ciclo diário"
-        ]
-      },
-      {
-        "ts": "2026-12-30T10:25:27Z",
-        "ciclo": "newsletter-diaria",
-        "status": "erro",
-        "slug": "panda-branco-sete-anos-cameras-sichuan",
-        "titulo": null,
-        "motivo": "nao enviado: Klaviyo reauthorization_required ao criar template (create_email_template); nenhum template/campanha criado",
-        "erros": [
-          "reauthorization_required: klaviyo sign-in expired"
-        ]
-      },
-      {
-        "ts": "2026-12-30T10:15:12Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "This algorithm can detect underground nuclear testing",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-30T10:11:38Z",
-        "ciclo": "fontes-expandidas",
-        "status": "ok",
-        "slug": null,
-        "titulo": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
-        "motivo": null,
-        "erros": []
       }
     ],
     "crons_ativos": 13,

@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-29T20:15:25-03:00",
+  "gerado_em": "2026-12-30T20:15:23-03:00",
   "site": "https://www.umajornadacosmica.com.br",
   "materias": {
-    "total": 70,
-    "gratuitas": 51,
-    "exclusivas": 19,
+    "total": 73,
+    "gratuitas": 53,
+    "exclusivas": 20,
     "hoje": 3,
     "por_pilar": {
       "1": {
@@ -13,7 +13,7 @@
       },
       "2": {
         "nome": "Espaço, tempo, física e matemática",
-        "total": 9
+        "total": 10
       },
       "3": {
         "nome": "Civilizações antigas e arqueologia",
@@ -21,7 +21,7 @@
       },
       "4": {
         "nome": "Mitologias, crenças e pensamento crítico",
-        "total": 7
+        "total": 8
       },
       "5": {
         "nome": "Tecnologia e humanidade",
@@ -29,7 +29,7 @@
       },
       "6": {
         "nome": "DNA, evolução e origem da vida",
-        "total": 6
+        "total": 7
       },
       "7": {
         "nome": "Oceanos, natureza e planeta",
@@ -49,7 +49,7 @@
         "hora": "07:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T07:30:00-03:00",
+        "proxima_execucao": "2026-12-31T07:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -59,7 +59,7 @@
         "hora": "07:45",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T07:45:00-03:00",
+        "proxima_execucao": "2026-12-31T07:45:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -69,7 +69,7 @@
         "hora": "08:21",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T08:21:00-03:00",
+        "proxima_execucao": "2026-12-31T08:21:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -83,7 +83,7 @@
           2,
           4
         ],
-        "proxima_execucao": "2026-12-30T10:41:00-03:00",
+        "proxima_execucao": "2027-01-01T10:41:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -93,7 +93,7 @@
         "hora": "12:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T12:00:00-03:00",
+        "proxima_execucao": "2026-12-31T12:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -103,7 +103,7 @@
         "hora": "12:30",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T12:30:00-03:00",
+        "proxima_execucao": "2026-12-31T12:30:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -113,7 +113,7 @@
         "hora": "13:46",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T13:46:00-03:00",
+        "proxima_execucao": "2026-12-31T13:46:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -123,7 +123,7 @@
         "hora": "18:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T18:00:00-03:00",
+        "proxima_execucao": "2026-12-31T18:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -133,7 +133,7 @@
         "hora": "18:39",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T18:39:00-03:00",
+        "proxima_execucao": "2026-12-31T18:39:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -143,7 +143,7 @@
         "hora": "19:48",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T19:48:00-03:00",
+        "proxima_execucao": "2026-12-31T19:48:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -153,7 +153,7 @@
         "hora": "20:00",
         "data": null,
         "dias": null,
-        "proxima_execucao": "2026-12-30T20:00:00-03:00",
+        "proxima_execucao": "2026-12-31T20:00:00-03:00",
         "status_cron": "ativo"
       },
       {
@@ -215,11 +215,11 @@
   "saude": {
     "ultimas_execucoes": [
       {
-        "ts": "2026-12-29T21:39:20Z",
+        "ts": "2026-12-30T21:39:21Z",
         "ciclo": "aquisicao-diaria",
         "status": "erro",
         "slug": null,
-        "titulo": "Aquisição 2026-12-29: 3 matéria(s) hoje; lista gratuita None, assinantes None",
+        "titulo": "Aquisição 2026-12-30: 3 matéria(s) hoje; lista gratuita None, assinantes None",
         "motivo": null,
         "erros": [
           "lista gratuita T8MAJh: klaviyo get_list falhou (exit 1): {\"connection_required\":true,\"ok\":false}\nError: reauthorization_required: The klaviyo sign-in has expired. Post this link on its own line so the user can sign in again: https://agent.meta.ai/connectors/reconnect/klaviyo",
@@ -227,98 +227,94 @@
         ]
       },
       {
-        "ts": "2026-12-29T11:18:31Z",
+        "ts": "2026-12-30T10:34:33Z",
         "ciclo": "compartilhamento",
         "status": "ok",
-        "slug": "seis-satelites-radar-iride-aprender-a-olhar-a-terra",
-        "titulo": "“Moro aqui há trinta anos e nunca vi”: seis satélites de radar sobem para a Itália aprender a olhar a própria terra",
+        "slug": "panda-branco-sete-anos-cameras-sichuan",
+        "titulo": "Um panda sem as manchas: o que sete anos de câmeras revelam sobre ser diferente numa espécie?",
         "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-29T11:18:31Z",
+        "ts": "2026-12-30T10:34:33Z",
         "ciclo": "compartilhamento",
         "status": "erro",
-        "slug": "seis-satelites-radar-iride-aprender-a-olhar-a-terra",
-        "titulo": "“Moro aqui há trinta anos e nunca vi”: seis satélites de radar sobem para a Itália aprender a olhar a própria terra",
+        "slug": "panda-branco-sete-anos-cameras-sichuan",
+        "titulo": "Um panda sem as manchas: o que sete anos de câmeras revelam sobre ser diferente numa espécie?",
         "motivo": null,
         "erros": [
-          "imagem de capa webp convertida para jpg 1620x1080 para as 3 redes"
+          "imagem de capa webp convertida para jpg para as 3 redes"
         ]
       },
       {
-        "ts": "2026-12-29T11:18:31Z",
-        "ciclo": "exclusivo",
-        "status": "erro",
-        "slug": "seis-satelites-radar-iride-aprender-a-olhar-a-terra",
-        "titulo": "“Moro aqui há trinta anos e nunca vi”: seis satélites de radar sobem para a Itália aprender a olhar a própria terra",
-        "motivo": null,
-        "erros": [
-          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Nature feed HTTP 503 no fetch_fontes",
-          "Push incluiu também a gratuita de hoje já no catálogo local (copepodes-sentem-medo-e-fome), ainda não empurrada pelo ciclo diário",
-          "Primeira tentativa de push interrompida por reinício do serviço sem aplicar (head conferido); repetida com sucesso"
-        ]
-      },
-      {
-        "ts": "2026-12-29T11:18:17Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "copepodes-sentem-medo-e-fome",
-        "titulo": "Um animal de um milímetro pode sentir medo? Os copépodes e a consciência que talvez caiba no plâncton",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-29T11:18:17Z",
-        "ciclo": "compartilhamento",
-        "status": "ok",
-        "slug": "copepodes-sentem-medo-e-fome",
-        "titulo": "Um animal de um milímetro pode sentir medo? Os copépodes e a consciência que talvez caiba no plâncton",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-29T11:18:17Z",
+        "ts": "2026-12-30T10:34:33Z",
         "ciclo": "diario",
         "status": "erro",
-        "slug": "copepodes-sentem-medo-e-fome",
-        "titulo": "Um animal de um milímetro pode sentir medo? Os copépodes e a consciência que talvez caiba no plâncton",
+        "slug": "panda-branco-sete-anos-cameras-sichuan",
+        "titulo": "Um panda sem as manchas: o que sete anos de câmeras revelam sobre ser diferente numa espécie?",
+        "motivo": null,
+        "erros": [
+          "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)"
+        ]
+      },
+      {
+        "ts": "2026-12-30T10:33:55Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "algoritmo-ouvir-terremoto-bomba-escondida-fourier",
+        "titulo": "Como distinguir um terremoto de uma bomba escondida? O algoritmo que aprendeu a ouvir o planeta — e hoje comprime a sua música",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-30T10:33:55Z",
+        "ciclo": "compartilhamento",
+        "status": "ok",
+        "slug": "algoritmo-ouvir-terremoto-bomba-escondida-fourier",
+        "titulo": "Como distinguir um terremoto de uma bomba escondida? O algoritmo que aprendeu a ouvir o planeta — e hoje comprime a sua música",
+        "motivo": null,
+        "erros": []
+      },
+      {
+        "ts": "2026-12-30T10:33:55Z",
+        "ciclo": "exclusivo",
+        "status": "erro",
+        "slug": "algoritmo-ouvir-terremoto-bomba-escondida-fourier",
+        "titulo": "Como distinguir um terremoto de uma bomba escondida? O algoritmo que aprendeu a ouvir o planeta — e hoje comprime a sua música",
         "motivo": null,
         "erros": [
           "Hubble feed esahubble.org/news/feed/ HTTP 403 nesta VM (demais feeds ok)",
-          "Nature feed HTTP 503",
-          "Primeira tentativa de push interrompida por reinício do serviço; head inalterado (9f5fc915), push repetido com segurança"
+          "Push incluiu também a gratuita de hoje já no catálogo local (panda-branco-sete-anos-cameras-sichuan), ainda não empurrada pelo ciclo diário"
         ]
       },
       {
-        "ts": "2026-12-29T11:16:40Z",
-        "ciclo": "historia",
-        "status": "ok",
-        "slug": "maias-e-venus-584-dias",
-        "titulo": "Os maias e Vênus: 584 dias para a estrela voltar",
-        "motivo": null,
-        "erros": []
-      },
-      {
-        "ts": "2026-12-29T10:25:15Z",
+        "ts": "2026-12-30T10:25:27Z",
         "ciclo": "newsletter-diaria",
+        "status": "erro",
+        "slug": "panda-branco-sete-anos-cameras-sichuan",
+        "titulo": null,
+        "motivo": "nao enviado: Klaviyo reauthorization_required ao criar template (create_email_template); nenhum template/campanha criado",
+        "erros": [
+          "reauthorization_required: klaviyo sign-in expired"
+        ]
+      },
+      {
+        "ts": "2026-12-30T10:15:12Z",
+        "ciclo": "fontes-expandidas",
         "status": "ok",
         "slug": null,
-        "titulo": null,
-        "motivo": "sem matéria nova hoje",
+        "titulo": "This algorithm can detect underground nuclear testing",
+        "motivo": null,
         "erros": []
       },
       {
-        "ts": "2026-12-29T10:14:51Z",
+        "ts": "2026-12-30T10:11:38Z",
         "ciclo": "fontes-expandidas",
-        "status": "erro",
+        "status": "ok",
         "slug": null,
-        "titulo": "Was 2026 the year we finally found dark matter?",
+        "titulo": "'It's Amazing': Meet China's Rare All-White Panda, Which Wildlife Researchers Tracked for Seven Years as He Grew Into an Adult",
         "motivo": null,
-        "erros": [
-          "Nature: HTTP Error 503: Backend is unhealthy"
-        ]
+        "erros": []
       }
     ],
     "crons_ativos": 13,

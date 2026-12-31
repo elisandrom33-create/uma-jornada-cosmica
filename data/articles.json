@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Procurar o norte: como a Grande Pirâmide foi alinhada sem bússola?",
+      "slug": "procurar-o-norte-alinhamento-grande-piramide",
+      "path": "/descobertas/procurar-o-norte-alinhamento-grande-piramide.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Segundo a Smithsonian Magazine, a Grande Pirâmide de Gizé está alinhada com os pontos cardeais com precisão melhor que quatro minutos de arco — um quinze avos de grau. Como? Uma hipótese recente troca as estrelas por uma sombra: uma vareta fincada no chão no dia do equinócio de outono. O pequeno desvio da pirâmide, sempre para o mesmo lado, pode ser a assinatura do método.",
+      "published_at": "2026-12-31",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine — Is the Fall Equinox the Secret to the Pyramids' Near-Perfect Alignment?",
+          "url": "https://www.smithsonianmag.com/smart-news/fall-equinox-secret-pyramids-near-perfect-alignment-180968223/"
+        }
+      ],
+      "image": "https://th-thumbnailer.cdn-si-edu.com/9mRGFzqRaJYEKrUh-HlamXmmLBU=/1026x684/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer/b2/f3/b2f3265d-b4f3-46c1-ba99-dfc1d3b3996c/1024px-kheops-pyramid.jpg",
+      "alt": "A Grande Pirâmide de Gizé, no Egito, vista de perto sob céu claro, com seus blocos de pedra empilhados até o topo",
+      "caption": "A Grande Pirâmide de Gizé, alinhada com os pontos cardeais com precisão melhor que quatro minutos de arco, segundo a Smithsonian Magazine. Imagem: Nina / Wikimedia Commons, via Smithsonian Magazine.",
+      "kicker": "O norte não está escrito na paisagem. Alguém, há mais de quatro mil anos, teve de encontrá-lo no céu — ou numa sombra.",
+      "image_source_url": "https://www.smithsonianmag.com/smart-news/fall-equinox-secret-pyramids-near-perfect-alignment-180968223/",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "Nina / Wikimedia Commons, via Smithsonian Magazine"
+    },
+    {
       "title": "E se a madeira acendesse sozinha? O “fogo frio” que Aristóteles viu na floresta agora cabe num colar",
       "slug": "madeira-que-brilha-fogo-frio-fungo-foxfire",
       "path": "/descobertas/madeira-que-brilha-fogo-frio-fungo-foxfire.html",

@@ -1,20 +1,34 @@
 {
-  "updated": "2026-12-31T10:07:47Z",
+  "updated": "2027-01-01T10:05:37Z",
   "count": 8,
   "videos": [
     {
+      "videoId": "4IygmiR8-_w",
+      "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
+      "channel": "NASA",
+      "publishedAt": "2027-01-01T02:12:38Z",
+      "thumbnail": "https://i.ytimg.com/vi/4IygmiR8-_w/hqdefault.jpg"
+    },
+    {
+      "videoId": "rDQq1ERybPI",
+      "title": "NASA's Artemis III Short Stack Live Views from Kennedy Space Center",
+      "channel": "NASA",
+      "publishedAt": "2027-01-01T02:11:37Z",
+      "thumbnail": "https://i.ytimg.com/vi/rDQq1ERybPI/hqdefault.jpg"
+    },
+    {
+      "videoId": "n_JZOO_JaNU",
+      "title": "A Winter's Tale In The Frozen Wilderness | BBC Earth",
+      "channel": "BBC Earth",
+      "publishedAt": "2026-12-31T15:19:00Z",
+      "thumbnail": "https://i.ytimg.com/vi/n_JZOO_JaNU/hqdefault.jpg"
+    },
+    {
       "videoId": "_lvztttSpS8",
-      "title": "The Deadliest Radiation Problem No One Knows About",
+      "title": "Radon is a bigger problem than we thought",
       "channel": "Veritasium",
       "publishedAt": "2026-12-31T02:23:14Z",
       "thumbnail": "https://i.ytimg.com/vi/_lvztttSpS8/hqdefault.jpg"
-    },
-    {
-      "videoId": "aZEWgsQIHMI",
-      "title": "Coming Up at NASA in 2027",
-      "channel": "NASA",
-      "publishedAt": "2026-12-30T15:31:20Z",
-      "thumbnail": "https://i.ytimg.com/vi/aZEWgsQIHMI/hqdefault.jpg"
     },
     {
       "videoId": "uuYGGychm28",
@@ -22,13 +36,6 @@
       "channel": "ESA",
       "publishedAt": "2026-12-30T14:30:24Z",
       "thumbnail": "https://i.ytimg.com/vi/uuYGGychm28/hqdefault.jpg"
-    },
-    {
-      "videoId": "3af5fzL9pCg",
-      "title": "U.S. Spacewalk 104",
-      "channel": "NASA",
-      "publishedAt": "2026-12-29T19:17:04Z",
-      "thumbnail": "https://i.ytimg.com/vi/3af5fzL9pCg/hqdefault.jpg"
     },
     {
       "videoId": "q8sVm3_DYGo",
@@ -43,13 +50,6 @@
       "channel": "BBC Earth",
       "publishedAt": "2026-12-25T16:00:27Z",
       "thumbnail": "https://i.ytimg.com/vi/esnR_f98EFk/hqdefault.jpg"
-    },
-    {
-      "videoId": "sOC76jIErYc",
-      "title": "The Remarkable Secrets Of How Animals Survive The Winter | BBC Earth",
-      "channel": "BBC Earth",
-      "publishedAt": "2026-12-24T22:50:25Z",
-      "thumbnail": "https://i.ytimg.com/vi/sOC76jIErYc/hqdefault.jpg"
     },
     {
       "videoId": "28yLedKhHio",

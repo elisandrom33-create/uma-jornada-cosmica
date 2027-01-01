@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "source": "nasa-news-release",
@@ -462,6 +462,27 @@
       "title": "Is the Fall Equinox the Secret to the Pyramids' Near-Perfect Alignment?",
       "used_at": "2026-12-31",
       "slug": "procurar-o-norte-alinhamento-grande-piramide"
+    },
+    {
+      "source": "scientific-american",
+      "id": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
+      "title": "Brain waves could be the key to understanding consciousness",
+      "used_at": "2027-01-01",
+      "slug": "ondas-cerebrais-orquestra-consciencia-20-bilhoes-neuronios"
+    },
+    {
+      "source": "smithsonian-magazine",
+      "id": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+      "title": "In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+      "used_at": "2027-01-01",
+      "slug": "apollo-8-clarao-bomba-nuclear-58-anos-escondido"
+    },
+    {
+      "source": "world-history-encyclopedia",
+      "id": "https://www.worldhistory.org/uruk/",
+      "title": "Uruk: The First Great City",
+      "used_at": "2027-01-01",
+      "slug": "uruk-a-primeira-grande-cidade-e-o-problema-de-lembrar"
     }
   ]
 }

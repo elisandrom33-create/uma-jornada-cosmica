@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,88 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "Uruk: o que acontece quando gente demais passa a viver junta?",
+      "slug": "uruk-a-primeira-grande-cidade-e-o-problema-de-lembrar",
+      "path": "/descobertas/uruk-a-primeira-grande-cidade-e-o-problema-de-lembrar.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Segundo a World History Encyclopedia, Uruk, no sul da Suméria, é considerada a primeira cidade verdadeira do mundo: entre cerca de 4100 e 3000 a.C. foi o maior centro urbano e o eixo do comércio e da administração da Mesopotâmia. Dela saíram a escrita, por volta de 3200 a.C., o selo cilíndrico e até uma tigela produzida em massa. A cidade nasceu — e com ela nasceu um problema novo: como lembrar de tudo?",
+      "published_at": "2027-01-01",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "World History Encyclopedia — Uruk: The First Great City",
+          "url": "https://www.worldhistory.org/uruk/"
+        }
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Uruk_Archaeological_site_at_Warka.jpg/960px-Uruk_Archaeological_site_at_Warka.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20200807193709",
+      "alt": "Vista aérea do sítio arqueológico de Uruk, em Warka, no Iraque, com as ruínas espalhadas pela planície",
+      "caption": "O sítio arqueológico de Uruk, em Warka, no Iraque. Foto: SAC Andy Holmes (RAF)/MOD, Open Government Licence v1.0, via Wikimedia Commons.",
+      "kicker": "Antes da primeira cidade, todo mundo se conhecia pelo nome. Depois dela, foi preciso inventar um jeito de não esquecer quem devia o quê a quem.",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Uruk_Archaeological_site_at_Warka.jpg",
+      "numero_capitulo": 8,
+      "titulo_capitulo": "Suméria: a escrita e os números",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "SAC Andy Holmes (RAF)/MOD — Open Government Licence v1.0, via Wikimedia Commons"
+    },
+    {
+      "title": "Três dias depois do Nascer da Terra, a Apollo 8 fotografou uma bomba: o clarão que ficou 58 anos escondido à vista de todos",
+      "slug": "apollo-8-clarao-bomba-nuclear-58-anos-escondido",
+      "path": "/descobertas/apollo-8-clarao-bomba-nuclear-58-anos-escondido.html",
+      "category": "Astronomia",
+      "pilar": 8,
+      "pilar_nome": "Universo, astrobiologia e exploração espacial",
+      "summary": "Na volta da primeira viagem humana ao redor da Lua, uma câmera da Apollo 8 registrou um ponto brilhante sobre o oeste da China. Segundo a Smithsonian Magazine, especialistas agora identificam ali, provavelmente, o clarão de um teste termonuclear chinês de três megatons — uma imagem pública que ninguém tinha notado em 58 anos, até uma IA ser mandada procurá-la.",
+      "published_at": "2027-01-01",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine — In 1968, NASA's Apollo 8 Spacecraft Captured a Picture of a Nuclear Explosion on Earth—but for Decades, No One Knew",
+          "url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/"
+        }
+      ],
+      "image": "https://th-thumbnailer.cdn-si-edu.com/0x5pit2Cjzdiq6kS5Fpb0JetfN0=/1026x684/filters:focal(1024x683:1025x684)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/74/ca/74cab6db-1db9-45c1-a69e-2083cf47f6ee/apollo_8_explosion_closeup.jpg",
+      "alt": "A Terra vista da Apollo 8, com um pequeno ponto brilhante sobre o oeste da China, no canto inferior direito do planeta.",
+      "caption": "Foto feita por uma câmera acoplada à Apollo 8: um pequeno ponto brilhante sobre o oeste da China, no canto inferior direito do planeta. Crédito: NASA, via Smithsonian Magazine.",
+      "kicker": "A mesma missão que nos deu a Terra nascendo sobre a Lua guardou, sem ninguém perceber, o clarão de uma bomba de três megatons. O passado estava arquivado; faltava quem soubesse ler.",
+      "image_source_url": "https://www.smithsonianmag.com/smart-news/in-1968-nasas-apollo-8-spacecraft-captured-a-picture-of-a-nuclear-explosion-but-for-decades-no-one-knew-180990128/",
+      "numero_capitulo": 27,
+      "titulo_capitulo": "A sombra das estrelas",
+      "credit_short": "NASA",
+      "image_license": "NASA, via Smithsonian Magazine",
+      "exclusivo": true
+    },
+    {
+      "title": "E se a consciência fosse uma orquestra sem maestro? As ondas do cérebro podem ser quem afina os 20 bilhões de neurônios",
+      "slug": "ondas-cerebrais-orquestra-consciencia-20-bilhoes-neuronios",
+      "path": "/descobertas/ondas-cerebrais-orquestra-consciencia-20-bilhoes-neuronios.html",
+      "category": "Consciência",
+      "pilar": 1,
+      "pilar_nome": "Mente, consciência e percepção",
+      "summary": "Você não experimenta o mundo em pedaços: cor, som, memória e o próprio corpo chegam como uma cena só. Como bilhões de neurônios espalhados pelo córtex produzem essa unidade? Uma teoria discutida na Scientific American propõe que as ondas cerebrais — tratadas por mais de um século como ruído de fundo — podem coordenar essa orquestra. E a pista vem do momento em que a consciência se apaga: a anestesia.",
+      "published_at": "2027-01-01",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — Brain waves could be the key to understanding consciousness",
+          "url": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/"
+        }
+      ],
+      "image": "https://static.scientificamerican.com/dam/asset/161b65a5-a116-47ef-8b8c-973338788a10/brainwaves-illo.jpg?m=1798473179.74&w=1200",
+      "alt": "Ilustração de um cérebro humano atravessado por ondas luminosas que se propagam entre regiões distantes.",
+      "caption": "Ilustração da matéria da Scientific American sobre ondas cerebrais e consciência. Crédito: Scientific American.",
+      "kicker": "Tratadas por mais de um século como ruído de fundo, as ondas do cérebro podem coordenar bilhões de neurônios — e explicar por que a anestesia apaga a cena.",
+      "image_source_url": "https://www.scientificamerican.com/article/brain-waves-could-be-the-key-to-understanding-consciousness/",
+      "numero_capitulo": 19,
+      "titulo_capitulo": "O que é a consciência",
+      "credit_short": "Scientific American",
+      "image_license": "Scientific American"
+    },
     {
       "title": "Procurar o norte: como a Grande Pirâmide foi alinhada sem bússola?",
       "slug": "procurar-o-norte-alinhamento-grande-piramide",

@@ -31,6 +31,34 @@
   },
   "articles": [
     {
+      "title": "O ano novo começa no céu ou no papel? Há pelo menos dois anos dentro do ano — e nenhum deles começa em 1º de janeiro",
+      "slug": "ano-novo-comeca-no-ceu-ou-no-calendario",
+      "path": "/descobertas/ano-novo-comeca-no-ceu-ou-no-calendario.html",
+      "category": "Astronomia",
+      "pilar": 2,
+      "pilar_nome": "Espaço, tempo, física e matemática",
+      "summary": "Você celebrou a virada, mas o que exatamente virou? Segundo a Scientific American, o ano medido pelas estrelas e o ano medido pelas estações diferem por cerca de 20 minutos — e o dia 1º de janeiro não é marcado por nenhum evento do céu. É uma escolha humana, antiga e política, sobre uma órbita que não aceita números inteiros.",
+      "published_at": "2027-01-02",
+      "reading_minutes": 7,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Scientific American — What makes a ‘new’ year, anyway? (How astronomy helps make a ‘happy new year’)",
+          "url": "https://www.scientificamerican.com/article/what-makes-a-new-year-anyway/"
+        }
+      ],
+      "image": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000265/GSFC_20171208_Archive_e000265~orig.jpg",
+      "alt": "A Terra inteira, azul e coberta de nuvens em espiral, vista de longe contra o fundo preto do espaço.",
+      "caption": "A Terra vista pela câmera EPIC do satélite DSCOVR, a cerca de um milhão de milhas de distância — a série “One Year on Earth”, um ano inteiro do planeta registrado do ponto de Lagrange 1. Crédito: NASA/NOAA.",
+      "kicker": "A Terra não sabe que o ano virou. Quem sabe somos nós — e essa talvez seja a parte mais bonita da história: o recomeço não é um evento do céu, é uma decisão que tomamos juntos, uma vez por volta.",
+      "image_source_url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000265",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "NASA",
+      "image_license": "NASA/NOAA (DSCOVR/EPIC)",
+      "exclusivo": true
+    },
+    {
       "title": "Areia molhada: por que um homem jogava água na frente do trenó?",
       "slug": "areia-molhada-o-truque-egipcio-pintado-numa-tumba",
       "path": "/descobertas/areia-molhada-o-truque-egipcio-pintado-numa-tumba.html",

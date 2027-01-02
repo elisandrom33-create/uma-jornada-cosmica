@@ -31,6 +31,33 @@
   },
   "articles": [
     {
+      "title": "Areia molhada: por que um homem jogava água na frente do trenó?",
+      "slug": "areia-molhada-o-truque-egipcio-pintado-numa-tumba",
+      "path": "/descobertas/areia-molhada-o-truque-egipcio-pintado-numa-tumba.html",
+      "category": "História",
+      "pilar": 3,
+      "pilar_nome": "Civilizações antigas e arqueologia",
+      "summary": "Numa pintura de tumba egípcia de cerca de 1880 a.C., um homem despeja algo no chão bem na frente de um trenó puxado por cordas. Ritual — ou engenharia? Segundo a Smithsonian Magazine, físicos que puxaram um trenó com peso sobre areia seca e molhada descobriram que um pouco de água reduz a força necessária e impede o trenó de afundar. O detalhe pintado há quase quatro mil anos pode ser um manual de instruções.",
+      "published_at": "2027-01-02",
+      "reading_minutes": 5,
+      "status": "published",
+      "sources": [
+        {
+          "name": "Smithsonian Magazine — A Simple Trick May Have Helped the Egyptians Build the Pyramids",
+          "url": "https://www.smithsonianmag.com/smart-news/simple-trick-may-have-helped-egyptians-build-pyramids-no-ancient-aliens-needed-180951317/"
+        }
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Colosse-dj%C3%A9houtih%C3%A9tep2.jpg",
+      "alt": "Pintura da tumba de Djehutihotep: uma estátua colossal sentada sobre um trenó, puxada por fileiras de homens com cordas, com um homem na frente despejando água na areia",
+      "caption": "A pintura da tumba de Djehutihotep (c. 1880 a.C.): um grande grupo puxa com cordas um trenó que carrega uma figura gigante, e na frente uma pessoa despeja algo no chão, logo adiante do trenó — segundo a Smithsonian Magazine. Imagem em domínio público, via Wikimedia Commons.",
+      "kicker": "Na frente do trenó, um homem com uma jarra. Por muito tempo, ele pareceu um detalhe da cerimônia. E se fosse a peça mais importante da máquina?",
+      "image_source_url": "https://www.smithsonianmag.com/smart-news/simple-trick-may-have-helped-egyptians-build-pyramids-no-ancient-aliens-needed-180951317/",
+      "numero_capitulo": 9,
+      "titulo_capitulo": "O céu, o tempo e os que contaram os dias",
+      "credit_short": "Wikimedia Commons",
+      "image_license": "Domínio público / Wikimedia Commons"
+    },
+    {
       "title": "E se o defeito fosse a peça que faltava? Uma IA redesenhou as imperfeições de um ímã de fusão e multiplicou a corrente por 15",
       "slug": "defeitos-no-lugar-certo-ima-fusao-ia-15-vezes",
       "path": "/descobertas/defeitos-no-lugar-certo-ima-fusao-ia-15-vezes.html",

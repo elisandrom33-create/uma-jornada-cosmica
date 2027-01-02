@@ -1,6 +1,6 @@
 {
   "title": "Uma Jornada Cósmica — Descobertas",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "editorial_policy": {
     "language": "pt-BR",
     "tone": "sério, acessível, preciso e não sensacionalista",
@@ -30,6 +30,31 @@
     "content_model": "O texto integral de cada matéria fica em sua página HTML indicada por path; o catálogo contém metadados para listagem e reutilização editorial."
   },
   "articles": [
+    {
+      "title": "E se o defeito fosse a peça que faltava? Uma IA redesenhou as imperfeições de um ímã de fusão e multiplicou a corrente por 15",
+      "slug": "defeitos-no-lugar-certo-ima-fusao-ia-15-vezes",
+      "path": "/descobertas/defeitos-no-lugar-certo-ima-fusao-ia-15-vezes.html",
+      "category": "Tecnologia",
+      "pilar": 5,
+      "pilar_nome": "Tecnologia e humanidade",
+      "summary": "Para prender o plasma de um reator de fusão, é preciso um ímã supercondutor forte — e, segundo o MIT, o caminho pode não ser um material perfeito, mas defeitos microscópicos colocados nos lugares certos. Com aprendizado por reforço, pesquisadores simularam milhares de arranjos e elevaram a densidade máxima de corrente de filmes finos supercondutores a 15 vezes a de configurações aleatórias. O que uma imperfeição bem desenhada revela sobre a nossa ideia de perfeição?",
+      "published_at": "2027-01-02",
+      "reading_minutes": 6,
+      "status": "published",
+      "sources": [
+        {
+          "name": "MIT News — AI-powered approach could unlock more powerful magnets for fusion energy",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+        }
+      ],
+      "image": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Fusion-Magnets-01.jpg?itok=2fNklFlC",
+      "alt": "Imagem de capa da matéria do MIT News sobre ímãs supercondutores para energia de fusão desenhados com ajuda de inteligência artificial.",
+      "caption": "Imagem da matéria do MIT News sobre a abordagem de IA para ímãs supercondutores de fusão. Crédito: MIT News.",
+      "kicker": "Para confinar o plasma de um reator de fusão, o material perfeito era o mais fraco. Defeitos nos lugares certos seguraram os vórtices magnéticos — e a corrente disparou.",
+      "image_source_url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "credit_short": "MIT News",
+      "image_license": "MIT News"
+    },
     {
       "title": "Uruk: o que acontece quando gente demais passa a viver junta?",
       "slug": "uruk-a-primeira-grande-cidade-e-o-problema-de-lembrar",

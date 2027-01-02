@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "items": [
     {
       "source": "nasa-news-release",
@@ -483,6 +483,13 @@
       "title": "Uruk: The First Great City",
       "used_at": "2027-01-01",
       "slug": "uruk-a-primeira-grande-cidade-e-o-problema-de-lembrar"
+    },
+    {
+      "source": "mit-news",
+      "id": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "used_at": "2027-01-02",
+      "slug": "defeitos-no-lugar-certo-ima-fusao-ia-15-vezes"
     }
   ]
 }
